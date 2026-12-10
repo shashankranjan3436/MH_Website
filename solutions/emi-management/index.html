@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>EMI Management: Prepay the Loan or Invest? | MoneyHoney</title>
+<meta content="Nearly half of Indian household borrowing is for consumption (RBI, 2026). Check your EMI-to-income ratio and what prepaying or investing the money means." name="description"/>
+<link href="https://example.com/solutions/emi-management/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="MoneyHoney" property="og:site_name"/>
+<meta content="en_IN" property="og:locale"/>
+<meta content="EMI Management: Prepay the Loan or Invest? | MoneyHoney" property="og:title"/>
+<meta content="Nearly half of Indian household borrowing is for consumption (RBI, 2026). Check your EMI-to-income ratio and what prepaying or investing the money means." property="og:description"/>
+<meta content="https://example.com/solutions/emi-management/" property="og:url"/>
+<meta content="https://example.com/assets/og/solution.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="MoneyHoney: Solutions" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/"}, {"@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://example.com/solutions/"}, {"@type": "ListItem", "position": 3, "name": "EMI Management", "item": "https://example.com/solutions/emi-management/"}]}, {"@type": "WebPage", "name": "EMI Management: Prepay the Loan or Invest?", "url": "https://example.com/solutions/emi-management/", "dateModified": "2026-10-16", "isPartOf": {"@id": "https://example.com/#website"}, "publisher": {"@id": "https://example.com/#organization"}}, {"@type": "Organization", "@id": "https://example.com/#organization", "name": "MoneyHoney", "url": "https://example.com/", "description": "AMFI Registered Mutual Fund Distributor & SIF Distributor, ARN-60930"}]}</script>
+<link href="../../assets/mh.css" rel="stylesheet"/><meta content="noindex, nofollow" name="robots"/><link href="../../assets/sunrise/sunrise.css" rel="stylesheet"/><script defer="" src="../../assets/sunrise/sunrise.js"></script>
+<script defer="" src="../../assets/mh.js"></script>
+<style>
+/* design/mh.css styles the Solutions pages (body.page-solution, its variant-* layout and sol-* icon). These are the parts
+   added since the design samples (5 Oct 2026), which it does not style. */
+/* Beyond Fixed Deposits: one card per option at every width, each option's facts as labelled rows in the same order */
+.compare-table{font-size:var(--text-sm)}
+.compare-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.compare-table,.compare-table tbody,.compare-table tr,.compare-table th,.compare-table td{display:block;width:100%}
+.compare-table tr{padding:var(--space-4);border-bottom:1px solid var(--color-border-subtle)}
+.compare-table tbody tr:last-child{border-bottom:0}
+.compare-table tbody th{padding:0 0 var(--space-2);border:0;font-size:var(--text-md);font-weight:var(--font-weight-semibold);text-transform:none;letter-spacing:0;color:var(--color-text-deep);background:none}
+.compare-table td{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-1);padding:var(--space-2) 0;border:0}
+.compare-table td::before{content:attr(data-label);color:var(--color-text-cool);font-size:var(--text-xs);font-weight:var(--font-weight-medium)}
+.compare-table td .ref{white-space:nowrap}
+@media (min-width:561px){.compare-table td{grid-template-columns:180px minmax(0,1fr);gap:var(--space-4)}}
+/* Know Yourself: tap-to-choose answers, real radio buttons and check boxes drawn as chips, with a tick when chosen */
+.vb-rail .chk-form{margin-top:var(--space-4)}
+.qn{border:0;padding:0;margin:0 0 var(--space-4);min-width:0}
+.qn legend{padding:0;margin-bottom:var(--space-2);font-weight:var(--font-weight-medium);color:var(--color-text-deep)}
+.opts{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.opt{position:relative;display:inline-flex}
+.opt input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.opt span{display:inline-flex;align-items:center;gap:var(--space-1);min-height:44px;padding:0 var(--space-3);border:1px solid var(--color-border-soft);border-radius:var(--radius-pill);background:var(--color-surface-page);color:var(--color-text-strong);font-size:var(--text-sm);font-weight:var(--font-weight-medium);cursor:pointer}
+.opt span:hover{border-color:var(--color-brand)}
+.opt .tick{display:none;flex-shrink:0}
+.opt input:checked+span{background:var(--color-brand-tint);border-color:var(--color-brand);color:var(--color-brand)}
+.opt input:checked+span .tick{display:inline}
+.opt input:focus-visible+span{box-shadow:var(--shadow-focus)}
+.chk-rows .status{margin-right:var(--space-2)}
+/* a long rail (Portfolio Health's sample report, Know Yourself's ten questions) scrolls with the page; one panel per check */
+.vb-rail.vb-rail--static{position:static;max-height:none;overflow:visible}
+.sp{border-top:1px solid var(--color-border-soft);margin-top:var(--space-4);padding-top:var(--space-4)}
+.sp-tag{margin:0}
+.sp h3{margin:var(--space-2) 0 var(--space-3)}
+.sp-why,.sp-foot{font-size:var(--text-sm);color:var(--color-text-strong);margin:var(--space-3) 0 0}
+.sp-foot{margin-top:var(--space-4)}
+.sp-kv{margin:var(--space-3) 0 0}
+.sp-kv dt{font-size:var(--text-sm);color:var(--color-text-cool);margin-top:var(--space-2)}
+.sp-kv dd{margin:0;font-weight:var(--font-weight-medium);color:var(--color-text-deep)}
+.sp-alerts{list-style:none;padding:0;margin:0;display:grid;gap:var(--space-2)}
+.sp-alerts li{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2);font-size:var(--text-sm);color:var(--color-text-deep)}
+/* its charts are drawn 260px wide (SAMPLE_W): up to 1.4 times that in a wide panel, as the story's, so labels stay near 17px */
+.sp .schart{max-width:364px}
+/* the mix and benchmark colours in the story charts */
+.mix{stroke:var(--color-surface-page);stroke-width:1}
+.mix-1{fill:var(--chart-1)}.mix-2{fill:var(--chart-2)}.mix-3{fill:var(--chart-3)}.mix-4{fill:var(--chart-4)}
+.legend i.mix-1{background:var(--chart-1)}.legend i.mix-2{background:var(--chart-2)}.legend i.mix-3{background:var(--chart-3)}.legend i.mix-4{background:var(--chart-4)}
+.chbar.bm{fill:var(--chart-benchmark)}
+.legend .sw-bm{background:var(--chart-benchmark)}
+.track{fill:var(--color-fill)}
+/* Print Your Checklist (Know Yourself): only the result */
+@media print{
+  body.print-chk>:not(main),body.print-chk .page-head,body.print-chk .vb-head,body.print-chk .gapbar,body.print-chk .vb-main,
+  body.print-chk .vb-rail>:not(.chk),body.print-chk .chk-links{display:none}
+  body.print-chk .vb-rail{border:0;padding:0;box-shadow:none}
+}
+</style>
+</head>
+<body class="page-solution variant-paths sol-emi-management">
+<header class="sr-header"><div class="sr-aud"><nav aria-label="Audience" class="sr-wrap"><a aria-current="true" href="../../index.html">Investors</a><a href="../../solutions/nri/index.html">NRIs</a><a href="https://ba.moneyhoney.co.in/">Business Associates</a></nav></div><div class="sr-head"><div class="sr-wrap sr-head__row"><a aria-label="MoneyHoney home" class="sr-logo" href="../../index.html"><svg aria-label="MoneyHoney" fill="none" height="20" role="img" viewbox="0 0 139 20" width="139" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 10C1 15.2842 5.12632 19.6211 10.3474 20C10.3474 18.4632 9.46316 17.0316 8.07368 16.3579C5.67368 15.2211 4.01053 12.8 4.01053 9.97895C4.01053 7.51579 5.27368 5.36842 7.18947 4.08421V7.64211C7.18947 9.36842 8.6 10.7789 10.3474 10.7789V0C5.12632 0.4 1 4.73684 1 10Z" fill="#FF4A00"></path>
+<path d="M21.2318 10C21.2318 15.2842 17.1054 19.6211 11.8844 20C11.8844 18.4632 12.7686 17.0316 14.1581 16.3579C16.5581 15.2211 18.2212 12.8 18.2212 9.97895C18.2212 7.51579 16.9581 5.36842 15.0212 4.08421V7.64211C15.0212 9.36842 13.6107 10.7789 11.8633 10.7789V0C17.0844 0.4 21.2107 4.73684 21.2107 10H21.2318Z" fill="#FF4A00"></path>
+<path d="M13.4418 14.0201C13.4418 15.3043 12.4103 16.3359 11.126 16.3359C9.84184 16.3359 8.81026 15.3043 8.81026 14.0201C8.81026 12.7359 9.84184 11.7043 11.126 11.7043C12.4103 11.7043 13.4418 12.7359 13.4418 14.0201Z" fill="#16205B"></path>
+<path d="M27.6319 3.41083H29.5477C30.1582 3.41083 30.7056 3.72662 31.0214 4.23188L33.6951 8.52662L36.3687 4.23188C36.6845 3.72662 37.253 3.41083 37.8424 3.41083H39.7582V15.474H38.5161C37.7372 15.474 37.1056 14.8424 37.1056 14.0635V7.6003L33.6951 12.7582H33.6319L30.2424 7.66346V14.0845C30.2424 14.8635 29.6108 15.495 28.8319 15.495H27.6319V3.43188V3.41083Z" fill="#16205B"></path>
+<path d="M49.0839 10.905V10.8629C49.0839 9.49451 48.0944 8.31556 46.6418 8.31556C45.1892 8.31556 44.2207 9.47345 44.2207 10.8419V10.884C44.2207 12.2524 45.2102 13.4313 46.6628 13.4313C48.1155 13.4313 49.0839 12.2735 49.0839 10.905ZM41.6102 10.905V10.8629C41.6102 8.21029 43.7576 6.06293 46.6628 6.06293C49.5681 6.06293 51.6734 8.18924 51.6734 10.8419V10.884C51.6734 13.5366 49.526 15.684 46.6207 15.684C43.7155 15.684 41.6102 13.5577 41.6102 10.905Z" fill="#16205B"></path>
+<path d="M53.2529 6.25173H55.0003C55.5055 6.25173 55.9055 6.65173 55.9055 7.13594V7.557C56.5161 6.77805 57.295 6.08331 58.6213 6.08331C60.6213 6.08331 61.7792 7.38858 61.7792 9.51489V15.4938H60.3897C59.695 15.4938 59.1476 14.9465 59.1476 14.2517V10.3359C59.1476 9.09384 58.5582 8.46226 57.5476 8.46226C56.5371 8.46226 55.9055 9.09384 55.9055 10.3359V14.2517C55.9055 14.9254 55.3371 15.4938 54.6634 15.4938H53.274V6.25173H53.2529Z" fill="#16205B"></path>
+<path d="M69.8203 10.1471C69.673 8.96819 68.9782 8.18924 67.8624 8.18924C66.7467 8.18924 66.0519 8.96819 65.8414 10.1471H69.8203ZM63.273 10.905V10.8629C63.273 8.23135 65.1677 6.06293 67.8624 6.06293C70.9782 6.06293 72.3888 8.46293 72.3888 11.0735C72.3888 11.284 72.3888 11.5156 72.3467 11.7682H65.8624C66.1151 12.9471 66.9572 13.5787 68.1361 13.5787C68.8309 13.5787 69.3782 13.4103 69.9256 13.0103C70.2203 12.7998 70.6203 12.8419 70.873 13.0735L71.8835 13.9577C71.0203 15.0313 69.7572 15.684 68.073 15.684C65.273 15.684 63.2098 13.7471 63.2098 10.905H63.273Z" fill="#16205B"></path>
+<path d="M80.8733 6.2522H82.4312L78.8523 15.7048C78.1365 17.5785 77.3786 18.2943 75.7996 18.2943C74.8523 18.2943 74.1365 18.0627 73.4628 17.6627L74.2417 16.0206C74.3049 15.8943 74.4523 15.8311 74.5786 15.8943C74.8733 16.0417 75.2102 16.1259 75.4628 16.1259C75.9049 16.1259 76.1575 15.9785 76.3891 15.5154L72.747 6.2522H74.2839C75.0417 6.2522 75.6944 6.73641 75.926 7.43114L77.6523 12.5469L79.3154 7.36799C79.526 6.6943 80.1575 6.2522 80.8523 6.2522H80.8733Z" fill="#16205B"></path>
+<path d="M84.4945 3.41083H85.6735C86.4945 3.41083 87.1682 4.06346 87.1682 4.88451V8.18977H92.0945V4.88451C92.0945 4.06346 92.7682 3.41083 93.5893 3.41083H94.7682V15.474H93.6314C92.7682 15.474 92.0945 14.7792 92.0945 13.9371V10.6319H87.1682V13.9371C87.1682 14.7792 86.4735 15.474 85.6314 15.474H84.4945V3.41083Z" fill="#FF4A00"></path>
+<path d="M104.073 10.905V10.8629C104.073 9.49451 103.083 8.31556 101.631 8.31556C100.178 8.31556 99.2098 9.47345 99.2098 10.8419V10.884C99.2098 12.2524 100.199 13.4313 101.652 13.4313C103.105 13.4313 104.073 12.2735 104.073 10.905ZM96.6203 10.905V10.8629C96.6203 8.21029 98.7677 6.06293 101.673 6.06293C104.578 6.06293 106.683 8.18924 106.683 10.8419V10.884C106.683 13.5366 104.536 15.684 101.631 15.684C98.7256 15.684 96.6203 13.5577 96.6203 10.905Z" fill="#FF4A00"></path>
+<path d="M135.863 6.2522H137.421L133.842 15.7048C133.126 17.5785 132.368 18.2943 130.789 18.2943C129.842 18.2943 129.126 18.0627 128.452 17.6627L129.231 16.0206C129.294 15.8943 129.442 15.8311 129.589 15.8943C129.884 16.0417 130.199 16.1259 130.473 16.1259C130.915 16.1259 131.168 15.9785 131.399 15.5154L127.757 6.2522H129.294C130.052 6.2522 130.705 6.73641 130.936 7.43114L132.663 12.5469L134.326 7.36799C134.536 6.6943 135.168 6.2522 135.863 6.2522Z" fill="#FF4A00"></path>
+<path d="M108.243 6.25173H109.99C110.495 6.25173 110.895 6.65173 110.895 7.13594V7.557C111.506 6.77805 112.285 6.08331 113.611 6.08331C115.611 6.08331 116.769 7.38858 116.769 9.51489V15.4938H115.379C114.685 15.4938 114.137 14.9465 114.137 14.2517V10.3359C114.137 9.09384 113.548 8.46226 112.537 8.46226C111.527 8.46226 110.895 9.09384 110.895 10.3359V14.2517C110.895 14.9254 110.327 15.4938 109.653 15.4938H108.264V6.25173H108.243Z" fill="#FF4A00"></path>
+<path d="M124.895 10.1471C124.747 8.96819 124.053 8.18924 122.937 8.18924C121.821 8.18924 121.126 8.96819 120.916 10.1471H124.895ZM118.326 10.905V10.8629C118.326 8.23135 120.221 6.06293 122.916 6.06293C126.032 6.06293 127.442 8.46293 127.442 11.0735C127.442 11.284 127.442 11.5156 127.4 11.7682H120.916C121.168 12.9471 122.01 13.5787 123.189 13.5787C123.884 13.5787 124.432 13.4103 124.979 13.0103C125.274 12.7998 125.674 12.8419 125.926 13.0735L126.937 13.9577C126.074 15.0313 124.81 15.684 123.126 15.684C120.326 15.684 118.263 13.7471 118.263 10.905H118.326Z" fill="#FF4A00"></path>
+</svg></a><nav aria-label="Main" class="sr-nav"><div class="sr-nav__item"><button aria-controls="mega-invest" aria-expanded="false" class="sr-nav__top" type="button">Invest <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-invest"><div class="sr-mega__col"><p class="sr-mega__h">Mutual funds</p><a class="sr-mega__link" href="../../mutual-funds/index.html"><b>Mutual Funds</b><span>What they are, types and how to invest</span></a><a class="sr-mega__link" href="../../mutual-funds/categories/index.html"><b>Mutual Funds by Category</b><span>All 1,774 open schemes by category</span></a><a class="sr-mega__link" href="../../mutual-funds/systematic-plans/index.html"><b>Systematic Plans</b><span>SIP, SWP, STP and Switch</span></a><a class="sr-mega__link" href="../../mutual-funds/explore/index.html"><b>Explore Funds</b><span>Filter by category, cost and risk</span></a><a class="sr-mega__link" href="../../mutual-funds/screens/index.html"><b>Fund Screens</b><span>Ready-made lists, each with its rule</span></a><a class="sr-mega__link" href="../../mutual-funds/screener/index.html"><b>Screener</b><span>Every scheme on one table</span></a><a class="sr-mega__link" href="../../mutual-funds/amc/index.html"><b>Fund Houses</b><span>The 49 fund houses we distribute</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Beyond mutual funds</p><a class="sr-mega__link" href="../../sif/index.html"><b>SIF</b><span>Specialised Investment Funds, from ₹10,00,000</span></a><a class="sr-mega__link" href="../../gift-city-funds/index.html"><b>GIFT City Funds</b><span>Dollar funds for NRIs and residents</span></a><a class="sr-mega__link" href="../../mutual-funds/nfo/index.html"><b>New Fund Offers</b><span>Open, upcoming and recently closed</span></a><a class="sr-mega__link" href="../../mutual-funds/dividends/index.html"><b>Dividends (IDCW)</b><span>Record dates and history</span></a></div><div class="sr-mega__promo"><b>Not sure where to start?</b><p>Six questions on your goals, your debts and your nerve.</p><a class="sr-more" href="../../solutions/know-yourself/index.html">Know Yourself <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><button aria-controls="mega-save" aria-expanded="false" class="sr-nav__top" type="button">Save <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-save"><div class="sr-mega__col"><p class="sr-mega__h">Fixed deposits</p><a class="sr-mega__link" href="../../fixed-deposits/index.html"><b>Fixed Deposits</b><span>FDs from banks, housing finance companies and NBFCs</span></a><a class="sr-mega__link" href="../../fixed-deposits/bank-fd-rates/index.html"><b>Compare FD Rates</b><span>Bank FD rates side by side</span></a><a class="sr-mega__link" href="../../fixed-deposits/explore/index.html"><b>FD Explorer</b><span>Filter by tenure, payout and rating</span></a><a class="sr-mega__link" href="../../fixed-deposits/guide/index.html"><b>FD Guide</b><span>Payouts, tax, early withdrawal</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Bonds</p><a class="sr-mega__link" href="../../bonds/index.html"><b>Bonds &amp; NCDs</b><span>Every bond we offer</span></a><a class="sr-mega__link" href="../../bonds/ncd/index.html"><b>NCD IPOs</b><span>Open public issues, series and ratings</span></a><a class="sr-mega__link" href="../../bonds/rbi-bonds/index.html"><b>RBI Floating Rate Bonds</b><span>Government of India, reset every six months</span></a><a class="sr-mega__link" href="../../bonds/capital-gain-bonds/index.html"><b>Capital Gain Bonds</b><span>REC, PFC and IRFC series</span></a></div><div class="sr-mega__promo"><b>Most of your savings in FDs?</b><p>See what else could sit beside them, and what it would change.</p><a class="sr-more" href="../../solutions/beyond-fixed-deposits/index.html">Beyond Fixed Deposits <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><button aria-controls="mega-plan" aria-current="page" aria-expanded="false" class="sr-nav__top" type="button">Plan <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-plan"><div class="sr-mega__col"><p class="sr-mega__h">Goals</p><a class="sr-mega__link" href="../../solutions/retirement/index.html"><b>Retirement</b><span>How much you need, and how to draw it</span></a><a class="sr-mega__link" href="../../solutions/child-education/index.html"><b>Child Education</b><span>What school and college will cost</span></a><a class="sr-mega__link" href="../../solutions/sip/index.html"><b>SIP</b><span>How much to invest each month</span></a><a class="sr-mega__link" href="../../solutions/wealth/index.html"><b>Building Wealth</b><span>A plan for money you will not touch</span></a><a class="sr-mega__link" href="../../solutions/women/index.html"><b>Women and Money</b><span>Plans that fit career breaks</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Money checks</p><a class="sr-mega__link" href="../../solutions/emergency-fund/index.html"><b>Emergency Fund</b><span>Could you pay your bills for 6 months?</span></a><a class="sr-mega__link" href="../../solutions/tax-saving/index.html"><b>Tax Saving (ELSS)</b><span>Does ELSS still save you tax?</span></a><a class="sr-mega__link" href="../../solutions/portfolio-health/index.html"><b>Portfolio Health</b><span>Is your money in the right places?</span></a><a class="sr-mega__link" href="../../solutions/nri/index.html"><b>NRI Investing</b><span>Investing in India from abroad</span></a><a class="sr-mega__link" href="../../solutions/index.html"><b>All Solutions</b><span>17 goals and checks</span></a></div><div class="sr-mega__promo"><b>Run the numbers</b><p>SIP, retirement, FD, tax regime, XIRR and 20 more calculators.</p><a class="sr-more" href="../../calculators/index.html">All Calculators <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><button aria-controls="mega-learn" aria-expanded="false" class="sr-nav__top" type="button">Learn <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-learn"><div class="sr-mega__col"><p class="sr-mega__h">Read and watch</p><a class="sr-mega__link" href="../../blog/index.html"><b>Blog</b><span>Plain explainers and founder notes</span></a><a class="sr-mega__link" href="../../videos/index.html"><b>Videos and Posts</b><span>Market updates on video</span></a><a class="sr-mega__link" href="../../mutual-funds/market-outlook/index.html"><b>Market Outlook</b><span>A fund house's monthly view</span></a><a class="sr-mega__link" href="../../methodology/index.html"><b>Methodology</b><span>Where our figures come from</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Guides</p><a class="sr-mega__link" href="../../fixed-deposits/guide/index.html"><b>FD Guide</b><span>How fixed deposits work</span></a><a class="sr-mega__link" href="../../bonds/ncd/guide/index.html"><b>NCD Guide</b><span>Ratings, risks and how to apply</span></a><a class="sr-mega__link" href="../../bonds/capital-gain-bonds/guide/index.html"><b>Capital Gain Bond Guide</b><span>Who can claim, and the time limit</span></a><a class="sr-mega__link" href="../../bonds/rbi-bonds/guide/index.html"><b>RBI Bond Guide</b><span>How the rate is set</span></a></div><div class="sr-mega__promo"><b>The power of compounding in SIPs</b><p>How small monthly amounts turn into long-term wealth.</p><a class="sr-more" href="../../blog/power-of-compounding-in-sip-mutual-funds/index.html">Read the Post <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><a class="sr-nav__top" href="../../contact/index.html">Talk to Us</a></div></nav><div class="sr-head__end"><a class="sr-signin" href="https://inv.moneyhoney.co.in/#/investor-login">Sign In</a><a class="btn btn-primary" href="../../get-started/index.html">Get Started</a></div><details class="sr-mnav"><summary aria-label="Menu"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><div class="sr-mnav__panel"><details><summary>Invest</summary><a href="../../mutual-funds/index.html">Mutual Funds</a><a href="../../mutual-funds/explore/index.html">Explore Funds</a><a href="../../mutual-funds/screens/index.html">Fund Screens</a><a href="../../mutual-funds/screener/index.html">Screener</a><a href="../../mutual-funds/amc/index.html">Fund Houses</a><a href="../../sif/index.html">SIF</a><a href="../../gift-city-funds/index.html">GIFT City Funds</a><a href="../../mutual-funds/nfo/index.html">New Fund Offers</a><a href="../../mutual-funds/dividends/index.html">Dividends (IDCW)</a></details><details><summary>Save</summary><a href="../../fixed-deposits/index.html">Fixed Deposits</a><a href="../../fixed-deposits/bank-fd-rates/index.html">Compare FD Rates</a><a href="../../fixed-deposits/explore/index.html">FD Explorer</a><a href="../../fixed-deposits/guide/index.html">FD Guide</a><a href="../../bonds/index.html">Bonds &amp; NCDs</a><a href="../../bonds/ncd/index.html">NCD IPOs</a><a href="../../bonds/rbi-bonds/index.html">RBI Floating Rate Bonds</a><a href="../../bonds/capital-gain-bonds/index.html">Capital Gain Bonds</a></details><details><summary>Plan</summary><a href="../../solutions/retirement/index.html">Retirement</a><a href="../../solutions/child-education/index.html">Child Education</a><a href="../../solutions/sip/index.html">SIP</a><a href="../../solutions/wealth/index.html">Building Wealth</a><a href="../../solutions/women/index.html">Women and Money</a><a href="../../solutions/emergency-fund/index.html">Emergency Fund</a><a href="../../solutions/tax-saving/index.html">Tax Saving (ELSS)</a><a href="../../solutions/portfolio-health/index.html">Portfolio Health</a><a href="../../solutions/nri/index.html">NRI Investing</a><a href="../../solutions/index.html">All Solutions</a></details><details><summary>Learn</summary><a href="../../blog/index.html">Blog</a><a href="../../videos/index.html">Videos and Posts</a><a href="../../mutual-funds/market-outlook/index.html">Market Outlook</a><a href="../../methodology/index.html">Methodology</a><a href="../../fixed-deposits/guide/index.html">FD Guide</a><a href="../../bonds/ncd/guide/index.html">NCD Guide</a><a href="../../bonds/capital-gain-bonds/guide/index.html">Capital Gain Bond Guide</a><a href="../../bonds/rbi-bonds/guide/index.html">RBI Bond Guide</a></details><details><summary>Talk to Us</summary><a href="../../contact/index.html">Contact</a><a href="tel:+917400060800">Call +91 74000 60800</a><a href="https://wa.me/917400060800">WhatsApp Us</a></details><div class="sr-mnav__cta"><a class="btn btn-secondary" href="https://inv.moneyhoney.co.in/#/investor-login">Sign In</a></div></div></details></div></div></header>
+<main class="sr-main" id="main"><section class="sr-hero sr-world-sunrise"><div class="sr-wrap sr-hero__grid"><div class="sr-hero__copy"><div class="page-head stack-sm">
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<a href="../../index.html">Home</a>
+<svg aria-hidden="true" fill="none" height="12" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="12"><path d="m9 18 6-6-6-6"></path></svg>
+<a href="../index.html">Solutions</a>
+<svg aria-hidden="true" fill="none" height="12" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="12"><path d="m9 18 6-6-6-6"></path></svg>
+<span aria-current="page">EMI Management</span>
+</nav>
+<h1>EMI Management: Prepay the Loan or Invest?</h1>
+<p class="sq">Are EMIs eating the money you could invest?</p>
+</div></div><div class="sr-hero__art sr-hero__illus"><svg aria-hidden="true" focusable="false" viewbox="0 0 420 320"><circle cx="210" cy="168" fill="#3A4796" fill-opacity="0.07" r="146"></circle><circle cx="210" cy="190" fill="#FF4A00" r="86"></circle><circle cx="210" cy="190" fill="#C93A00" fill-opacity=".22" r="112"></circle><path d="M40 250c60-40 120-40 180-10s120 20 160-6v86H40z" fill="#8C95C9"></path><path d="M40 272c70-26 150-26 220-4s90 10 120 0v52H40z" fill="#3A4796"></path><path d="M206 320c-6-24 30-34 18-56-8-14-30-16-22-34" fill="none" stroke="#FFFFFF" stroke-dasharray="1 14" stroke-linecap="round" stroke-width="7"></path></svg></div></div></section><div class="sr-body"><div class="container sr-content" id="sr-content">
+
+<div class="vb">
+<div class="vb-head">
+<section aria-label="The Problem in One Figure" class="headline">
+<p aria-hidden="true" class="hl-fig"><span data-count="49.7">49.7</span>%</p>
+<p class="hl-text">Nearly half of Indian household borrowing is for consumption, not for building assets.</p>
+<p class="hl-src">Source: RBI Financial Stability Report, June 2026, para 1.65 (March 2026).<a aria-label="Source 1" class="ref" href="#src-1">[1]</a></p>
+<p class="hl-means">Borrowing to spend is repaid from future income, with interest. Until the loan ends, every EMI is money that cannot be invested.</p>
+</section>
+<div class="cta">
+<a class="btn btn-primary" href="../../get-started/index.html">Start Investing</a>
+<a class="btn btn-secondary" data-fit="" href="../../mutual-funds/explore/index.html#cat=flexi-cap,large-cap,large-and-mid-cap,index">See Funds That Fit</a>
+<a class="btn btn-ghost" href="../../contact/index.html">Speak to Us</a>
+</div>
+</div>
+<aside aria-labelledby="stand" class="vb-rail" id="where-you-stand">
+<h2 id="stand">What Share of Your Income Goes to EMIs?</h2>
+<p class="note">Example: a household taking home ₹1,20,000 a month, with a ₹50,00,000 home loan at 7.61% and ₹5,000 a month to spare. Change the numbers to yours.</p>
+<section aria-labelledby="rHead" aria-live="polite" class="res" data-block="illustration">
+<span class="badge illus">Illustration</span>
+<h3 id="rHead">Both Paths, the Same ₹45,617 a Month for 20 Years</h3>
+<div class="res-grid" style="--cols: 3">
+<div class="card stat"><span class="stat__label">This Loan's EMI</span><span class="stat__value" id="s0">₹40,617</span></div><div class="card stat"><span class="stat__label">EMIs Take of Income</span><span class="stat__value" id="s1">33.8%</span></div><div class="card stat"><span class="stat__label">Interest Saved by Prepaying</span><span class="stat__value" id="s2">₹11,76,974</span></div><div class="card stat"><span class="stat__label">Loan Closes Earlier By</span><span class="stat__value" id="s3">4 Years 4 Months</span></div><div class="card stat"><span class="stat__label">Prepay, Then Invest</span><span class="stat__value" id="s4">₹31,30,620</span></div><div class="card stat"><span class="stat__label">Invest Alongside</span><span class="stat__value" id="s5">₹49,95,740</span></div>
+</div>
+<p class="note" id="rNote">Investment values are at the end of the loan's 20 years, at the assumed return, before tax. Prepaying saves the loan's interest for certain; an investment's return can be higher or lower than the loan's rate, and can be negative.</p>
+<svg aria-label="Prepay, Then Invest and Invest Alongside by year" class="chart" height="180" id="chart" role="img" viewbox="0 0 308 180" width="308"><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="8.0" y="150.0"></rect><rect fill="var(--chart-1)" height="1.8" rx="1" width="6.3" x="15.3" y="148.2"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="22.6" y="150.0"></rect><rect fill="var(--chart-1)" height="3.8" rx="1" width="6.3" x="29.9" y="146.2"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="37.2" y="150.0"></rect><rect fill="var(--chart-1)" height="6.1" rx="1" width="6.3" x="44.5" y="143.9"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="51.8" y="150.0"></rect><rect fill="var(--chart-1)" height="8.7" rx="1" width="6.3" x="59.1" y="141.3"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="66.4" y="150.0"></rect><rect fill="var(--chart-1)" height="11.6" rx="1" width="6.3" x="73.7" y="138.4"></rect><text text-anchor="middle" x="73.2" y="172">5</text><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="81.0" y="150.0"></rect><rect fill="var(--chart-1)" height="14.8" rx="1" width="6.3" x="88.3" y="135.2"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="95.6" y="150.0"></rect><rect fill="var(--chart-1)" height="18.5" rx="1" width="6.3" x="102.9" y="131.5"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="110.2" y="150.0"></rect><rect fill="var(--chart-1)" height="22.6" rx="1" width="6.3" x="117.5" y="127.4"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="124.8" y="150.0"></rect><rect fill="var(--chart-1)" height="27.3" rx="1" width="6.3" x="132.1" y="122.7"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="139.4" y="150.0"></rect><rect fill="var(--chart-1)" height="32.6" rx="1" width="6.3" x="146.7" y="117.4"></rect><text text-anchor="middle" x="146.2" y="172">10</text><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="154.0" y="150.0"></rect><rect fill="var(--chart-1)" height="38.5" rx="1" width="6.3" x="161.3" y="111.5"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="168.6" y="150.0"></rect><rect fill="var(--chart-1)" height="45.2" rx="1" width="6.3" x="175.9" y="104.8"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="183.2" y="150.0"></rect><rect fill="var(--chart-1)" height="52.7" rx="1" width="6.3" x="190.5" y="97.3"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="197.8" y="150.0"></rect><rect fill="var(--chart-1)" height="61.2" rx="1" width="6.3" x="205.1" y="88.8"></rect><rect fill="var(--chart-3)" height="0.0" rx="1" width="6.3" x="212.4" y="150.0"></rect><rect fill="var(--chart-1)" height="70.7" rx="1" width="6.3" x="219.7" y="79.3"></rect><text text-anchor="middle" x="219.2" y="172">15</text><rect fill="var(--chart-3)" height="5.4" rx="1" width="6.3" x="227.0" y="144.6"></rect><rect fill="var(--chart-1)" height="81.5" rx="1" width="6.3" x="234.3" y="68.5"></rect><rect fill="var(--chart-3)" height="22.4" rx="1" width="6.3" x="241.6" y="127.6"></rect><rect fill="var(--chart-1)" height="93.6" rx="1" width="6.3" x="248.9" y="56.4"></rect><rect fill="var(--chart-3)" height="41.7" rx="1" width="6.3" x="256.2" y="108.3"></rect><rect fill="var(--chart-1)" height="107.3" rx="1" width="6.3" x="263.5" y="42.7"></rect><rect fill="var(--chart-3)" height="63.3" rx="1" width="6.3" x="270.8" y="86.7"></rect><rect fill="var(--chart-1)" height="122.7" rx="1" width="6.3" x="278.1" y="27.3"></rect><rect fill="var(--chart-3)" height="87.7" rx="1" width="6.3" x="285.4" y="62.3"></rect><rect fill="var(--chart-1)" height="140.0" rx="1" width="6.3" x="292.7" y="10.0"></rect><text text-anchor="middle" x="292.2" y="172">20</text></svg>
+<div class="legend"><span><i class="sw sw-a"></i>Prepay, Then Invest</span><span><i class="sw sw-b"></i>Invest Alongside</span></div>
+<p class="k1">This calculator is an illustration of compounding at the rate you choose. It does not show, predict or promise the returns of any scheme. Actual returns vary and can be negative. Past performance may or may not be sustained in future and is not a guarantee of any future returns. Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p>
+</section>
+<details class="fold vb-inputs" open=""><summary>Change the Numbers</summary>
+<form aria-label="What Share of Your Income Goes to EMIs? inputs" class="card calcform" id="calcForm">
+<div class="field">
+<span class="flabel" id="presetsLbl">Example Loan</span>
+<div aria-labelledby="presetsLbl" class="segmented" data-presets="" role="group">
+<button aria-pressed="true" data-note="A household taking home ₹1,20,000 a month, with a ₹50,00,000 home loan at 7.61% and ₹5,000 a month to spare." data-preset='{"extra": 5000, "inc": 120000, "loan": 5000000, "lrate": 7.61, "other": 0, "yrs": 20}' type="button">Home Loan</button><button aria-pressed="false" data-note="A car loan of ₹8,00,000. RBI's average rate on new vehicle loans, August 2026. A common car-loan term." data-preset='{"loan": 800000, "lrate": 9.57, "yrs": 7}' type="button">Car Loan</button><button aria-pressed="false" data-note="A personal loan of ₹5,00,000. RBI's average rate on new &quot;other personal loans&quot;, August 2026. A common personal-loan term." data-preset='{"loan": 500000, "lrate": 10.41, "yrs": 5}' type="button">Personal Loan</button>
+</div>
+<p class="basis" id="presetNote">A household taking home ₹1,20,000 a month, with a ₹50,00,000 home loan at 7.61% and ₹5,000 a month to spare.</p>
+</div>
+<div class="field">
+<label class="flabel" for="inc">Monthly Take-Home Income (₹)</label>
+<div class="row2"><input aria-label="Monthly Take-Home Income (₹) slider" data-for="inc" max="1000000" min="10000" step="1000" type="range" value="120000"/><input class="input" data-f="inc" id="inc" max="100000000" min="1000" step="1000" type="number" value="120000"/></div>
+</div>
+<div class="field">
+<label class="flabel" for="other">Other EMIs a Month (₹)</label>
+<div class="row2"><input aria-label="Other EMIs a Month (₹) slider" data-for="other" max="200000" min="0" step="500" type="range" value="0"/><input class="input" data-f="other" id="other" max="10000000" min="0" step="500" type="number" value="0"/></div>
+<p class="basis">EMIs on any other loans, so the share of income counts all of them.</p>
+</div>
+<div class="field">
+<label class="flabel" for="loan">Loan Outstanding (₹)</label>
+<div class="row2"><input aria-label="Loan Outstanding (₹) slider" data-for="loan" max="20000000" min="50000" step="50000" type="range" value="5000000"/><input class="input" data-f="loan" id="loan" max="1000000000" min="10000" step="10000" type="number" value="5000000"/></div>
+</div>
+<div class="field">
+<label class="flabel" for="lrate">Loan Interest Rate (% a Year)</label>
+<div class="row2"><input aria-label="Loan Interest Rate (% a Year) slider" data-for="lrate" max="24" min="5" step="0.01" type="range" value="7.61"/><input class="input" data-f="lrate" id="lrate" max="30" min="1" step="0.01" type="number" value="7.61"/></div>
+<p class="basis">Not a return, so the 2% to 13% limit does not apply. RBI's average rates on new loans in August 2026: home loans 7.61%, vehicle loans 9.57%, other personal loans 10.41%.</p>
+</div>
+<div class="field">
+<label class="flabel" for="yrs">Years Left on the Loan</label>
+<div class="row2"><input aria-label="Years Left on the Loan slider" data-for="yrs" max="30" min="1" step="1" type="range" value="20"/><input class="input" data-f="yrs" id="yrs" max="30" min="1" step="1" type="number" value="20"/></div>
+</div>
+<div class="field">
+<label class="flabel" for="extra">Extra a Month to Prepay or Invest (₹)</label>
+<div class="row2"><input aria-label="Extra a Month to Prepay or Invest (₹) slider" data-for="extra" max="100000" min="0" step="500" type="range" value="5000"/><input class="input" data-f="extra" id="extra" max="10000000" min="0" step="500" type="number" value="5000"/></div>
+</div>
+<div class="field">
+<span class="flabel" id="al-ret">Asset Class for the Investment</span>
+<div aria-labelledby="al-ret" class="segmented" data-picker="ret" role="group">
+<button aria-pressed="true" data-basis="Assumed 12% a year. For reference, the mean 10-year rolling return of the Nifty 50, 1 Jun 2013 to 30 May 2023, was 12.93% (AMFI)." data-v="12" type="button">Equity</button><button aria-pressed="false" data-basis="Assumed 10% a year. For reference, the mean 10-year rolling return of a 50:50 Nifty 50 and 10-year G-Sec mix, 1 Jun 2013 to 30 May 2023, was 10.07% (AMFI)." data-v="10" type="button">Hybrid</button><button aria-pressed="false" data-basis="Assumed 7% a year. For reference, the mean 10-year rolling return of the 10-year G-Sec, 1 Jun 2013 to 30 May 2023, was 7.20% (AMFI)." data-v="7" type="button">Debt</button>
+</div>
+<label class="flabel sp" for="ret">Assumed Return on the Investment (% a Year)</label>
+<div class="row2"><input aria-label="Assumed Return on the Investment (% a Year) slider" data-for="ret" max="13" min="2" step="0.5" type="range" value="12"/><input class="input" data-f="ret" data-rate="" id="ret" max="13" min="2" step="0.5" type="number" value="12"/></div>
+<p class="basis" id="basis-ret">Assumed 12% a year. For reference, the mean 10-year rolling return of the Nifty 50, 1 Jun 2013 to 30 May 2023, was 12.93% (AMFI).</p>
+</div>
+</form>
+</details>
+<details class="fold"><summary>Year-by-Year Illustration</summary>
+<div class="table-wrap"><table class="table table-stack" data-calc="" id="ytab">
+<thead><tr><th scope="col">Year</th><th scope="col">Loan Left, EMI Only</th><th scope="col">Loan Left, Prepaying</th><th scope="col">Investment, Prepay Path</th><th scope="col">Investment, Invest Alongside</th></tr></thead>
+<tbody><tr><td data-label="Year">1</td><td class="num" data-label="Loan Left, EMI Only">₹48,89,292</td><td class="num" data-label="Loan Left, Prepaying">₹48,27,154</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹64,047</td></tr><tr><td data-label="Year">2</td><td class="num" data-label="Loan Left, EMI Only">₹47,69,859</td><td class="num" data-label="Loan Left, Prepaying">₹46,40,686</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹1,36,216</td></tr><tr><td data-label="Year">3</td><td class="num" data-label="Loan Left, EMI Only">₹46,41,013</td><td class="num" data-label="Loan Left, Prepaying">₹44,39,523</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹2,17,538</td></tr><tr><td data-label="Year">4</td><td class="num" data-label="Loan Left, EMI Only">₹45,02,013</td><td class="num" data-label="Loan Left, Prepaying">₹42,22,505</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹3,09,174</td></tr><tr><td data-label="Year">5</td><td class="num" data-label="Loan Left, EMI Only">₹43,52,057</td><td class="num" data-label="Loan Left, Prepaying">₹39,88,384</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹4,12,432</td></tr><tr><td data-label="Year">6</td><td class="num" data-label="Loan Left, EMI Only">₹41,90,284</td><td class="num" data-label="Loan Left, Prepaying">₹37,35,811</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹5,28,785</td></tr><tr><td data-label="Year">7</td><td class="num" data-label="Loan Left, EMI Only">₹40,15,761</td><td class="num" data-label="Loan Left, Prepaying">₹34,63,333</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹6,59,895</td></tr><tr><td data-label="Year">8</td><td class="num" data-label="Loan Left, EMI Only">₹38,27,484</td><td class="num" data-label="Loan Left, Prepaying">₹31,69,381</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹8,07,633</td></tr><tr><td data-label="Year">9</td><td class="num" data-label="Loan Left, EMI Only">₹36,24,369</td><td class="num" data-label="Loan Left, Prepaying">₹28,52,262</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹9,74,108</td></tr><tr><td data-label="Year">10</td><td class="num" data-label="Loan Left, EMI Only">₹34,05,245</td><td class="num" data-label="Loan Left, Prepaying">₹25,10,151</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹11,61,695</td></tr><tr><td data-label="Year">11</td><td class="num" data-label="Loan Left, EMI Only">₹31,68,853</td><td class="num" data-label="Loan Left, Prepaying">₹21,41,077</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹13,73,074</td></tr><tr><td data-label="Year">12</td><td class="num" data-label="Loan Left, EMI Only">₹29,13,830</td><td class="num" data-label="Loan Left, Prepaying">₹17,42,916</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹16,11,261</td></tr><tr><td data-label="Year">13</td><td class="num" data-label="Loan Left, EMI Only">₹26,38,708</td><td class="num" data-label="Loan Left, Prepaying">₹13,13,375</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹18,79,656</td></tr><tr><td data-label="Year">14</td><td class="num" data-label="Loan Left, EMI Only">₹23,41,903</td><td class="num" data-label="Loan Left, Prepaying">₹8,49,982</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹21,82,090</td></tr><tr><td data-label="Year">15</td><td class="num" data-label="Loan Left, EMI Only">₹20,21,708</td><td class="num" data-label="Loan Left, Prepaying">₹3,50,068</td><td class="num" data-label="Investment, Prepay Path">₹0</td><td class="num" data-label="Investment, Invest Alongside">₹25,22,880</td></tr><tr><td data-label="Year">16</td><td class="num" data-label="Loan Left, EMI Only">₹16,76,277</td><td class="num" data-label="Loan Left, Prepaying">₹0</td><td class="num" data-label="Investment, Prepay Path">₹1,92,233</td><td class="num" data-label="Investment, Invest Alongside">₹29,06,891</td></tr><tr><td data-label="Year">17</td><td class="num" data-label="Loan Left, EMI Only">₹13,03,622</td><td class="num" data-label="Loan Left, Prepaying">₹0</td><td class="num" data-label="Investment, Prepay Path">₹8,00,932</td><td class="num" data-label="Investment, Invest Alongside">₹33,39,604</td></tr><tr><td data-label="Year">18</td><td class="num" data-label="Loan Left, EMI Only">₹9,01,598</td><td class="num" data-label="Loan Left, Prepaying">₹0</td><td class="num" data-label="Investment, Prepay Path">₹14,86,828</td><td class="num" data-label="Investment, Invest Alongside">₹38,27,196</td></tr><tr><td data-label="Year">19</td><td class="num" data-label="Loan Left, EMI Only">₹4,67,889</td><td class="num" data-label="Loan Left, Prepaying">₹0</td><td class="num" data-label="Investment, Prepay Path">₹22,59,714</td><td class="num" data-label="Investment, Invest Alongside">₹43,76,627</td></tr><tr><td data-label="Year">20</td><td class="num" data-label="Loan Left, EMI Only">₹0</td><td class="num" data-label="Loan Left, Prepaying">₹0</td><td class="num" data-label="Investment, Prepay Path">₹31,30,620</td><td class="num" data-label="Investment, Invest Alongside">₹49,95,740</td></tr></tbody>
+</table></div>
+</details>
+<details class="fold"><summary>Where the Example’s Numbers Come From</summary>
+<h4>Home Loan</h4>
+<dl class="exl"><dt>Monthly Take-Home Income: ₹1,20,000 <span class="badge">Assumption</span></dt><dd>Enough to carry the home loan's EMI and a household's ₹40,000 a month of spending, with some to spare.</dd><dt>Other EMIs a Month: ₹0 <span class="badge">Assumption</span></dt><dd>No other loans; the calculator works out this loan's EMI itself.</dd><dt>Loan Outstanding: ₹50,00,000 <span class="badge">Assumption</span></dt><dd>Loans of ₹50 Lakhs and above now make up 44.7% of the housing-loan stock.<a aria-label="Source 1" class="ref" href="#src-1">[1]</a></dd><dt>Loan Interest Rate: 7.61%</dt><dd>RBI's average rate on new home loans, August 2026.<a aria-label="Source 3" class="ref" href="#src-3">[3]</a></dd><dt>Years Left on the Loan: 20 <span class="badge">Assumption</span></dt><dd>A common home-loan term.</dd><dt>Extra a Month to Prepay or Invest: ₹5,000 <span class="badge">Assumption</span></dt><dd>An amount to prepay or invest each month.</dd></dl><h4>Car Loan</h4>
+<dl class="exl"><dt>Loan Outstanding: ₹8,00,000 <span class="badge">Assumption</span></dt><dd>A car loan of ₹8,00,000.</dd><dt>Loan Interest Rate: 9.57%</dt><dd>RBI's average rate on new vehicle loans, August 2026.<a aria-label="Source 3" class="ref" href="#src-3">[3]</a></dd><dt>Years Left on the Loan: 7 <span class="badge">Assumption</span></dt><dd>A common car-loan term.</dd></dl><h4>Personal Loan</h4>
+<dl class="exl"><dt>Loan Outstanding: ₹5,00,000 <span class="badge">Assumption</span></dt><dd>A personal loan of ₹5,00,000.</dd><dt>Loan Interest Rate: 10.41%</dt><dd>RBI's average rate on new "other personal loans", August 2026.<a aria-label="Source 3" class="ref" href="#src-3">[3]</a></dd><dt>Years Left on the Loan: 5 <span class="badge">Assumption</span></dt><dd>A common personal-loan term.</dd></dl>
+<p class="note">Values marked Assumption are our choice for the example. The return rates are the asset-class defaults, with their basis under each rate.</p>
+</details>
+</aside>
+<div class="gapbar"><span>EMIs take <b class="m" data-m="s1">33.8%</b> of your income</span><a class="btn btn-secondary btn-sm" href="#where-you-stand">Edit Your Numbers</a></div>
+<div class="vb-main">
+<section aria-labelledby="why" class="story" data-story="">
+<h2 id="why">Why EMIs Pile Up: Borrowing to Spend</h2>
+<ol class="steps">
+<li class="step"><h3>Loans Are Growing Fast</h3><p>Bank personal loans reached ₹72,87,218 Crores in August 2026, up 16.9% in a year. Vehicle loans grew fastest.<a aria-label="Source 2" class="ref" href="#src-2">[2]</a></p>
+<figure class="step-fig"><svg aria-label="Growth in bank personal loans by type, in the year to August 2026: Vehicle loans: 19.7%; Other personal loans: 15.0%; Education loans: 13.2%; Housing loans: 11.1%; Credit card outstanding: 3.6%" class="schart" height="250" role="img" viewbox="0 0 300 250" width="300"><text x="2" y="14">Vehicle loans</text><rect class="chbar" height="16" rx="2" width="255.3" x="0" y="22"></rect><text class="val" x="261.3" y="35">19.7%</text><text x="2" y="64">Other personal loans</text><rect class="chbar" height="16" rx="2" width="194.4" x="0" y="72"></rect><text class="val" x="200.4" y="85">15.0%</text><text x="2" y="114">Education loans</text><rect class="chbar" height="16" rx="2" width="171.1" x="0" y="122"></rect><text class="val" x="177.1" y="135">13.2%</text><text x="2" y="164">Housing loans</text><rect class="chbar" height="16" rx="2" width="143.8" x="0" y="172"></rect><text class="val" x="149.8" y="185">11.1%</text><text x="2" y="214">Credit card outstanding</text><rect class="chbar" height="16" rx="2" width="46.7" x="0" y="222"></rect><text class="val" x="52.7" y="235">3.6%</text></svg><figcaption>Growth in the year to 31 Aug 2026. Source: RBI, Sectoral Deployment of Bank Credit, 31 Aug 2026.<a aria-label="Source 2" class="ref" href="#src-2">[2]</a></figcaption></figure></li>
+<li class="step"><h3>Half of Borrowing Is for Consumption</h3><p>Of what Indian households owe, 49.7% was borrowed for consumption, 33.5% to create assets and 16.8% for productive use.<a aria-label="Source 1" class="ref" href="#src-1">[1]</a></p>
+<figure class="step-fig"><svg aria-label="Household borrowing by purpose, March 2026: Consumption: 49.7%; Asset creation: 33.5%; Productive use: 16.8%" class="schart" height="150" role="img" viewbox="0 0 300 150" width="300"><text x="2" y="14">Consumption</text><rect class="chbar" height="16" rx="2" width="255.3" x="0" y="22"></rect><text class="val" x="261.3" y="35">49.7%</text><text x="2" y="64">Asset creation</text><rect class="chbar" height="16" rx="2" width="172.1" x="0" y="72"></rect><text class="val" x="178.1" y="85">33.5%</text><text x="2" y="114">Productive use</text><rect class="chbar" height="16" rx="2" width="86.3" x="0" y="122"></rect><text class="val" x="92.3" y="135">16.8%</text></svg><figcaption>Household borrowing by purpose, March 2026, read from RBI's chart. Source: RBI Financial Stability Report, June 2026, March 2026.<a aria-label="Source 1" class="ref" href="#src-1">[1]</a></figcaption></figure></li>
+<li class="step"><h3>Consumer Loans Grew Fastest Since 2019</h3><p>Since March 2019, households' non-housing retail loans have grown 3.8 times; home loans 2.4 times.<a aria-label="Source 1" class="ref" href="#src-1">[1]</a></p>
+<figure class="step-fig"><svg aria-label="Household borrowing, index March 2019 = 100: Non-housing retail: 376; Agriculture and business: 306; Housing: 239" class="schart" height="150" role="img" viewbox="0 0 300 150" width="300"><text x="2" y="14">Non-housing retail</text><rect class="chbar" height="16" rx="2" width="269.8" x="0" y="22"></rect><text class="val" x="275.8" y="35">376</text><text x="2" y="64">Agriculture and business</text><rect class="chbar" height="16" rx="2" width="219.6" x="0" y="72"></rect><text class="val" x="225.6" y="85">306</text><text x="2" y="114">Housing</text><rect class="chbar" height="16" rx="2" width="171.5" x="0" y="122"></rect><text class="val" x="177.5" y="135">239</text></svg><figcaption>Outstanding household borrowing in March 2026, index March 2019 = 100, read from RBI's chart. Source: RBI Financial Stability Report, June 2026, March 2026.<a aria-label="Source 1" class="ref" href="#src-1">[1]</a></figcaption></figure></li>
+<li class="step"><h3>A Long Loan Costs More Than It Looks</h3><p>At RBI's average rates on new loans, the interest on a 20-year home loan adds up to 95% of the amount borrowed. On a 5-year personal loan it is 29%.<a aria-label="Source 3" class="ref" href="#src-3">[3]</a></p>
+<figure class="step-fig"><svg aria-label="Total interest as a share of the amount borrowed: Home loan, 20 years at 7.61%: 95%; Car loan, 7 years at 9.57%: 38%; Personal loan, 5 years at 10.41%: 29%" class="schart" height="150" role="img" viewbox="0 0 300 150" width="300"><text x="2" y="14">Home loan, 20 years at 7.61%</text><rect class="chbar" height="16" rx="2" width="252.9" x="0" y="22"></rect><text class="val" x="258.9" y="35">95%</text><text x="2" y="64">Car loan, 7 years at 9.57%</text><rect class="chbar" height="16" rx="2" width="101.2" x="0" y="72"></rect><text class="val" x="107.2" y="85">38%</text><text x="2" y="114">Personal loan, 5 years at 10.41%</text><rect class="chbar" height="16" rx="2" width="77.2" x="0" y="122"></rect><text class="val" x="83.2" y="135">29%</text></svg><figcaption>Total interest as a share of the amount borrowed, derived at RBI's August 2026 rates on new loans. Worked out by us: Total interest ÷ amount borrowed, where total interest = EMI × months − amount, and EMI = P × r × (1 + r)^n ÷ ((1 + r)^n − 1). Source: RBI, Lending and Deposit Rates, August 2026 rates.<a aria-label="Source 3" class="ref" href="#src-3">[3]</a></figcaption></figure></li>
+</ol>
+<p class="story-end">For most households, EMIs now compete with saving. Across households, loan repayments take about 9% of monthly spending, the same share as investments.<a aria-label="Source 4" class="ref" href="#src-4">[4]</a></p>
+</section>
+<section aria-labelledby="close">
+<h2 id="close">Prepay Your Loan or Invest? Working It Out</h2>
+<ol class="close-steps">
+<li><b>Know your share.</b> At the calculator's numbers, EMIs take <b class="m" data-m="s1">33.8%</b> of your take-home income. Many lenders use 40% as a rule of thumb when deciding how much to lend. It is not an RBI rule, and every rupee of EMI is a rupee not invested.</li>
+<li><b>See both paths for the same outgo.</b> Prepaying <b class="m" data-m="rextra">₹5,000</b> a month saves <b class="m" data-m="s2">₹11,76,974</b> of interest and closes the loan <b class="m" data-m="s3">4 Years 4 Months</b> earlier; investing the whole amount after that illustrates <b class="m" data-m="s4">₹31,30,620</b> by the loan's original end. Investing the <b class="m" data-m="rextra">₹5,000</b> alongside instead illustrates <b class="m" data-m="s5">₹49,95,740</b>.</li>
+<li><b>Weigh a certain saving against an uncertain return.</b> A prepayment saves the loan's rate for certain. An investment's return is not known in advance: it can be higher or lower than the loan's rate, and it can be negative. The calculator shows both, with no verdict.</li>
+<li><b>Short, costly loans first.</b> RBI's average rates on new loans in August 2026: home loans 7.61%, vehicle loans 9.57%, other personal loans 10.41%.<a aria-label="Source 3" class="ref" href="#src-3">[3]</a> Personal and car loans also run only a few years, which leaves an investment little time to make up for the rate. Many people clear these first: build the prepayment in a liquid fund, then pay it to the lender in one go.</li>
+<li><b>Beside a long home loan, a SIP is the other path.</b> Over 15 to 30 years, an equity SIP has time to ride out market falls. Home-loan interest (up to ₹2,00,000 a year on a home you live in) and principal (within the ₹1,50,000 limit of section 123) reduce tax only in the old tax regime.<a aria-label="Source 7" class="ref" href="#src-7">[7]</a> The calculator leaves tax out.</li>
+<li><b>Check the charges before you prepay.</b> Since 1 Jan 2026, banks and NBFCs cannot charge an individual for paying off a floating-rate loan taken for purposes other than business early, in part or in full. This applies to existing floating-rate term loans too.<a aria-label="Source 5" class="ref" href="#src-5">[5]</a><a aria-label="Source 6" class="ref" href="#src-6">[6]</a> A fixed-rate loan may carry a pre-payment charge, but only if the lender disclosed it in the sanction letter and the Key Facts Statement, and only on the amount prepaid.<a aria-label="Source 5" class="ref" href="#src-5">[5]</a><a aria-label="Source 6" class="ref" href="#src-6">[6]</a></li>
+<li><b>Keep an emergency fund first.</b> A few months of expenses set aside means a lost month of income does not become a missed EMI.</li>
+</ol>
+</section>
+<section aria-labelledby="products">
+<h2 id="products">Fund Categories While You Repay a Loan</h2>
+<p data-years="yrs">Which categories fit depends on the loan. Your loan has <b><b class="m" data-m="y">20</b> years</b> left; the matching card is marked.</p>
+<div class="pcards">
+<div class="card pcard lit-item" data-hi="8" data-href="../../mutual-funds/explore/index.html#cat=liquid" data-lo="0">
+<p class="pspan">Loans of up to 7 years <span class="badge lit-badge">Matches Your Numbers</span></p>
+<h3>Personal and Car Loans: Prepay First</h3>
+<p>Short loans cost more. To prepay in one go, build the amount in a Liquid Fund and pay it to the lender once it is enough. A liquid fund holds very short-term debt; its value can still fall. The rule-based <a href="../../mutual-funds/screens/parking-surplus-cash/index.html">Parking Surplus Cash</a> screen lists more.</p>
+<a href="../../mutual-funds/explore/index.html#cat=liquid">See 39 Schemes in Explore Funds</a>
+</div>
+<div class="card pcard lit-item lit" data-hi="99" data-href="../../mutual-funds/explore/index.html#cat=flexi-cap,large-cap,large-and-mid-cap,index" data-lo="8">
+<p class="pspan">Loans of more than 7 years <span class="badge lit-badge">Matches Your Numbers</span></p>
+<h3>Home Loans: Invest Alongside</h3>
+<p>Beside a loan of 15 to 30 years, a monthly SIP in long-horizon equity categories (Flexi Cap, Large Cap, Large &amp; Mid Cap and Index Funds) has the years to ride out market falls.</p>
+<a href="../../mutual-funds/explore/index.html#cat=flexi-cap,large-cap,large-and-mid-cap,index">See 355 Schemes in Explore Funds</a>
+</div>
+</div>
+<p class="note">The categories are described in general. This does not consider your goals, risk profile or tax position. Please speak to us for an assessment of suitability before investing, and read the scheme documents.</p>
+</section>
+<section aria-labelledby="faq" class="faq">
+<h2 id="faq">EMI and Loan Questions People Ask</h2>
+<details><summary>Should I prepay my home loan or invest in a SIP?</summary><p>The calculator shows both paths for the same monthly outgo. At its numbers, prepaying and then investing illustrates <b class="m" data-m="s4">₹31,30,620</b> by the loan's end, and investing alongside <b class="m" data-m="s5">₹49,95,740</b>. Prepaying saves the loan's interest for certain; investing may end higher or lower, and its returns are not guaranteed. Tax, an emergency fund and how you feel about owing money matter too.</p></details>
+<details><summary>What is the 40% EMI rule?</summary><p>A rule of thumb some lenders use when deciding how much to lend: all EMIs together up to about 40% of take-home income. It is not an RBI rule. At the calculator's numbers, your EMIs take <b class="m" data-m="s1">33.8%</b>.</p></details>
+<details><summary>Can a bank charge me for prepaying a loan?</summary><p>Since 1 Jan 2026, banks and NBFCs cannot charge an individual for paying off a floating-rate loan taken for purposes other than business early, in part or in full. This applies to existing floating-rate term loans too.<a aria-label="Source 5" class="ref" href="#src-5">[5]</a><a aria-label="Source 6" class="ref" href="#src-6">[6]</a> A fixed-rate loan may carry a pre-payment charge, but only if the lender disclosed it in the sanction letter and the Key Facts Statement, and only on the amount prepaid.<a aria-label="Source 5" class="ref" href="#src-5">[5]</a><a aria-label="Source 6" class="ref" href="#src-6">[6]</a> Your loan agreement and Key Facts Statement say which applies.</p></details>
+<details><summary>What if I pay 2 extra EMIs every year?</summary><p>That is about one-sixth of an EMI more each month. In the worked example, ₹6,769 extra a month on the ₹40,617 EMI closes the loan 5 years 5 months earlier and saves ₹14,56,868 of interest. Enter your own extra amount above to see the effect.</p></details>
+<details><summary>How can I reduce the EMI on an existing personal loan?</summary><p>Prepaying part of it lowers what you owe, so the EMI or the term can come down; ask the lender which it will change. A longer term lowers the EMI but raises the total interest. Keep enough aside for emergencies first, and check for a charge on a fixed-rate loan.</p></details>
+<details><summary>Does home-loan interest reduce tax in the new regime?</summary><p>No. Home-loan interest (up to ₹2,00,000 a year on a home you live in) and principal (within the ₹1,50,000 limit of section 123) reduce tax only in the old tax regime.<a aria-label="Source 7" class="ref" href="#src-7">[7]</a> The <a href="../../calculators/tax-regime/index.html">Old vs New Tax Regime Calculator</a> shows both regimes for your income. Based on income-tax rules in force on 29 Sep 2026. This is general information, not tax advice. Please consult a tax professional.</p></details>
+</section>
+<section aria-labelledby="read-and-share">
+<h2 id="read-and-share">Read and Share</h2>
+<p class="note">Official documents, linked to their publishers. We do not host copies.</p>
+<ul class="pdfs">
+<li class="pdf">
+<div class="pdf-main">
+<a class="pdf-title" href="https://rbikehtahai.rbi.org.in/pdf/Alert-family-English.pdf" rel="noopener" target="_blank">The Alert Family – A Booklet on Financial Awareness<span class="vh"> (opens in a new tab)</span></a>
+<p class="pdf-meta">RBI · No date printed (file of 21 Aug 2024) · 60 pages, 5.49 MB · English; Hindi (18 MB) and 11 other languages</p>
+</div>
+<div class="pdf-act">
+<a class="btn btn-secondary" href="https://wa.me/?text=The%20Alert%20Family%20%E2%80%93%20A%20Booklet%20on%20Financial%20Awareness%20%28RBI%29%3A%20https%3A%2F%2Frbikehtahai.rbi.org.in%2Fpdf%2FAlert-family-English.pdf" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="16"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"></path></svg>Share on WhatsApp<span class="vh"> (opens in a new tab)</span></a>
+<button class="btn btn-ghost" data-copy="https://rbikehtahai.rbi.org.in/pdf/Alert-family-English.pdf" hidden="" type="button">Copy Link</button>
+</div>
+</li>
+<li class="pdf">
+<div class="pdf-main">
+<a class="pdf-title" href="https://www.rbi.org.in/commonman/images/FAME202426022024.pdf" rel="noopener" target="_blank">Financial Awareness Messages (FAME)<span class="vh"> (opens in a new tab)</span></a>
+<p class="pdf-meta">RBI · Fourth Edition, February 2024 · 60 pages, 6.59 MB · English; Hindi and 7 other languages</p>
+<p class="pdf-note">RBI's Ombudsman scheme is now RB-IOS 2026 (from 1 Jul 2026). You still complain at cms.rbi.org.in.</p>
+</div>
+<div class="pdf-act">
+<a class="btn btn-secondary" href="https://wa.me/?text=Financial%20Awareness%20Messages%20%28FAME%29%20%28RBI%29%3A%20https%3A%2F%2Fwww.rbi.org.in%2Fcommonman%2Fimages%2FFAME202426022024.pdf" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="16"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"></path></svg>Share on WhatsApp<span class="vh"> (opens in a new tab)</span></a>
+<button class="btn btn-ghost" data-copy="https://www.rbi.org.in/commonman/images/FAME202426022024.pdf" hidden="" type="button">Copy Link</button>
+</div>
+</li>
+<li class="pdf">
+<div class="pdf-main">
+<a class="pdf-title" href="https://ncfe.org.in/wp-content/uploads/2023/12/fl-loans.pdf" rel="noopener" target="_blank">Financial Literacy: Loans<span class="vh"> (opens in a new tab)</span></a>
+<p class="pdf-meta">NCFE · No date printed (file of January 2017) · 6 pages, 1.54 MB · English</p>
+</div>
+<div class="pdf-act">
+<a class="btn btn-secondary" href="https://wa.me/?text=Financial%20Literacy%3A%20Loans%20%28NCFE%29%3A%20https%3A%2F%2Fncfe.org.in%2Fwp-content%2Fuploads%2F2023%2F12%2Ffl-loans.pdf" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="16"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"></path></svg>Share on WhatsApp<span class="vh"> (opens in a new tab)</span></a>
+<button class="btn btn-ghost" data-copy="https://ncfe.org.in/wp-content/uploads/2023/12/fl-loans.pdf" hidden="" type="button">Copy Link</button>
+</div>
+</li>
+<li class="pdf">
+<div class="pdf-main">
+<a class="pdf-title" href="https://rbidocs.rbi.org.in/rdocs/faqs/PDFs/RBIOS01072026.PDF" rel="noopener" target="_blank">Frequently Asked Questions – Reserve Bank – Integrated Ombudsman Scheme, 2026<span class="vh"> (opens in a new tab)</span></a>
+<p class="pdf-meta">RBI · 1 Jul 2026 · 10 pages, 0.16 MB · English</p>
+</div>
+<div class="pdf-act">
+<a class="btn btn-secondary" href="https://wa.me/?text=Frequently%20Asked%20Questions%20%E2%80%93%20Reserve%20Bank%20%E2%80%93%20Integrated%20Ombudsman%20Scheme%2C%202026%20%28RBI%29%3A%20https%3A%2F%2Frbidocs.rbi.org.in%2Frdocs%2Ffaqs%2FPDFs%2FRBIOS01072026.PDF" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="16"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"></path></svg>Share on WhatsApp<span class="vh"> (opens in a new tab)</span></a>
+<button class="btn btn-ghost" data-copy="https://rbidocs.rbi.org.in/rdocs/faqs/PDFs/RBIOS01072026.PDF" hidden="" type="button">Copy Link</button>
+</div>
+</li>
+</ul>
+<p aria-live="polite" class="vh" id="copied"></p>
+</section>
+<section aria-labelledby="related">
+<h2 id="related">Related Solutions</h2>
+<div class="linkgrid"><a class="card sol-emergency-fund" href="../emergency-fund/index.html">Emergency Fund<span class="card__meta">Could you pay your bills for 6 months if your income stopped?</span></a><a class="card sol-wealth" href="../wealth/index.html">Building Wealth<span class="card__meta">Will your savings grow faster than prices?</span></a><a class="card sol-know-yourself" href="../know-yourself/index.html">Know Yourself<span class="card__meta">Where should you start, given your goals, your debts and your nerve?</span></a></div>
+</section>
+<section aria-labelledby="next-step" class="nextstep">
+<h2 id="next-step">Your Next Step</h2>
+<p>Open an account on the investor platform, see the funds that fit your time frame, or speak to us for an assessment of suitability.</p>
+<div class="cta">
+<a class="btn btn-primary" href="../../get-started/index.html">Start Investing</a>
+<a class="btn btn-secondary" data-fit="" href="../../mutual-funds/explore/index.html#cat=flexi-cap,large-cap,large-and-mid-cap,index">See Funds That Fit</a>
+<a class="btn btn-ghost" href="../../contact/index.html">Speak to Us</a>
+</div>
+</section>
+<section aria-labelledby="sources" class="sources">
+<h2 id="sources">Sources</h2>
+<ol>
+<li id="src-1">RBI, Financial Stability Report, June 2026, paras 1.65–1.66, Charts 1.56 and 1.57, pp.44–45. 30 Jun 2026. <a href="https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/0FSRJUNE2026_300626A120EF6C37694C8C933181147F1379D7.PDF" rel="noopener" target="_blank">rbidocs.rbi.org.in<span class="vh"> (opens in a new tab)</span></a></li>
+<li id="src-2">RBI, Sectoral Deployment of Bank Credit – August 2026, Statement 1, items 4 to 4.9. 30 Sep 2026. <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63697" rel="noopener" target="_blank">rbi.org.in<span class="vh"> (opens in a new tab)</span></a></li>
+<li id="src-3">RBI, Lending and Deposit Rates of Scheduled Commercial Banks – September 2026, Table 9 (August 2026 data). 30 Sep 2026. <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63702" rel="noopener" target="_blank">rbi.org.in<span class="vh"> (opens in a new tab)</span></a></li>
+<li id="src-4">SEBI, Investor Survey 2025, Main Report, Figure 13.1, p.81. 20 Jan 2026. <a href="https://www.sebi.gov.in/sebi_data/commondocs/jan-2026/Investor%20Survey%202025%20Main%20Report.pdf" rel="noopener" target="_blank">sebi.gov.in<span class="vh"> (opens in a new tab)</span></a></li>
+<li id="src-5">RBI, Reserve Bank of India (Commercial Banks – Responsible Business Conduct) Directions, 2025, paras 352–353. 28 Nov 2025 (updated 1 Oct 2026). <a href="https://rbidocs.rbi.org.in/rdocs/notification/PDFs/170MD.PDF" rel="noopener" target="_blank">rbidocs.rbi.org.in<span class="vh"> (opens in a new tab)</span></a></li>
+<li id="src-6">RBI, Reserve Bank of India (Non-Banking Financial Companies – Responsible Business Conduct) Directions, 2025, paras 33–34. 28 Nov 2025 (updated 1 Jul 2026). <a href="https://rbidocs.rbi.org.in/rdocs/notification/PDFs/362MD26CA543937BA439A97E1BCFC08CF5808.PDF" rel="noopener" target="_blank">rbidocs.rbi.org.in<span class="vh"> (opens in a new tab)</span></a></li>
+<li id="src-7">CBDT, Income-tax Act, 2025, as amended by the Finance Act, 2026, sections 21–22, 123 and 202; Schedule XV. in force from 1 Apr 2026. <a href="https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf" rel="noopener" target="_blank">incometaxindia.gov.in<span class="vh"> (opens in a new tab)</span></a></li>
+</ol>
+</section>
+<div class="req"><p class="note">Based on income-tax rules in force on 29 Sep 2026. This is general information, not tax advice. Please consult a tax professional.</p></div>
+</div>
+</div>
+<script>
+(function () {
+/* Shared calculator helpers (included once per page, inside the page's IIFE). Mirrors sitegen/calcmath.py:
+   compute(v) returns {head, stats, rows, bars, note}; boot() wires the form and renders the result.
+   After each render the document gets an 'mh-calc' event with the result (the Solutions pages mirror it), and
+   window.mhCalc(over) recomputes with some fields changed, without touching the form; window.mhRead() gives the
+   field values the calculator is using. */
+var $ = function (id) { return document.getElementById(id); };
+function inr(v) { var n = Math.floor(Math.abs(v) + 0.5); return (v < 0 && n ? '-' : '') + '₹' + n.toLocaleString('en-IN'); }
+function pc1(v) { return v.toFixed(1) + '%'; }
+function pc(v) { return (+v) + '%'; }
+function years(n) { return (+n) + ' Year' + (n == 1 ? '' : 's'); }
+function dur(months) {
+  var y = Math.floor(months / 12), m = months % 12, out = [];
+  if (y) out.push(years(y));
+  if (m) out.push(m + ' Month' + (m == 1 ? '' : 's'));
+  return out.join(' ') || '0 Months';
+}
+function sipFv(p, n, r) { var i = r / 1200; return n > 0 ? p * (Math.pow(1 + i, n) - 1) / i * (1 + i) : 0; }
+function sipNeeded(gap, n, r) { var i = r / 1200; return gap > 0 && n > 0 ? gap * i / ((Math.pow(1 + i, n) - 1) * (1 + i)) : 0; }
+function isoDate(s) { var p = s.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); }
+
+function read() {
+  var v = {};
+  document.querySelectorAll('#calcForm [data-f]').forEach(function (el) {
+    if (el.type === 'number') {
+      var lo = +el.min, hi = +el.max, x = parseFloat(el.value);
+      if (isNaN(x)) x = lo;
+      v[el.dataset.f] = Math.min(hi, Math.max(lo, x));
+    } else v[el.dataset.f] = el.value;
+  });
+  var fl = $('flows');
+  if (fl) v.flows = Array.prototype.map.call(fl.tBodies[0].rows, function (tr) {
+    return [tr.querySelector('input[type=date]').value, tr.querySelector('select').value, parseFloat(tr.querySelector('input[type=number]').value) || 0];
+  });
+  return v;
+}
+
+function chartSvg(bars, W, H) {
+  if (!bars.length) return '';
+  var x0 = 8, top = 0;
+  bars.forEach(function (b) { top = Math.max(top, b[1], b[2]); });
+  top = top || 1;
+  var n = bars.length, slot = (W - x0) / n, bw = Math.max(1, slot / 2 - 1), step = n <= 15 ? 1 : n <= 60 ? 5 : 10, s = '';
+  bars.forEach(function (b, k) {
+    var x = x0 + k * slot, ha = b[1] / top * H, hb = b[2] / top * H;
+    s += '<rect x="' + x.toFixed(1) + '" y="' + (H - ha + 10).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + ha.toFixed(1) + '" rx="1" fill="var(--chart-3)"/>' +
+         '<rect x="' + (x + bw + 1).toFixed(1) + '" y="' + (H - hb + 10).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + hb.toFixed(1) + '" rx="1" fill="var(--chart-1)"/>';
+    if (step === 1 || b[0] % step === 0) s += '<text x="' + (x + bw + 0.5).toFixed(1) + '" y="' + (H + 32) + '" text-anchor="middle">' + b[0] + '</text>';
+  });
+  return s;
+}
+
+function render(r) {
+  $('rHead').textContent = r.head;
+  r.stats.forEach(function (s, k) { $('s' + k).textContent = s; });
+  $('rNote').textContent = r.note || '';
+  var tab = $('ytab');
+  if (tab) {
+    var heads = Array.prototype.map.call(tab.tHead.rows[0].cells, function (th) { return th.textContent; });
+    tab.tBodies[0].innerHTML = r.rows.map(function (row) {
+      return '<tr>' + row.map(function (c, k) { return '<td data-label="' + heads[k] + '"' + (k ? ' class="num"' : '') + '>' + c + '</td>'; }).join('') + '</tr>';
+    }).join('');
+  }
+  lastR = r;
+  drawChart(r);
+  document.dispatchEvent(new CustomEvent('mh-calc', { detail: r }));
+}
+
+/* The chart draws at the width it gets (spec 2.2), so its 12px labels stay 12px: its viewBox is as wide as the chart
+   (never wider), and up to 1.4 times the build's height on a wide screen. boot() draws it on load and again when its
+   width changes, with an 'mh-chart' event for mh.js's hit zones. Without scripts the build's phone-first drawing
+   stays (calculators.CHART_BOX). */
+var lastR = null;
+function chartWidth(ch) { return Math.floor(ch.getBoundingClientRect().width); }
+function drawChart(r) {
+  var ch = $('chart');
+  if (!ch || !r) return;
+  if (!ch.dataset.box) { var vb = ch.viewBox.baseVal; ch.dataset.box = vb.width + ' ' + vb.height; }
+  var box = ch.dataset.box.split(' ').map(Number), W = chartWidth(ch) || box[0];
+  var H = Math.round(box[1] * Math.min(1.4, Math.max(1, W / box[0])));
+  ch.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  ch.setAttribute('width', W); ch.setAttribute('height', H);
+  ch.innerHTML = chartSvg(r.bars, W - 8, H - 40);
+}
+
+function boot(compute) {
+  var form = $('calcForm');
+  function showHide() {
+    form.querySelectorAll('[data-show]').forEach(function (d) {
+      var kv = d.dataset.show.split('=');          // field=value, or field=a|b for any of several values
+      d.hidden = kv[1].split('|').indexOf($(kv[0]).value) < 0;
+    });
+  }
+  function run() { showHide(); render(compute(read())); }
+  window.mhRead = read;
+  window.mhCalc = function (over) {
+    var v = read();
+    Object.keys(over || {}).forEach(function (k) { v[k] = over[k]; });
+    return compute(v);
+  };
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  form.querySelectorAll('input[type=range][data-for]').forEach(function (sl) {
+    var box = $(sl.dataset.for);
+    sl.addEventListener('input', function () { box.value = sl.value; run(); });
+    box.addEventListener('input', function () { sl.value = box.value; run(); });
+  });
+  form.querySelectorAll('[data-f]').forEach(function (el) {
+    el.addEventListener(el.tagName === 'SELECT' || el.type === 'date' ? 'change' : 'input', run);
+    if (el.type === 'number') el.addEventListener('change', function () {
+      var x = parseFloat(el.value);
+      el.value = Math.min(+el.max, Math.max(+el.min, isNaN(x) ? +el.min : x));
+      var sl = form.querySelector('[data-for="' + el.id + '"]');
+      if (sl) sl.value = el.value;
+      run();
+    });
+  });
+  form.querySelectorAll('[data-presets] button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var vals = JSON.parse(b.dataset.preset);
+      Object.keys(vals).forEach(function (id) {
+        $(id).value = vals[id];
+        var sl = form.querySelector('[data-for="' + id + '"]');
+        if (sl) sl.value = vals[id];
+        var g = form.querySelector('[data-picker="' + id + '"]');   // a rate: mark the asset class it is, if any
+        if (g) g.querySelectorAll('button').forEach(function (x) {
+          var on = +x.dataset.v === +vals[id];
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+          if (on) $('basis-' + id).textContent = x.dataset.basis;
+        });
+      });
+      b.parentNode.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      $('presetNote').textContent = b.dataset.note;
+      run();
+    });
+  });
+  form.querySelectorAll('[data-picker]').forEach(function (g) {
+    g.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      g.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      var id = g.dataset.picker;
+      $(id).value = b.dataset.v;
+      form.querySelector('[data-for="' + id + '"]').value = b.dataset.v;
+      $('basis-' + id).textContent = b.dataset.basis;
+      run();
+    });
+  });
+  var fl = $('flows');
+  if (fl) {
+    var body = fl.tBodies[0];
+    fl.addEventListener('input', run);
+    fl.addEventListener('change', run);
+    fl.addEventListener('click', function (e) {
+      if (e.target.closest('[data-remove]') && body.rows.length > 2) { e.target.closest('tr').remove(); run(); }
+    });
+    $('addFlow').addEventListener('click', function () {
+      var tr = body.rows[body.rows.length - 1].cloneNode(true);
+      tr.querySelector('input[type=number]').value = '';
+      body.appendChild(tr);
+      tr.querySelector('input[type=date]').focus();
+    });
+  }
+  var ch = $('chart');
+  if (ch) {
+    lastR = compute(read());
+    drawChart(lastR);
+    // redraw at a new width: on a resize, and as printing starts and ends (the print media change comes with the paper's
+    // layout in place, and a ResizeObserver does not fire for it), so the chart prints at its width on paper
+    var fit = function () {
+      var w = chartWidth(ch);
+      if (w && w !== ch.viewBox.baseVal.width && lastR) { drawChart(lastR); document.dispatchEvent(new CustomEvent('mh-chart', { detail: lastR })); }
+    };
+    if (window.ResizeObserver) new ResizeObserver(fit).observe(ch);
+    if (window.matchMedia) { var pm = matchMedia('print'); if (pm.addEventListener) pm.addEventListener('change', fit); }
+  }
+}
+function emiAmount(P, rate, months) { var r = rate / 1200; return r === 0 ? P / months : P * r * Math.pow(1 + r, months) / (Math.pow(1 + r, months) - 1); }
+function compute(v) {
+  var Y = Math.round(v.yrs), P = v.loan, X = v.extra, n = Y * 12, r = v.lrate / 1200, i = v.ret / 1200;
+  var E = emiAmount(P, v.lrate, n), bal = P, plain = P, invA = 0, invB = 0, paid = 0, closed = 0, rows = [], bars = [];
+  for (var k = 1; k <= n; k++) {
+    invB = (invB + X) * (1 + i);
+    var left;
+    if (bal > 0) {
+      var it = bal * r;
+      paid += it;
+      var pay = Math.min(E + X, bal + it);
+      bal = bal + it - pay;
+      left = E + X - pay;
+      if (bal < 0.5) { bal = 0; closed = k; }
+    } else left = E + X;
+    invA = (invA + left) * (1 + i);
+    plain = plain * (1 + r) - E;
+    if (k % 12 === 0) {
+      rows.push([String(k / 12), inr(Math.max(plain, 0)), inr(bal), inr(invA), inr(invB)]);
+      bars.push([k / 12, invA, invB]);
+    }
+  }
+  var ratio = v.inc ? (E + v.other) / v.inc * 100 : 0;
+  return {
+    head: 'Both Paths, the Same ' + inr(E + X) + ' a Month for ' + years(Y),
+    stats: [inr(E), ratio.toFixed(1) + '%', inr(E * n - P - paid), dur(n - closed), inr(invA), inr(invB)], rows: rows, bars: bars,
+    note: "Investment values are at the end of the loan's " + years(Y).toLowerCase() + ', at the assumed return, before tax. ' +
+      "Prepaying saves the loan's interest for certain; an investment's return can be higher or lower than the loan's rate, and can be negative."
+  };
+}
+boot(compute);
+})();
+</script>
+<script>
+(function () {
+var motion = !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) && 'IntersectionObserver' in window;
+function $(id) { return document.getElementById(id); }
+function inr(v) { var n = Math.floor(Math.abs(v) + 0.5); return (v < 0 && n ? '-' : '') + '₹' + n.toLocaleString('en-IN'); }
+function num(s) { s = String(s).replace(/[^0-9.]/g, ''); return s.replace(/\./g, '') ? parseFloat(s) : 0; }
+// Mirrors: the same values pages/solutions.py mirror() renders at build time, from the calculator's current result
+var STAT = /^([sx])(\d+)(?:@(\w+)([+-]\d+(?:\.\d+)?))?$/, FIELD = /^([vr])(\w+?)([+-]\d+(?:\.\d+)?)?$/, WHEN = /^(\w+)(?:-(\w+))?>(\d+(?:\.\d+)?)$/;
+// The page's years: one span ("rage-age", "yrs") or several goals ("y1:g1|y2:g2"), each counted while its cost is above 0
+var yparts = (document.querySelector('[data-years]') || { dataset: { years: '' } }).dataset.years.split('|').map(function (p) {
+  var q = p.split(':'); return { y: q[0].split('-'), gate: q[1] };
+});
+function yof(p, v) { return p.y.length > 1 ? Math.max(1, v[p.y[0]] - v[p.y[1]]) : v[p.y[0]]; }
+function years(v) { return yof(yparts[0], v); }
+function goals(v) { var out = []; yparts.forEach(function (p, i) { if (!p.gate || v[p.gate] > 0) out.push([i + 1, yof(p, v)]); }); return out; }
+function badge(ns) { return ns.length === 1 ? 'Goal ' + ns[0] : 'Goals ' + ns.slice(0, -1).join(', ') + ' and ' + ns[ns.length - 1]; }
+function value(spec, r, v) {
+  var m = STAT.exec(spec);
+  if (m) {
+    var k = +m[2];
+    if (!m[3]) return r.stats[k];
+    var over = {};
+    over[m[3]] = v[m[3]] + parseFloat(m[4]);
+    var r2 = window.mhCalc(over);
+    if (m[1] === 's') return r2.stats[k];
+    var a = num(r2.stats[k]), b = num(r.stats[k]);
+    return b ? (a / b).toFixed(1) : '–';
+  }
+  m = FIELD.exec(spec);
+  if (m && typeof v[m[2]] === 'string') return v[m[2]];   // a check's answer, as chosen
+  if (m) { var x = v[m[2]] + parseFloat(m[3] || 0); return m[1] === 'r' ? inr(x) : String(x); }
+  return spec === 'y' ? String(years(v)) : '';
+}
+function holds(s, v) { var m = WHEN.exec(s); return m ? v[m[1]] - (m[2] ? v[m[2]] : 0) > parseFloat(m[3]) : true; }
+document.addEventListener('mh-calc', function (e) {
+  var r = e.detail, v = window.mhRead(), gs = goals(v), multi = yparts.length > 1, fit = null, first = null;
+  document.querySelectorAll('[data-m]').forEach(function (el) { el.textContent = value(el.dataset.m, r, v); });
+  document.querySelectorAll('[data-when]').forEach(function (el) { el.hidden = !holds(el.dataset.when, v); });
+  // the marked products: a row or card whose years hold a goal's, or a card whose result condition holds (data-stat);
+  // See Funds That Fit goes to the first marked one, or the first of them when none is
+  document.querySelectorAll('.lit-item').forEach(function (el) {
+    var hit = el.dataset.stat ? (String(r.stats[+el.dataset.stat]) === el.dataset.is ? [1] : [])
+      : gs.filter(function (g) { return g[1] >= +el.dataset.lo && g[1] < +el.dataset.hi; }).map(function (g) { return g[0]; });
+    el.classList.toggle('lit', hit.length > 0);
+    if (multi && hit.length) el.querySelector('.lit-badge').textContent = badge(hit);
+    if (first === null) first = el.dataset.href;
+    if (hit.length && fit === null) fit = el.dataset.href;
+  });
+  fit = fit || first;
+  if (fit) document.querySelectorAll('[data-fit]').forEach(function (a) { a.href = fit; });
+});
+// The headline figure counts up once, and each story chart draws in once, as they come into view
+if (motion) {
+  document.querySelectorAll('[data-count]').forEach(function (el) {
+    var end = parseFloat(el.dataset.count), dec = (el.dataset.count.split('.')[1] || '').length;
+    el.textContent = (0).toFixed(dec);
+    var io = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) return;
+      io.disconnect();
+      var t0 = performance.now();
+      (function tick(t) { var k = Math.min(1, (t - t0) / 900); el.textContent = (end * (1 - Math.pow(1 - k, 3))).toFixed(dec); if (k < 1) requestAnimationFrame(tick); })(t0);
+    });
+    io.observe(el);
+  });
+  var story = document.querySelector('[data-story]');
+  if (story) {
+    story.classList.add('story--anim');
+    var io2 = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('seen'); io2.unobserve(e.target); } });
+    }, { threshold: 0.35 });
+    story.querySelectorAll('.step-fig').forEach(function (f) { io2.observe(f); });
+  }
+}
+// Copy Link (shown only where the browser can copy)
+if (navigator.clipboard) document.querySelectorAll('[data-copy]').forEach(function (b) {
+  b.hidden = false;
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText(b.dataset.copy).then(function () { b.textContent = 'Link Copied'; $('copied').textContent = 'Link copied'; },
+      function () { b.textContent = 'Copy Failed'; });
+  });
+});
+})();
+</script>
+</div></div></main>
+<section aria-labelledby="sr-sun-h" class="sr-sun"><div class="sr-wrap"><h2 id="sr-sun-h">Ready to plan for it?</h2><p>Start with a SIP that fits the number you just worked out.</p><div class="sr-sun__cta"><a class="btn btn-primary" href="../../get-started/index.html?intent=goal">Get Started</a><a class="sr-more" href="tel:+917400060800">Or call +91 74000 60800 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div><svg aria-hidden="true" class="sr-sun__art" focusable="false" preserveaspectratio="xMidYMax slice" viewbox="0 0 1440 240"><circle cx="720" cy="250" fill="#FF8A50" fill-opacity=".30" r="230"></circle><circle cx="720" cy="250" fill="#FF4A00" r="168"></circle><path d="M0 170c160-34 300-34 460-6s300 30 460 4 340-36 520-4v76H0z" fill="#2E3D99"></path><path d="M0 196c200-26 380-24 560 0s360 22 540 0 240-18 340-8v52H0z" fill="#16205B"></path><path d="M0 220c240-14 480-14 720 0s480 14 720 0v20H0z" fill="#0C1240"></path></svg></section><footer class="sr-foot" data-nosnippet=""><div class="sr-wrap"><div class="sr-foot__top"><div><a aria-label="MoneyHoney home" class="sr-logo" href="../../index.html" tabindex="-1"><svg aria-label="MoneyHoney" fill="none" height="20" role="img" viewbox="0 0 139 20" width="139" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 10C1 15.2842 5.12632 19.6211 10.3474 20C10.3474 18.4632 9.46316 17.0316 8.07368 16.3579C5.67368 15.2211 4.01053 12.8 4.01053 9.97895C4.01053 7.51579 5.27368 5.36842 7.18947 4.08421V7.64211C7.18947 9.36842 8.6 10.7789 10.3474 10.7789V0C5.12632 0.4 1 4.73684 1 10Z" fill="#FF4A00"></path>
+<path d="M21.2318 10C21.2318 15.2842 17.1054 19.6211 11.8844 20C11.8844 18.4632 12.7686 17.0316 14.1581 16.3579C16.5581 15.2211 18.2212 12.8 18.2212 9.97895C18.2212 7.51579 16.9581 5.36842 15.0212 4.08421V7.64211C15.0212 9.36842 13.6107 10.7789 11.8633 10.7789V0C17.0844 0.4 21.2107 4.73684 21.2107 10H21.2318Z" fill="#FF4A00"></path>
+<path d="M13.4418 14.0201C13.4418 15.3043 12.4103 16.3359 11.126 16.3359C9.84184 16.3359 8.81026 15.3043 8.81026 14.0201C8.81026 12.7359 9.84184 11.7043 11.126 11.7043C12.4103 11.7043 13.4418 12.7359 13.4418 14.0201Z" fill="#16205B"></path>
+<path d="M27.6319 3.41083H29.5477C30.1582 3.41083 30.7056 3.72662 31.0214 4.23188L33.6951 8.52662L36.3687 4.23188C36.6845 3.72662 37.253 3.41083 37.8424 3.41083H39.7582V15.474H38.5161C37.7372 15.474 37.1056 14.8424 37.1056 14.0635V7.6003L33.6951 12.7582H33.6319L30.2424 7.66346V14.0845C30.2424 14.8635 29.6108 15.495 28.8319 15.495H27.6319V3.43188V3.41083Z" fill="#16205B"></path>
+<path d="M49.0839 10.905V10.8629C49.0839 9.49451 48.0944 8.31556 46.6418 8.31556C45.1892 8.31556 44.2207 9.47345 44.2207 10.8419V10.884C44.2207 12.2524 45.2102 13.4313 46.6628 13.4313C48.1155 13.4313 49.0839 12.2735 49.0839 10.905ZM41.6102 10.905V10.8629C41.6102 8.21029 43.7576 6.06293 46.6628 6.06293C49.5681 6.06293 51.6734 8.18924 51.6734 10.8419V10.884C51.6734 13.5366 49.526 15.684 46.6207 15.684C43.7155 15.684 41.6102 13.5577 41.6102 10.905Z" fill="#16205B"></path>
+<path d="M53.2529 6.25173H55.0003C55.5055 6.25173 55.9055 6.65173 55.9055 7.13594V7.557C56.5161 6.77805 57.295 6.08331 58.6213 6.08331C60.6213 6.08331 61.7792 7.38858 61.7792 9.51489V15.4938H60.3897C59.695 15.4938 59.1476 14.9465 59.1476 14.2517V10.3359C59.1476 9.09384 58.5582 8.46226 57.5476 8.46226C56.5371 8.46226 55.9055 9.09384 55.9055 10.3359V14.2517C55.9055 14.9254 55.3371 15.4938 54.6634 15.4938H53.274V6.25173H53.2529Z" fill="#16205B"></path>
+<path d="M69.8203 10.1471C69.673 8.96819 68.9782 8.18924 67.8624 8.18924C66.7467 8.18924 66.0519 8.96819 65.8414 10.1471H69.8203ZM63.273 10.905V10.8629C63.273 8.23135 65.1677 6.06293 67.8624 6.06293C70.9782 6.06293 72.3888 8.46293 72.3888 11.0735C72.3888 11.284 72.3888 11.5156 72.3467 11.7682H65.8624C66.1151 12.9471 66.9572 13.5787 68.1361 13.5787C68.8309 13.5787 69.3782 13.4103 69.9256 13.0103C70.2203 12.7998 70.6203 12.8419 70.873 13.0735L71.8835 13.9577C71.0203 15.0313 69.7572 15.684 68.073 15.684C65.273 15.684 63.2098 13.7471 63.2098 10.905H63.273Z" fill="#16205B"></path>
+<path d="M80.8733 6.2522H82.4312L78.8523 15.7048C78.1365 17.5785 77.3786 18.2943 75.7996 18.2943C74.8523 18.2943 74.1365 18.0627 73.4628 17.6627L74.2417 16.0206C74.3049 15.8943 74.4523 15.8311 74.5786 15.8943C74.8733 16.0417 75.2102 16.1259 75.4628 16.1259C75.9049 16.1259 76.1575 15.9785 76.3891 15.5154L72.747 6.2522H74.2839C75.0417 6.2522 75.6944 6.73641 75.926 7.43114L77.6523 12.5469L79.3154 7.36799C79.526 6.6943 80.1575 6.2522 80.8523 6.2522H80.8733Z" fill="#16205B"></path>
+<path d="M84.4945 3.41083H85.6735C86.4945 3.41083 87.1682 4.06346 87.1682 4.88451V8.18977H92.0945V4.88451C92.0945 4.06346 92.7682 3.41083 93.5893 3.41083H94.7682V15.474H93.6314C92.7682 15.474 92.0945 14.7792 92.0945 13.9371V10.6319H87.1682V13.9371C87.1682 14.7792 86.4735 15.474 85.6314 15.474H84.4945V3.41083Z" fill="#FF4A00"></path>
+<path d="M104.073 10.905V10.8629C104.073 9.49451 103.083 8.31556 101.631 8.31556C100.178 8.31556 99.2098 9.47345 99.2098 10.8419V10.884C99.2098 12.2524 100.199 13.4313 101.652 13.4313C103.105 13.4313 104.073 12.2735 104.073 10.905ZM96.6203 10.905V10.8629C96.6203 8.21029 98.7677 6.06293 101.673 6.06293C104.578 6.06293 106.683 8.18924 106.683 10.8419V10.884C106.683 13.5366 104.536 15.684 101.631 15.684C98.7256 15.684 96.6203 13.5577 96.6203 10.905Z" fill="#FF4A00"></path>
+<path d="M135.863 6.2522H137.421L133.842 15.7048C133.126 17.5785 132.368 18.2943 130.789 18.2943C129.842 18.2943 129.126 18.0627 128.452 17.6627L129.231 16.0206C129.294 15.8943 129.442 15.8311 129.589 15.8943C129.884 16.0417 130.199 16.1259 130.473 16.1259C130.915 16.1259 131.168 15.9785 131.399 15.5154L127.757 6.2522H129.294C130.052 6.2522 130.705 6.73641 130.936 7.43114L132.663 12.5469L134.326 7.36799C134.536 6.6943 135.168 6.2522 135.863 6.2522Z" fill="#FF4A00"></path>
+<path d="M108.243 6.25173H109.99C110.495 6.25173 110.895 6.65173 110.895 7.13594V7.557C111.506 6.77805 112.285 6.08331 113.611 6.08331C115.611 6.08331 116.769 7.38858 116.769 9.51489V15.4938H115.379C114.685 15.4938 114.137 14.9465 114.137 14.2517V10.3359C114.137 9.09384 113.548 8.46226 112.537 8.46226C111.527 8.46226 110.895 9.09384 110.895 10.3359V14.2517C110.895 14.9254 110.327 15.4938 109.653 15.4938H108.264V6.25173H108.243Z" fill="#FF4A00"></path>
+<path d="M124.895 10.1471C124.747 8.96819 124.053 8.18924 122.937 8.18924C121.821 8.18924 121.126 8.96819 120.916 10.1471H124.895ZM118.326 10.905V10.8629C118.326 8.23135 120.221 6.06293 122.916 6.06293C126.032 6.06293 127.442 8.46293 127.442 11.0735C127.442 11.284 127.442 11.5156 127.4 11.7682H120.916C121.168 12.9471 122.01 13.5787 123.189 13.5787C123.884 13.5787 124.432 13.4103 124.979 13.0103C125.274 12.7998 125.674 12.8419 125.926 13.0735L126.937 13.9577C126.074 15.0313 124.81 15.684 123.126 15.684C120.326 15.684 118.263 13.7471 118.263 10.905H118.326Z" fill="#FF4A00"></path>
+</svg></a><p class="sr-foot__id">Money Honey Financial Services Private Limited · AMFI Registered Mutual Fund Distributor &amp; SIF Distributor · ARN-60930, valid till 6 May 2028</p></div><nav aria-label="Footer" class="sr-foot__cols"><div><h3>Invest</h3><ul><li><a href="../../mutual-funds/index.html">Mutual Funds</a></li><li><a href="../../mutual-funds/explore/index.html">Explore Funds</a></li><li><a href="../../mutual-funds/screens/index.html">Fund Screens</a></li><li><a href="../../mutual-funds/screener/index.html">Screener</a></li><li><a href="../../sif/index.html">SIF</a></li><li><a href="../../gift-city-funds/index.html">GIFT City Funds</a></li><li><a href="../../mutual-funds/nfo/index.html">New Fund Offers</a></li></ul></div><div><h3>Save</h3><ul><li><a href="../../fixed-deposits/index.html">Fixed Deposits</a></li><li><a href="../../fixed-deposits/bank-fd-rates/index.html">Compare FD Rates</a></li><li><a href="../../bonds/ncd/index.html">NCD IPOs</a></li><li><a href="../../bonds/rbi-bonds/index.html">RBI Bonds</a></li><li><a href="../../bonds/capital-gain-bonds/index.html">Capital Gain Bonds</a></li></ul></div><div><h3>Plan</h3><ul><li><a href="../../solutions/index.html">Solutions</a></li><li><a href="../../solutions/retirement/index.html">Retirement</a></li><li><a href="../../solutions/child-education/index.html">Child Education</a></li><li><a href="../../solutions/sip/index.html">SIP</a></li><li><a href="../../solutions/tax-saving/index.html">Tax Saving</a></li><li><a href="../../calculators/index.html">Calculators</a></li></ul></div><div><h3>Learn</h3><ul><li><a href="../../blog/index.html">Blog</a></li><li><a href="../../videos/index.html">Videos and Posts</a></li><li><a href="../../mutual-funds/market-outlook/index.html">Market Outlook</a></li><li><a href="../../mutual-funds/dividends/index.html">Dividends (IDCW)</a></li><li><a href="../../methodology/index.html">Methodology</a></li></ul></div><div><h3>Company</h3><ul><li><a href="../../about/index.html">About</a></li><li><a href="../../contact/index.html">Contact</a></li><li><a href="https://ba.moneyhoney.co.in/">Business Associates</a></li><li><a href="../../mutual-funds/amc/index.html">Fund Houses We Distribute</a></li><li><a href="../../site-map/index.html">Site Map</a></li></ul></div><div><h3>Disclosures</h3><ul><li><a href="../../disclaimer/index.html">Disclaimer</a></li><li><a href="../../commission-disclosure/index.html">Commission Disclosure</a></li><li><a href="../../contact/index.html#grievance-redressal">Grievance Redressal</a></li><li><a href="https://smartodr.in/">SMART ODR</a></li></ul></div></nav></div><section aria-labelledby="sr-disc-h" class="sr-disc"><h2 class="sr-disc__h" id="sr-disc-h">Important MoneyHoney Disclosures</h2><p class="sr-disc__lead">About Risk</p><p>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p><p>Investments in Specialized Investment Fund involves relatively higher risk including potential loss of capital, liquidity risk and market volatility. Please read all investment strategy related documents carefully before making the investment decision.</p></section><p class="sr-foot__legal"><span>MoneyHoney is a mutual fund distributor, not a SEBI-registered investment adviser.</span><a href="../../disclaimer/index.html">Disclaimer</a><a href="../../commission-disclosure/index.html">Commission Disclosure</a><a href="../../site-map/index.html">Site Map</a></p></div></footer>
+</body>
+</html>

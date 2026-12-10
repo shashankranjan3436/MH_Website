@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Systematic Plans: SIP, SWP, STP and Switch | MoneyHoney</title>
+<meta content="How SIP, SWP, STP and Switch work, with examples, key details, a withdrawal calculator and a side-by-side comparison." name="description"/>
+<link href="https://example.com/mutual-funds/systematic-plans/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="MoneyHoney" property="og:site_name"/>
+<meta content="en_IN" property="og:locale"/>
+<meta content="Systematic Plans: SIP, SWP, STP and Switch | MoneyHoney" property="og:title"/>
+<meta content="How SIP, SWP, STP and Switch work, with examples, key details, a withdrawal calculator and a side-by-side comparison." property="og:description"/>
+<meta content="https://example.com/mutual-funds/systematic-plans/" property="og:url"/>
+<meta content="https://example.com/assets/og/mf-hub.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="MoneyHoney: Systematic Plans" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/"}, {"@type": "ListItem", "position": 2, "name": "Mutual Funds", "item": "https://example.com/mutual-funds/"}, {"@type": "ListItem", "position": 3, "name": "Systematic Plans", "item": "https://example.com/mutual-funds/systematic-plans/"}]}, {"@type": "WebPage", "name": "Systematic Plans", "url": "https://example.com/mutual-funds/systematic-plans/", "dateModified": "2026-10-09", "isPartOf": {"@id": "https://example.com/#website"}, "publisher": {"@id": "https://example.com/#organization"}}, {"@type": "Article", "headline": "Systematic Plans", "dateModified": "2026-10-09", "author": {"@id": "https://example.com/#organization"}, "publisher": {"@id": "https://example.com/#organization"}}, {"@type": "Organization", "@id": "https://example.com/#organization", "name": "MoneyHoney", "url": "https://example.com/", "description": "AMFI Registered Mutual Fund Distributor & SIF Distributor, ARN-60930"}]}</script>
+<link href="../../assets/mh.css" rel="stylesheet"/><meta content="noindex, nofollow" name="robots"/><link href="../../assets/sunrise/sunrise.css" rel="stylesheet"/><script defer="" src="../../assets/sunrise/sunrise.js"></script>
+<script defer="" src="../../assets/mh.js"></script>
+<style>
+/* Systematic Plans page. Built on the Sunrise tokens in assets/sunrise/sunrise.css */
+.sr-faq>h2{position:static}
+.sp-sec{padding-block:72px;scroll-margin-top:16px}
+.sp-sec--white{background:var(--sr-card)}
+.sp-sec h2{margin:0 0 12px;text-wrap:balance}
+.sp-sec p{margin:0}
+.sp-eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sr-ember);margin:0 0 10px}
+.sp-lead{font-size:18px;color:var(--sr-muted);max-width:720px}
+.sp-grid{display:grid;gap:24px;margin-top:36px}
+.sp-grid--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sp-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sp-tile{background:var(--sr-card);border-radius:var(--sr-r-card);box-shadow:var(--sr-shadow-tile);padding:26px;min-width:0}
+.sp-sec--white .sp-tile{background:var(--sr-paper);box-shadow:none;border:1px solid var(--sr-rule)}
+.sp-tile h3{font-family:var(--font-family-body);font-size:18px;font-weight:700;letter-spacing:0;margin:0 0 8px}
+.sp-tile p{color:var(--sr-muted);font-size:15px}
+
+/* Hero chips */
+.sp-herochips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 4px}
+.sp-herochips a{padding:8px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:600;text-decoration:none}
+.sp-herochips a:hover{background:rgba(255,255,255,.1)}
+
+/* At a glance */
+.sp-pick{display:flex;flex-direction:column;gap:6px;background:var(--sr-card);border-radius:var(--sr-r-card);box-shadow:var(--sr-shadow-tile);padding:26px;text-decoration:none;color:var(--sr-navy);min-width:0;transition:transform .16s,box-shadow .16s}
+.sp-pick:hover{transform:translate(-2px,-2px);box-shadow:var(--sr-shadow-drop)}
+.sp-want{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--sr-ember)}
+.sp-pick strong{font-family:var(--font-family-display);font-weight:400;font-size:40px;line-height:1.1;margin-top:6px}
+.sp-full{font-size:14px;color:var(--sr-muted)}
+.sp-flow{display:flex;align-items:center;gap:8px;margin:14px 0 6px}
+.sp-flow i{font-style:normal;font-size:13px;font-weight:600;padding:6px 12px;border-radius:8px;background:var(--sr-mist);color:var(--sr-navy)}
+.sp-flow b{color:var(--sr-orange);font-size:20px}
+.sp-one{font-size:15px;color:var(--sr-text-2)}
+
+/* Plan sections */
+.sp-plan{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:start}
+.sp-plan>*{min-width:0}
+.sp-example{margin-top:28px;background:var(--sr-paper);border:1px solid var(--sr-rule);border-radius:var(--sr-r-card);padding:24px}
+.sp-sec:not(.sp-sec--white) .sp-example{background:var(--sr-card);border:0;box-shadow:var(--sr-shadow-tile)}
+.sp-ex-h{font-weight:700;color:var(--sr-navy);margin-bottom:14px!important}
+.sp-ex-note{font-size:14px;color:var(--sr-muted);margin-top:14px!important}
+.sp-mini td{font-size:15px}
+.sp-mini td.num{font-variant-numeric:tabular-nums}
+.sp-mini .sp-total td{font-weight:700;color:var(--sr-navy);background:var(--sr-paper)}
+.sp-steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.sp-steps li{display:grid;grid-template-columns:36px 1fr;gap:4px 14px;font-size:15px;color:var(--sr-text-2)}
+.sp-steps li::before{counter-increment:s;content:counter(s);grid-row:span 2;width:36px;height:36px;border-radius:50%;background:var(--sr-navy);color:#fff;display:grid;place-items:center;font-weight:700}
+.sp-steps b{color:var(--sr-navy)}
+.sp-facts{background:var(--sr-navy);color:#fff;border-radius:var(--sr-r-panel);padding:28px}
+.sp-facts h3{color:#fff;font-family:var(--font-family-body);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
+.sp-facts h3+dl,.sp-facts h3+ul{margin-top:0}
+.sp-facts dl{margin:0 0 24px;display:grid;gap:0}
+.sp-facts dl>div{padding:12px 0;border-top:1px solid rgba(255,255,255,.14)}
+.sp-facts dt{font-weight:700;font-size:14.5px;color:var(--sr-orange-soft)}
+.sp-facts dd{margin:2px 0 0;font-size:15px;color:var(--sr-navy-20)}
+.sp-vars{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px}
+.sp-vars li{font-size:15px;color:var(--sr-navy-20)}
+.sp-vars b{display:block;color:#fff}
+.sp-best{background:rgba(255,255,255,.08);border-radius:10px;padding:14px 16px;font-size:15px;color:#fff}
+.sp-best b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--sr-orange-soft);margin-bottom:2px}
+
+/* SWP calculator */
+.sp-calc{margin-top:28px}
+.sp-fields{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}
+.sp-field{margin-bottom:20px;min-width:0}
+.sp-field-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;font-weight:600;font-size:15px;color:var(--sr-navy)}
+.sp-field-top output{background:var(--sr-honey);color:var(--sr-ember);padding:3px 10px;border-radius:6px;font-weight:700;white-space:nowrap}
+.sp-calc input[type=range]{width:100%;accent-color:var(--sr-orange)}
+.sp-out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:4px 0 18px}
+.sp-out div{background:var(--sr-paper);border-radius:10px;padding:14px}
+.sp-out span{display:block;font-size:13px;color:var(--sr-muted)}
+.sp-out strong{font-size:19px;color:var(--sr-navy);font-variant-numeric:tabular-nums}
+.sp-out strong.is-good{color:#067647}
+.sp-out strong.is-warn{color:#B42318}
+
+/* Compare */
+.sp-compare{margin-top:32px;overflow-x:auto}
+.sp-compare table{min-width:760px}
+.sp-compare th[scope="row"]{font-weight:600;color:var(--sr-navy);background:transparent;font-size:15px;letter-spacing:0;text-transform:none;width:20%}
+.sp-compare td{font-size:15px}
+
+/* Lifecycle */
+.sp-life{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.sp-life::before{content:"";position:absolute;left:12%;right:12%;top:22px;height:2px;background:var(--sr-rule-2)}
+.sp-life li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:0 14px;font-size:15px;color:var(--sr-muted)}
+.sp-life b{color:var(--sr-navy);font-size:16px}
+.sp-tag{display:grid;place-items:center;min-width:72px;height:44px;padding:0 14px;border-radius:999px;background:var(--sr-orange);color:var(--sr-ink);font-weight:700;margin-bottom:6px}
+
+.sp-sec .sr-faq{margin-top:0}
+
+@media (max-width:1024px){
+  .sp-grid--4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sp-plan{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:720px){
+  .sp-sec{padding-block:56px}
+  .sp-grid--4,.sp-grid--3,.sp-fields,.sp-out{grid-template-columns:1fr}
+  .sp-life{grid-template-columns:1fr;gap:20px}
+  .sp-life::before{display:none}
+  .sp-life li{flex-direction:column;align-items:flex-start;text-align:left;padding:0}
+  .sp-example,.sp-facts{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){.sp-pick{transition:none}}
+</style>
+</head>
+<body>
+<header class="sr-header"><div class="sr-aud"><nav aria-label="Audience" class="sr-wrap"><a aria-current="true" href="../../index.html">Investors</a><a href="../../solutions/nri/index.html">NRIs</a><a href="https://ba.moneyhoney.co.in/">Business Associates</a></nav></div><div class="sr-head"><div class="sr-wrap sr-head__row"><a aria-label="MoneyHoney home" class="sr-logo" href="../../index.html"><svg aria-label="MoneyHoney" fill="none" height="20" role="img" viewbox="0 0 139 20" width="139" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 10C1 15.2842 5.12632 19.6211 10.3474 20C10.3474 18.4632 9.46316 17.0316 8.07368 16.3579C5.67368 15.2211 4.01053 12.8 4.01053 9.97895C4.01053 7.51579 5.27368 5.36842 7.18947 4.08421V7.64211C7.18947 9.36842 8.6 10.7789 10.3474 10.7789V0C5.12632 0.4 1 4.73684 1 10Z" fill="#FF4A00"></path>
+<path d="M21.2318 10C21.2318 15.2842 17.1054 19.6211 11.8844 20C11.8844 18.4632 12.7686 17.0316 14.1581 16.3579C16.5581 15.2211 18.2212 12.8 18.2212 9.97895C18.2212 7.51579 16.9581 5.36842 15.0212 4.08421V7.64211C15.0212 9.36842 13.6107 10.7789 11.8633 10.7789V0C17.0844 0.4 21.2107 4.73684 21.2107 10H21.2318Z" fill="#FF4A00"></path>
+<path d="M13.4418 14.0201C13.4418 15.3043 12.4103 16.3359 11.126 16.3359C9.84184 16.3359 8.81026 15.3043 8.81026 14.0201C8.81026 12.7359 9.84184 11.7043 11.126 11.7043C12.4103 11.7043 13.4418 12.7359 13.4418 14.0201Z" fill="#16205B"></path>
+<path d="M27.6319 3.41083H29.5477C30.1582 3.41083 30.7056 3.72662 31.0214 4.23188L33.6951 8.52662L36.3687 4.23188C36.6845 3.72662 37.253 3.41083 37.8424 3.41083H39.7582V15.474H38.5161C37.7372 15.474 37.1056 14.8424 37.1056 14.0635V7.6003L33.6951 12.7582H33.6319L30.2424 7.66346V14.0845C30.2424 14.8635 29.6108 15.495 28.8319 15.495H27.6319V3.43188V3.41083Z" fill="#16205B"></path>
+<path d="M49.0839 10.905V10.8629C49.0839 9.49451 48.0944 8.31556 46.6418 8.31556C45.1892 8.31556 44.2207 9.47345 44.2207 10.8419V10.884C44.2207 12.2524 45.2102 13.4313 46.6628 13.4313C48.1155 13.4313 49.0839 12.2735 49.0839 10.905ZM41.6102 10.905V10.8629C41.6102 8.21029 43.7576 6.06293 46.6628 6.06293C49.5681 6.06293 51.6734 8.18924 51.6734 10.8419V10.884C51.6734 13.5366 49.526 15.684 46.6207 15.684C43.7155 15.684 41.6102 13.5577 41.6102 10.905Z" fill="#16205B"></path>
+<path d="M53.2529 6.25173H55.0003C55.5055 6.25173 55.9055 6.65173 55.9055 7.13594V7.557C56.5161 6.77805 57.295 6.08331 58.6213 6.08331C60.6213 6.08331 61.7792 7.38858 61.7792 9.51489V15.4938H60.3897C59.695 15.4938 59.1476 14.9465 59.1476 14.2517V10.3359C59.1476 9.09384 58.5582 8.46226 57.5476 8.46226C56.5371 8.46226 55.9055 9.09384 55.9055 10.3359V14.2517C55.9055 14.9254 55.3371 15.4938 54.6634 15.4938H53.274V6.25173H53.2529Z" fill="#16205B"></path>
+<path d="M69.8203 10.1471C69.673 8.96819 68.9782 8.18924 67.8624 8.18924C66.7467 8.18924 66.0519 8.96819 65.8414 10.1471H69.8203ZM63.273 10.905V10.8629C63.273 8.23135 65.1677 6.06293 67.8624 6.06293C70.9782 6.06293 72.3888 8.46293 72.3888 11.0735C72.3888 11.284 72.3888 11.5156 72.3467 11.7682H65.8624C66.1151 12.9471 66.9572 13.5787 68.1361 13.5787C68.8309 13.5787 69.3782 13.4103 69.9256 13.0103C70.2203 12.7998 70.6203 12.8419 70.873 13.0735L71.8835 13.9577C71.0203 15.0313 69.7572 15.684 68.073 15.684C65.273 15.684 63.2098 13.7471 63.2098 10.905H63.273Z" fill="#16205B"></path>
+<path d="M80.8733 6.2522H82.4312L78.8523 15.7048C78.1365 17.5785 77.3786 18.2943 75.7996 18.2943C74.8523 18.2943 74.1365 18.0627 73.4628 17.6627L74.2417 16.0206C74.3049 15.8943 74.4523 15.8311 74.5786 15.8943C74.8733 16.0417 75.2102 16.1259 75.4628 16.1259C75.9049 16.1259 76.1575 15.9785 76.3891 15.5154L72.747 6.2522H74.2839C75.0417 6.2522 75.6944 6.73641 75.926 7.43114L77.6523 12.5469L79.3154 7.36799C79.526 6.6943 80.1575 6.2522 80.8523 6.2522H80.8733Z" fill="#16205B"></path>
+<path d="M84.4945 3.41083H85.6735C86.4945 3.41083 87.1682 4.06346 87.1682 4.88451V8.18977H92.0945V4.88451C92.0945 4.06346 92.7682 3.41083 93.5893 3.41083H94.7682V15.474H93.6314C92.7682 15.474 92.0945 14.7792 92.0945 13.9371V10.6319H87.1682V13.9371C87.1682 14.7792 86.4735 15.474 85.6314 15.474H84.4945V3.41083Z" fill="#FF4A00"></path>
+<path d="M104.073 10.905V10.8629C104.073 9.49451 103.083 8.31556 101.631 8.31556C100.178 8.31556 99.2098 9.47345 99.2098 10.8419V10.884C99.2098 12.2524 100.199 13.4313 101.652 13.4313C103.105 13.4313 104.073 12.2735 104.073 10.905ZM96.6203 10.905V10.8629C96.6203 8.21029 98.7677 6.06293 101.673 6.06293C104.578 6.06293 106.683 8.18924 106.683 10.8419V10.884C106.683 13.5366 104.536 15.684 101.631 15.684C98.7256 15.684 96.6203 13.5577 96.6203 10.905Z" fill="#FF4A00"></path>
+<path d="M135.863 6.2522H137.421L133.842 15.7048C133.126 17.5785 132.368 18.2943 130.789 18.2943C129.842 18.2943 129.126 18.0627 128.452 17.6627L129.231 16.0206C129.294 15.8943 129.442 15.8311 129.589 15.8943C129.884 16.0417 130.199 16.1259 130.473 16.1259C130.915 16.1259 131.168 15.9785 131.399 15.5154L127.757 6.2522H129.294C130.052 6.2522 130.705 6.73641 130.936 7.43114L132.663 12.5469L134.326 7.36799C134.536 6.6943 135.168 6.2522 135.863 6.2522Z" fill="#FF4A00"></path>
+<path d="M108.243 6.25173H109.99C110.495 6.25173 110.895 6.65173 110.895 7.13594V7.557C111.506 6.77805 112.285 6.08331 113.611 6.08331C115.611 6.08331 116.769 7.38858 116.769 9.51489V15.4938H115.379C114.685 15.4938 114.137 14.9465 114.137 14.2517V10.3359C114.137 9.09384 113.548 8.46226 112.537 8.46226C111.527 8.46226 110.895 9.09384 110.895 10.3359V14.2517C110.895 14.9254 110.327 15.4938 109.653 15.4938H108.264V6.25173H108.243Z" fill="#FF4A00"></path>
+<path d="M124.895 10.1471C124.747 8.96819 124.053 8.18924 122.937 8.18924C121.821 8.18924 121.126 8.96819 120.916 10.1471H124.895ZM118.326 10.905V10.8629C118.326 8.23135 120.221 6.06293 122.916 6.06293C126.032 6.06293 127.442 8.46293 127.442 11.0735C127.442 11.284 127.442 11.5156 127.4 11.7682H120.916C121.168 12.9471 122.01 13.5787 123.189 13.5787C123.884 13.5787 124.432 13.4103 124.979 13.0103C125.274 12.7998 125.674 12.8419 125.926 13.0735L126.937 13.9577C126.074 15.0313 124.81 15.684 123.126 15.684C120.326 15.684 118.263 13.7471 118.263 10.905H118.326Z" fill="#FF4A00"></path>
+</svg></a><nav aria-label="Main" class="sr-nav"><div class="sr-nav__item"><button aria-controls="mega-invest" aria-current="page" aria-expanded="false" class="sr-nav__top" type="button">Invest <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-invest"><div class="sr-mega__col"><p class="sr-mega__h">Mutual funds</p><a class="sr-mega__link" href="../../mutual-funds/index.html"><b>Mutual Funds</b><span>What they are, types and how to invest</span></a><a class="sr-mega__link" href="../../mutual-funds/categories/index.html"><b>Mutual Funds by Category</b><span>All 1,774 open schemes by category</span></a><a class="sr-mega__link" href="../../mutual-funds/systematic-plans/index.html"><b>Systematic Plans</b><span>SIP, SWP, STP and Switch</span></a><a class="sr-mega__link" href="../../mutual-funds/explore/index.html"><b>Explore Funds</b><span>Filter by category, cost and risk</span></a><a class="sr-mega__link" href="../../mutual-funds/screens/index.html"><b>Fund Screens</b><span>Ready-made lists, each with its rule</span></a><a class="sr-mega__link" href="../../mutual-funds/screener/index.html"><b>Screener</b><span>Every scheme on one table</span></a><a class="sr-mega__link" href="../../mutual-funds/amc/index.html"><b>Fund Houses</b><span>The 49 fund houses we distribute</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Beyond mutual funds</p><a class="sr-mega__link" href="../../sif/index.html"><b>SIF</b><span>Specialised Investment Funds, from ₹10,00,000</span></a><a class="sr-mega__link" href="../../gift-city-funds/index.html"><b>GIFT City Funds</b><span>Dollar funds for NRIs and residents</span></a><a class="sr-mega__link" href="../../mutual-funds/nfo/index.html"><b>New Fund Offers</b><span>Open, upcoming and recently closed</span></a><a class="sr-mega__link" href="../../mutual-funds/dividends/index.html"><b>Dividends (IDCW)</b><span>Record dates and history</span></a></div><div class="sr-mega__promo"><b>Not sure where to start?</b><p>Six questions on your goals, your debts and your nerve.</p><a class="sr-more" href="../../solutions/know-yourself/index.html">Know Yourself <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><button aria-controls="mega-save" aria-expanded="false" class="sr-nav__top" type="button">Save <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-save"><div class="sr-mega__col"><p class="sr-mega__h">Fixed deposits</p><a class="sr-mega__link" href="../../fixed-deposits/index.html"><b>Fixed Deposits</b><span>FDs from banks, housing finance companies and NBFCs</span></a><a class="sr-mega__link" href="../../fixed-deposits/bank-fd-rates/index.html"><b>Compare FD Rates</b><span>Bank FD rates side by side</span></a><a class="sr-mega__link" href="../../fixed-deposits/explore/index.html"><b>FD Explorer</b><span>Filter by tenure, payout and rating</span></a><a class="sr-mega__link" href="../../fixed-deposits/guide/index.html"><b>FD Guide</b><span>Payouts, tax, early withdrawal</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Bonds</p><a class="sr-mega__link" href="../../bonds/index.html"><b>Bonds &amp; NCDs</b><span>Every bond we offer</span></a><a class="sr-mega__link" href="../../bonds/ncd/index.html"><b>NCD IPOs</b><span>Open public issues, series and ratings</span></a><a class="sr-mega__link" href="../../bonds/rbi-bonds/index.html"><b>RBI Floating Rate Bonds</b><span>Government of India, reset every six months</span></a><a class="sr-mega__link" href="../../bonds/capital-gain-bonds/index.html"><b>Capital Gain Bonds</b><span>REC, PFC and IRFC series</span></a></div><div class="sr-mega__promo"><b>Most of your savings in FDs?</b><p>See what else could sit beside them, and what it would change.</p><a class="sr-more" href="../../solutions/beyond-fixed-deposits/index.html">Beyond Fixed Deposits <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><button aria-controls="mega-plan" aria-expanded="false" class="sr-nav__top" type="button">Plan <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-plan"><div class="sr-mega__col"><p class="sr-mega__h">Goals</p><a class="sr-mega__link" href="../../solutions/retirement/index.html"><b>Retirement</b><span>How much you need, and how to draw it</span></a><a class="sr-mega__link" href="../../solutions/child-education/index.html"><b>Child Education</b><span>What school and college will cost</span></a><a class="sr-mega__link" href="../../solutions/sip/index.html"><b>SIP</b><span>How much to invest each month</span></a><a class="sr-mega__link" href="../../solutions/wealth/index.html"><b>Building Wealth</b><span>A plan for money you will not touch</span></a><a class="sr-mega__link" href="../../solutions/women/index.html"><b>Women and Money</b><span>Plans that fit career breaks</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Money checks</p><a class="sr-mega__link" href="../../solutions/emergency-fund/index.html"><b>Emergency Fund</b><span>Could you pay your bills for 6 months?</span></a><a class="sr-mega__link" href="../../solutions/tax-saving/index.html"><b>Tax Saving (ELSS)</b><span>Does ELSS still save you tax?</span></a><a class="sr-mega__link" href="../../solutions/portfolio-health/index.html"><b>Portfolio Health</b><span>Is your money in the right places?</span></a><a class="sr-mega__link" href="../../solutions/nri/index.html"><b>NRI Investing</b><span>Investing in India from abroad</span></a><a class="sr-mega__link" href="../../solutions/index.html"><b>All Solutions</b><span>17 goals and checks</span></a></div><div class="sr-mega__promo"><b>Run the numbers</b><p>SIP, retirement, FD, tax regime, XIRR and 20 more calculators.</p><a class="sr-more" href="../../calculators/index.html">All Calculators <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><button aria-controls="mega-learn" aria-expanded="false" class="sr-nav__top" type="button">Learn <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-learn"><div class="sr-mega__col"><p class="sr-mega__h">Read and watch</p><a class="sr-mega__link" href="../../blog/index.html"><b>Blog</b><span>Plain explainers and founder notes</span></a><a class="sr-mega__link" href="../../videos/index.html"><b>Videos and Posts</b><span>Market updates on video</span></a><a class="sr-mega__link" href="../../mutual-funds/market-outlook/index.html"><b>Market Outlook</b><span>A fund house's monthly view</span></a><a class="sr-mega__link" href="../../methodology/index.html"><b>Methodology</b><span>Where our figures come from</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Guides</p><a class="sr-mega__link" href="../../fixed-deposits/guide/index.html"><b>FD Guide</b><span>How fixed deposits work</span></a><a class="sr-mega__link" href="../../bonds/ncd/guide/index.html"><b>NCD Guide</b><span>Ratings, risks and how to apply</span></a><a class="sr-mega__link" href="../../bonds/capital-gain-bonds/guide/index.html"><b>Capital Gain Bond Guide</b><span>Who can claim, and the time limit</span></a><a class="sr-mega__link" href="../../bonds/rbi-bonds/guide/index.html"><b>RBI Bond Guide</b><span>How the rate is set</span></a></div><div class="sr-mega__promo"><b>The power of compounding in SIPs</b><p>How small monthly amounts turn into long-term wealth.</p><a class="sr-more" href="../../blog/power-of-compounding-in-sip-mutual-funds/index.html">Read the Post <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><a class="sr-nav__top" href="../../contact/index.html">Talk to Us</a></div></nav><div class="sr-head__end"><a class="sr-signin" href="https://inv.moneyhoney.co.in/#/investor-login">Sign In</a><a class="btn btn-primary" href="../../get-started/index.html">Get Started</a></div><details class="sr-mnav"><summary aria-label="Menu"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><div class="sr-mnav__panel"><details><summary>Invest</summary><a href="../../mutual-funds/index.html">Mutual Funds</a><a href="../../mutual-funds/explore/index.html">Explore Funds</a><a href="../../mutual-funds/screens/index.html">Fund Screens</a><a href="../../mutual-funds/screener/index.html">Screener</a><a href="../../mutual-funds/amc/index.html">Fund Houses</a><a href="../../sif/index.html">SIF</a><a href="../../gift-city-funds/index.html">GIFT City Funds</a><a href="../../mutual-funds/nfo/index.html">New Fund Offers</a><a href="../../mutual-funds/dividends/index.html">Dividends (IDCW)</a></details><details><summary>Save</summary><a href="../../fixed-deposits/index.html">Fixed Deposits</a><a href="../../fixed-deposits/bank-fd-rates/index.html">Compare FD Rates</a><a href="../../fixed-deposits/explore/index.html">FD Explorer</a><a href="../../fixed-deposits/guide/index.html">FD Guide</a><a href="../../bonds/index.html">Bonds &amp; NCDs</a><a href="../../bonds/ncd/index.html">NCD IPOs</a><a href="../../bonds/rbi-bonds/index.html">RBI Floating Rate Bonds</a><a href="../../bonds/capital-gain-bonds/index.html">Capital Gain Bonds</a></details><details><summary>Plan</summary><a href="../../solutions/retirement/index.html">Retirement</a><a href="../../solutions/child-education/index.html">Child Education</a><a href="../../solutions/sip/index.html">SIP</a><a href="../../solutions/wealth/index.html">Building Wealth</a><a href="../../solutions/women/index.html">Women and Money</a><a href="../../solutions/emergency-fund/index.html">Emergency Fund</a><a href="../../solutions/tax-saving/index.html">Tax Saving (ELSS)</a><a href="../../solutions/portfolio-health/index.html">Portfolio Health</a><a href="../../solutions/nri/index.html">NRI Investing</a><a href="../../solutions/index.html">All Solutions</a></details><details><summary>Learn</summary><a href="../../blog/index.html">Blog</a><a href="../../videos/index.html">Videos and Posts</a><a href="../../mutual-funds/market-outlook/index.html">Market Outlook</a><a href="../../methodology/index.html">Methodology</a><a href="../../fixed-deposits/guide/index.html">FD Guide</a><a href="../../bonds/ncd/guide/index.html">NCD Guide</a><a href="../../bonds/capital-gain-bonds/guide/index.html">Capital Gain Bond Guide</a><a href="../../bonds/rbi-bonds/guide/index.html">RBI Bond Guide</a></details><details><summary>Talk to Us</summary><a href="../../contact/index.html">Contact</a><a href="tel:+917400060800">Call +91 74000 60800</a><a href="https://wa.me/917400060800">WhatsApp Us</a></details><div class="sr-mnav__cta"><a class="btn btn-secondary" href="https://inv.moneyhoney.co.in/#/investor-login">Sign In</a></div></div></details></div></div></header>
+<main class="sr-main" id="main">
+<section class="sr-hero sr-world-navy sr-on-dark">
+<div class="sr-wrap sr-hero__grid">
+<div class="sr-hero__copy">
+<div class="page-head stack-sm">
+<nav aria-label="Breadcrumb" class="breadcrumb"><a href="../../index.html">Home</a><svg aria-hidden="true" fill="none" height="12" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="12"><path d="m9 18 6-6-6-6"></path></svg><a href="../index.html">Mutual Funds</a><svg aria-hidden="true" fill="none" height="12" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="12"><path d="m9 18 6-6-6-6"></path></svg><span aria-current="page">Systematic Plans</span></nav>
+<h1>Systematic Plans</h1>
+</div>
+<p class="lede">Put your mutual funds on autopilot. Invest, withdraw or move money between funds automatically, on a schedule you choose. Set up any of them once you have created your UCC.</p>
+<div class="sp-herochips"><a href="#sp-sip">SIP</a><a href="#sp-swp">SWP</a><a href="#sp-stp">STP</a><a href="#sp-switch">Switch</a></div>
+<div class="sr-hero__cta">
+<a class="btn btn-primary" href="../../get-started/index.html?intent=sip">Get Started</a>
+<a class="sr-more" href="#sp-compare">Compare all four <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+<div class="sr-hero__art sr-hero__illus"><svg aria-hidden="true" focusable="false" viewbox="0 0 420 320"><circle cx="210" cy="168" fill="#FFFFFF" fill-opacity="0.08" r="146"></circle><rect fill="#C93A00" height="12" width="68" x="58" y="257"></rect><ellipse cx="92" cy="269" fill="#C93A00" rx="34" ry="11"></ellipse><ellipse cx="92" cy="257" fill="#FF4A00" rx="34" ry="11"></ellipse><rect fill="#C93A00" height="12" width="68" x="58" y="245"></rect><ellipse cx="92" cy="257" fill="#C93A00" rx="34" ry="11"></ellipse><ellipse cx="92" cy="245" fill="#FF4A00" rx="34" ry="11"></ellipse><rect fill="#C93A00" height="12" width="68" x="58" y="233"></rect><ellipse cx="92" cy="245" fill="#C93A00" rx="34" ry="11"></ellipse><ellipse cx="92" cy="233" fill="#FF4A00" rx="34" ry="11"></ellipse><rect fill="#C93A00" height="12" width="68" x="58" y="221"></rect><ellipse cx="92" cy="233" fill="#C93A00" rx="34" ry="11"></ellipse><ellipse cx="92" cy="221" fill="#FF4A00" rx="34" ry="11"></ellipse><rect fill="#FF4A00" height="88" width="48" x="150" y="192"></rect><polygon fill="#FFE3D6" points="150,192 166,182 214,182 198,192"></polygon><polygon fill="#C93A00" points="198,192 214,182 214,270 198,280"></polygon><rect fill="#FF4A00" height="136" width="48" x="214" y="144"></rect><polygon fill="#FFE3D6" points="214,144 230,134 278,134 262,144"></polygon><polygon fill="#C93A00" points="262,144 278,134 278,270 262,280"></polygon><rect fill="#FF4A00" height="188" width="48" x="278" y="92"></rect><polygon fill="#FFE3D6" points="278,92 294,82 342,82 326,92"></polygon><polygon fill="#C93A00" points="326,92 342,82 342,270 326,280"></polygon><polyline fill="none" points="90,196 170,160 238,118 318,74" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"></polyline><path d="M298 70 322 72 316 95" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"></path><rect fill="#FFFFFF" fill-opacity="0.35" height="6" rx="3" width="300" x="60" y="280"></rect></svg></div>
+</div>
+</section>
+
+<!-- Overview -->
+<section class="sp-sec">
+<div class="sr-wrap">
+<p class="sp-eyebrow">At a glance</p>
+<h2>Four plans. Pick the one that matches what you want to do.</h2>
+<div class="sp-grid sp-grid--4">
+<a class="sp-pick" href="#sp-sip">
+<span class="sp-want">I want to invest regularly</span>
+<strong>SIP</strong><span class="sp-full">Systematic Investment Plan</span>
+<span class="sp-flow"><i>Bank</i><b aria-hidden="true">→</b><i>Fund</i></span>
+<span class="sp-one">A fixed amount goes from your bank into a fund, every month, quarter or other interval.</span>
+</a>
+<a class="sp-pick" href="#sp-swp">
+<span class="sp-want">I want a regular income</span>
+<strong>SWP</strong><span class="sp-full">Systematic Withdrawal Plan</span>
+<span class="sp-flow"><i>Fund</i><b aria-hidden="true">→</b><i>Bank</i></span>
+<span class="sp-one">A fixed amount is paid from your fund to your bank at regular intervals. The rest stays invested.</span>
+</a>
+<a class="sp-pick" href="#sp-stp">
+<span class="sp-want">I want to move money gradually</span>
+<strong>STP</strong><span class="sp-full">Systematic Transfer Plan</span>
+<span class="sp-flow"><i>Fund A</i><b aria-hidden="true">⇢</b><i>Fund B</i></span>
+<span class="sp-one">A fixed amount moves from one fund to another of the same fund house, in instalments.</span>
+</a>
+<a class="sp-pick" href="#sp-switch">
+<span class="sp-want">I want to change funds now</span>
+<strong>Switch</strong><span class="sp-full">One-time transfer</span>
+<span class="sp-flow"><i>Fund A</i><b aria-hidden="true">→</b><i>Fund B</i></span>
+<span class="sp-one">All or part of your money moves from one fund to another of the same fund house, in one go.</span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- SIP -->
+<section class="sp-sec sp-sec--white" id="sp-sip">
+<div class="sr-wrap sp-plan">
+<div>
+<p class="sp-eyebrow">SIP · Systematic Investment Plan</p>
+<h2>Invest a fixed amount, regularly</h2>
+<p class="sp-lead">You choose an amount, a frequency and a date. On each date the amount is debited from your bank and buys units at that day's NAV. You don't have to time the market or remember to invest.</p>
+<div class="sp-example">
+<p class="sp-ex-h">Example: ₹5,000 a month, while the NAV moves</p>
+<div class="table-wrap"><table class="table sp-mini">
+<thead><tr><th scope="col">Month</th><th scope="col">NAV</th><th scope="col">Units bought</th></tr></thead>
+<tbody>
+<tr><td>1</td><td class="num">₹50.00</td><td class="num">100</td></tr>
+<tr><td>2</td><td class="num">₹40.00</td><td class="num">125</td></tr>
+<tr><td>3</td><td class="num">₹50.00</td><td class="num">100</td></tr>
+<tr><td>4</td><td class="num">₹62.50</td><td class="num">80</td></tr>
+<tr class="sp-total"><td>Total</td><td>₹20,000 invested</td><td class="num">405</td></tr>
+</tbody></table></div>
+<p class="sp-ex-note">When the NAV fell, the same ₹5,000 bought more units. Your average cost is ₹49.38 a unit, below the average NAV of ₹50.63. This is called rupee cost averaging.</p>
+</div>
+</div>
+<aside class="sp-facts">
+<h3>Key details</h3>
+<dl>
+<div><dt>How often</dt><dd>Daily, weekly, monthly, quarterly or half-yearly, depending on the scheme.</dd></div>
+<div><dt>Minimum</dt><dd>Often ₹100 to ₹500 an instalment. Each scheme sets its own.</dd></div>
+<div><dt>Payment</dt><dd>A one-time auto-debit mandate (e-NACH or UPI AutoPay) covers every instalment.</dd></div>
+<div><dt>Flexibility</dt><dd>Pause, change the amount or stop at any time, with no charge from the fund house.</dd></div>
+<div><dt>Missed instalment</dt><dd>No penalty from the fund house, though your bank may charge a fee. After several missed instalments in a row, the SIP may be cancelled.</dd></div>
+</dl>
+<h3>Variations</h3>
+<ul class="sp-vars">
+<li><b>Step-up SIP</b>Raise the amount automatically every year, by a fixed sum or percentage, as your income grows.</li>
+<li><b>Perpetual SIP</b>No end date. It runs until you stop it.</li>
+</ul>
+<p class="sp-best"><b>Best for</b>Salaried investors building wealth for long-term goals.</p>
+</aside>
+</div>
+</section>
+
+<!-- SWP -->
+<section class="sp-sec" id="sp-swp">
+<div class="sr-wrap sp-plan">
+<div>
+<p class="sp-eyebrow">SWP · Systematic Withdrawal Plan</p>
+<h2>Withdraw a fixed amount, regularly</h2>
+<p class="sp-lead">You choose an amount and a frequency. On each date, enough units are sold to pay that amount into your bank. The rest of your money stays invested and keeps earning.</p>
+<div class="sp-calc sp-tile" id="sp-calc">
+<p class="sp-ex-h">How long would your money last?</p>
+<div class="sp-fields">
+<div class="sp-field"><div class="sp-field-top"><label for="sp-corpus">Amount invested</label><output id="sp-corpus-out" for="sp-corpus"></output></div><input type="range" id="sp-corpus" min="100000" max="20000000" step="100000" value="2000000"></div>
+<div class="sp-field"><div class="sp-field-top"><label for="sp-wd">Monthly withdrawal</label><output id="sp-wd-out" for="sp-wd"></output></div><input type="range" id="sp-wd" min="1000" max="300000" step="1000" value="15000"></div>
+<div class="sp-field"><div class="sp-field-top"><label for="sp-ret">Estimated annual return</label><output id="sp-ret-out" for="sp-ret"></output></div><input type="range" id="sp-ret" min="1" max="15" step="0.5" value="8"></div>
+<div class="sp-field"><div class="sp-field-top"><label for="sp-yrs">Withdraw for</label><output id="sp-yrs-out" for="sp-yrs"></output></div><input type="range" id="sp-yrs" min="1" max="35" step="1" value="15"></div>
+</div>
+<div class="sp-out" aria-live="polite">
+<div><span>Total withdrawn</span><strong id="sp-total">–</strong></div>
+<div><span>Value left at the end</span><strong id="sp-left">–</strong></div>
+<div><span>Money lasts</span><strong id="sp-lasts">–</strong></div>
+</div>
+<svg id="sp-chart" viewBox="0 0 520 200" width="100%" role="img" aria-label="Value of your investment at the end of each year"></svg>
+<p class="sp-ex-note">Illustration only. It assumes a constant return every year and ignores tax and exit loads. Real returns go up and down.</p>
+</div>
+</div>
+<aside class="sp-facts">
+<h3>Key details</h3>
+<dl>
+<div><dt>How often</dt><dd>Monthly, quarterly, half-yearly or yearly, depending on the scheme.</dd></div>
+<div><dt>Payment</dt><dd>Paid to the bank account registered with your investment. No mandate needed.</dd></div>
+<div><dt>Tax</dt><dd>Each withdrawal is a redemption, so only the gain in it is taxed, not the whole amount. This often makes SWP more tax-efficient than IDCW (dividend) payouts, which are fully taxed at your slab rate.</dd></div>
+<div><dt>Exit load</dt><dd>May apply to units sold within the scheme's exit-load period, often the first year.</dd></div>
+<div><dt>Watch out</dt><dd>If you withdraw more than the fund earns, your capital shrinks. Keep the yearly withdrawal below the return you expect.</dd></div>
+</dl>
+<h3>Variations</h3>
+<ul class="sp-vars">
+<li><b>Fixed SWP</b>The same amount every time.</li>
+<li><b>Appreciation SWP</b>Withdraw only the gains, so your original capital stays invested. Offered by some fund houses.</li>
+</ul>
+<p class="sp-best"><b>Best for</b>Retirees, and anyone who needs a regular income from savings.</p>
+</aside>
+</div>
+</section>
+
+<!-- STP -->
+<section class="sp-sec sp-sec--white" id="sp-stp">
+<div class="sr-wrap sp-plan">
+<div>
+<p class="sp-eyebrow">STP · Systematic Transfer Plan</p>
+<h2>Move money gradually, from one fund to another</h2>
+<p class="sp-lead">You put a lump sum in one fund, usually a liquid or debt fund, and transfer a fixed amount from it into another fund, usually an equity fund, at regular intervals. Both funds must be from the same fund house.</p>
+<div class="sp-example">
+<p class="sp-ex-h">Example: a ₹6 lakh bonus</p>
+<ol class="sp-steps">
+<li><b>Park it</b>Invest ₹6,00,000 in a liquid fund, where it earns steady returns while it waits.</li>
+<li><b>Transfer in parts</b>Move ₹50,000 every month into a flexi cap fund for 12 months.</li>
+<li><b>Result</b>You enter equity at 12 different prices instead of one, so a market fall right after you invest hurts much less.</li>
+</ol>
+</div>
+</div>
+<aside class="sp-facts">
+<h3>Key details</h3>
+<dl>
+<div><dt>How often</dt><dd>Daily, weekly, monthly or quarterly, depending on the scheme.</dd></div>
+<div><dt>Same fund house</dt><dd>Yes. You can't run an STP between two fund houses.</dd></div>
+<div><dt>Minimum</dt><dd>Schemes set a minimum amount and number of instalments.</dd></div>
+<div><dt>Tax</dt><dd>Each transfer is a redemption from the first fund, so capital gains tax applies to the gain in it.</dd></div>
+<div><dt>Exit load</dt><dd>May apply on the first fund. Liquid funds charge a small load only on units held under 7 days.</dd></div>
+</dl>
+<h3>Variations</h3>
+<ul class="sp-vars">
+<li><b>Fixed STP</b>The same amount every time.</li>
+<li><b>Appreciation STP</b>Transfer only the gains of the first fund.</li>
+<li><b>Flex STP</b>Transfer more when markets are low and less when they are high, by a set formula. Offered by some fund houses.</li>
+</ul>
+<p class="sp-best"><b>Best for</b>Putting a lump sum into equity without worrying about timing.</p>
+</aside>
+</div>
+</section>
+
+<!-- Switch -->
+<section class="sp-sec" id="sp-switch">
+<div class="sr-wrap sp-plan">
+<div>
+<p class="sp-eyebrow">Switch</p>
+<h2>Move money in one go</h2>
+<p class="sp-lead">A switch moves all or part of your investment from one scheme to another of the same fund house, in a single transaction. You don't need to redeem to your bank and buy again.</p>
+<div class="sp-example">
+<p class="sp-ex-h">Example: your goal is near</p>
+<ol class="sp-steps">
+<li><b>Today</b>₹8 lakh in an equity fund for your child's college fees, due in a year.</li>
+<li><b>Switch</b>Move ₹5,00,000 to a short duration debt fund of the same fund house.</li>
+<li><b>Result</b>Most of the money you need soon is protected from a sudden market fall.</li>
+</ol>
+</div>
+</div>
+<aside class="sp-facts">
+<h3>Key details</h3>
+<dl>
+<div><dt>How often</dt><dd>Once, whenever you choose.</dd></div>
+<div><dt>Same fund house</dt><dd>Yes. It also works between plans or options of the same scheme.</dd></div>
+<div><dt>Tax</dt><dd>A switch counts as a sale and a fresh purchase, so capital gains tax applies, and the holding period starts again in the new fund.</dd></div>
+<div><dt>Exit load</dt><dd>May apply if the units you switch out are within the exit-load period.</dd></div>
+</dl>
+<p class="sp-best"><b>Best for</b>Rebalancing your portfolio, or reducing risk as a goal gets close.</p>
+</aside>
+</div>
+</section>
+
+<!-- Compare -->
+<section class="sp-sec sp-sec--white" id="sp-compare">
+<div class="sr-wrap">
+<p class="sp-eyebrow">Compare</p>
+<h2>SIP, SWP, STP and Switch side by side</h2>
+<div class="table-wrap sp-compare">
+<table class="table">
+<thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">SIP</th><th scope="col">SWP</th><th scope="col">STP</th><th scope="col">Switch</th></tr></thead>
+<tbody>
+<tr><th scope="row">What it does</th><td>Invests regularly</td><td>Withdraws regularly</td><td>Moves money in instalments</td><td>Moves money in one go</td></tr>
+<tr><th scope="row">Money moves</th><td>Bank → Fund</td><td>Fund → Bank</td><td>Fund A → Fund B</td><td>Fund A → Fund B</td></tr>
+<tr><th scope="row">How often</th><td>Daily to half-yearly</td><td>Monthly to yearly</td><td>Daily to quarterly</td><td>Once</td></tr>
+<tr><th scope="row">Same fund house needed</th><td>Not applicable</td><td>Not applicable</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Bank mandate needed</th><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Is it a redemption?</th><td>No, it's a purchase</td><td>Yes, each withdrawal</td><td>Yes, each transfer</td><td>Yes</td></tr>
+<tr><th scope="row">Capital gains tax</th><td>Only when you redeem later</td><td>On the gain in each withdrawal</td><td>On the gain in each transfer</td><td>On the gain switched</td></tr>
+<tr><th scope="row">Exit load</th><td>Only when you redeem later</td><td>May apply</td><td>May apply on the first fund</td><td>May apply</td></tr>
+<tr><th scope="row">Best for</th><td>Building wealth from income</td><td>Regular income in retirement</td><td>Investing a lump sum into equity</td><td>Rebalancing, nearing a goal</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- Lifecycle -->
+<section class="sp-sec" id="sp-together">
+<div class="sr-wrap">
+<p class="sp-eyebrow">Using them together</p>
+<h2>One investor, all four plans</h2>
+<p class="sp-lead">Each plan fits a different stage of life. Here's how they often work together.</p>
+<ol class="sp-life">
+<li><span class="sp-tag">SIP</span><b>While you earn</b>Invest part of your salary every month in equity funds.</li>
+<li><span class="sp-tag">STP</span><b>When a lump sum arrives</b>Park a bonus in a liquid fund and move it into equity over 6 to 12 months.</li>
+<li><span class="sp-tag">Switch</span><b>As a goal gets close</b>Move money that you'll need within a few years from equity to debt.</li>
+<li><span class="sp-tag">SWP</span><b>When you retire</b>Withdraw a monthly income while the rest of your money stays invested.</li>
+</ol>
+</div>
+</section>
+
+<!-- Pro notes -->
+<section class="sp-sec sp-sec--white" id="sp-pro">
+<div class="sr-wrap">
+<p class="sp-eyebrow">Good to know</p>
+<h2>Details experienced investors check</h2>
+<div class="sp-grid sp-grid--3">
+<div class="sp-tile"><h3>First in, first out</h3><p>When you redeem, withdraw or transfer, the oldest units are sold first. Each SIP instalment has its own purchase date, so some units may be long-term and others short-term.</p></div>
+<div class="sp-tile"><h3>ELSS lock-in per instalment</h3><p>In an ELSS SIP, each instalment is locked in for 3 years from its own date, not from the first instalment.</p></div>
+<div class="sp-tile"><h3>Holding period resets</h3><p>A switch or STP is a sale and a fresh purchase. The units bought in the new fund start a new holding period for tax and exit load.</p></div>
+<div class="sp-tile"><h3>Stamp duty</h3><p>A stamp duty of 0.005% applies on every purchase, including SIP instalments and the money that comes into a fund through an STP or switch.</p></div>
+<div class="sp-tile"><h3>Don't run SIP and SWP together</h3><p>Buying and selling the same fund at the same time adds tax and exit-load costs without any benefit.</p></div>
+<div class="sp-tile"><h3>Withdrawal rate</h3><p>For an SWP meant to last, many investors keep the yearly withdrawal below the return they expect, often 4% to 6% a year from a balanced portfolio.</p></div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="sp-sec" id="sp-faq">
+<div class="sr-wrap">
+<section class="sr-faq">
+<h2>Frequently Asked Questions</h2>
+<div class="faq">
+<details><summary>Can I change my SIP amount or date?</summary><p>Yes. You can change the amount, pause the SIP for a few months, or stop it. To change the date, most fund houses ask you to stop the SIP and start a new one with the new date.</p></details>
+<details><summary>What happens if a SIP instalment fails?</summary><p>The fund house doesn't charge a penalty, but your bank may charge a fee for the failed debit. If several instalments fail in a row, the SIP may be cancelled automatically.</p></details>
+<details><summary>Can I run an STP or switch between two fund houses?</summary><p>No. Both work only between schemes of the same fund house. To move money to another fund house, you redeem from one and invest in the other.</p></details>
+<details><summary>Is SWP better than IDCW for a regular income?</summary><p>Often, yes. With SWP you choose the amount and timing, and only the gain in each withdrawal is taxed. IDCW payouts depend on the fund house and are fully taxed at your slab rate.</p></details>
+<details><summary>Is an STP better than investing a lump sum at once?</summary><p>An STP lowers the risk of investing everything just before a fall, and the money waiting in a liquid fund keeps earning. If markets rise steadily during the STP, a lump sum would have done slightly better. Most investors prefer the smoother entry.</p></details>
+<details><summary>How do I set up a systematic plan?</summary><p>Create your UCC with us, choose the scheme and the plan type, then set the amount, frequency and dates. For a SIP, you also set up an auto-debit mandate once. You can call us on +91 74000 60800 for help at any step.</p></details>
+</div>
+</section>
+</div>
+</section>
+</main>
+
+<section aria-labelledby="sr-sun-h" class="sr-sun"><div class="sr-wrap"><h2 id="sr-sun-h">Ready to start your SIP?</h2><p>Create your account in a few minutes, then pick a scheme. You can call us at any step.</p><div class="sr-sun__cta"><a class="btn btn-primary" href="../../get-started/index.html?intent=sip">Get Started</a><a class="sr-more" href="tel:+917400060800">Or call +91 74000 60800 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div><svg aria-hidden="true" class="sr-sun__art" focusable="false" preserveaspectratio="xMidYMax slice" viewbox="0 0 1440 240"><circle cx="720" cy="250" fill="#FF8A50" fill-opacity=".30" r="230"></circle><circle cx="720" cy="250" fill="#FF4A00" r="168"></circle><path d="M0 170c160-34 300-34 460-6s300 30 460 4 340-36 520-4v76H0z" fill="#2E3D99"></path><path d="M0 196c200-26 380-24 560 0s360 22 540 0 240-18 340-8v52H0z" fill="#16205B"></path><path d="M0 220c240-14 480-14 720 0s480 14 720 0v20H0z" fill="#0C1240"></path></svg></section><footer class="sr-foot" data-nosnippet=""><div class="sr-wrap"><div class="sr-foot__top"><div><a aria-label="MoneyHoney home" class="sr-logo" href="../../index.html" tabindex="-1"><svg aria-label="MoneyHoney" fill="none" height="20" role="img" viewbox="0 0 139 20" width="139" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 10C1 15.2842 5.12632 19.6211 10.3474 20C10.3474 18.4632 9.46316 17.0316 8.07368 16.3579C5.67368 15.2211 4.01053 12.8 4.01053 9.97895C4.01053 7.51579 5.27368 5.36842 7.18947 4.08421V7.64211C7.18947 9.36842 8.6 10.7789 10.3474 10.7789V0C5.12632 0.4 1 4.73684 1 10Z" fill="#FF4A00"></path>
+<path d="M21.2318 10C21.2318 15.2842 17.1054 19.6211 11.8844 20C11.8844 18.4632 12.7686 17.0316 14.1581 16.3579C16.5581 15.2211 18.2212 12.8 18.2212 9.97895C18.2212 7.51579 16.9581 5.36842 15.0212 4.08421V7.64211C15.0212 9.36842 13.6107 10.7789 11.8633 10.7789V0C17.0844 0.4 21.2107 4.73684 21.2107 10H21.2318Z" fill="#FF4A00"></path>
+<path d="M13.4418 14.0201C13.4418 15.3043 12.4103 16.3359 11.126 16.3359C9.84184 16.3359 8.81026 15.3043 8.81026 14.0201C8.81026 12.7359 9.84184 11.7043 11.126 11.7043C12.4103 11.7043 13.4418 12.7359 13.4418 14.0201Z" fill="#16205B"></path>
+<path d="M27.6319 3.41083H29.5477C30.1582 3.41083 30.7056 3.72662 31.0214 4.23188L33.6951 8.52662L36.3687 4.23188C36.6845 3.72662 37.253 3.41083 37.8424 3.41083H39.7582V15.474H38.5161C37.7372 15.474 37.1056 14.8424 37.1056 14.0635V7.6003L33.6951 12.7582H33.6319L30.2424 7.66346V14.0845C30.2424 14.8635 29.6108 15.495 28.8319 15.495H27.6319V3.43188V3.41083Z" fill="#16205B"></path>
+<path d="M49.0839 10.905V10.8629C49.0839 9.49451 48.0944 8.31556 46.6418 8.31556C45.1892 8.31556 44.2207 9.47345 44.2207 10.8419V10.884C44.2207 12.2524 45.2102 13.4313 46.6628 13.4313C48.1155 13.4313 49.0839 12.2735 49.0839 10.905ZM41.6102 10.905V10.8629C41.6102 8.21029 43.7576 6.06293 46.6628 6.06293C49.5681 6.06293 51.6734 8.18924 51.6734 10.8419V10.884C51.6734 13.5366 49.526 15.684 46.6207 15.684C43.7155 15.684 41.6102 13.5577 41.6102 10.905Z" fill="#16205B"></path>
+<path d="M53.2529 6.25173H55.0003C55.5055 6.25173 55.9055 6.65173 55.9055 7.13594V7.557C56.5161 6.77805 57.295 6.08331 58.6213 6.08331C60.6213 6.08331 61.7792 7.38858 61.7792 9.51489V15.4938H60.3897C59.695 15.4938 59.1476 14.9465 59.1476 14.2517V10.3359C59.1476 9.09384 58.5582 8.46226 57.5476 8.46226C56.5371 8.46226 55.9055 9.09384 55.9055 10.3359V14.2517C55.9055 14.9254 55.3371 15.4938 54.6634 15.4938H53.274V6.25173H53.2529Z" fill="#16205B"></path>
+<path d="M69.8203 10.1471C69.673 8.96819 68.9782 8.18924 67.8624 8.18924C66.7467 8.18924 66.0519 8.96819 65.8414 10.1471H69.8203ZM63.273 10.905V10.8629C63.273 8.23135 65.1677 6.06293 67.8624 6.06293C70.9782 6.06293 72.3888 8.46293 72.3888 11.0735C72.3888 11.284 72.3888 11.5156 72.3467 11.7682H65.8624C66.1151 12.9471 66.9572 13.5787 68.1361 13.5787C68.8309 13.5787 69.3782 13.4103 69.9256 13.0103C70.2203 12.7998 70.6203 12.8419 70.873 13.0735L71.8835 13.9577C71.0203 15.0313 69.7572 15.684 68.073 15.684C65.273 15.684 63.2098 13.7471 63.2098 10.905H63.273Z" fill="#16205B"></path>
+<path d="M80.8733 6.2522H82.4312L78.8523 15.7048C78.1365 17.5785 77.3786 18.2943 75.7996 18.2943C74.8523 18.2943 74.1365 18.0627 73.4628 17.6627L74.2417 16.0206C74.3049 15.8943 74.4523 15.8311 74.5786 15.8943C74.8733 16.0417 75.2102 16.1259 75.4628 16.1259C75.9049 16.1259 76.1575 15.9785 76.3891 15.5154L72.747 6.2522H74.2839C75.0417 6.2522 75.6944 6.73641 75.926 7.43114L77.6523 12.5469L79.3154 7.36799C79.526 6.6943 80.1575 6.2522 80.8523 6.2522H80.8733Z" fill="#16205B"></path>
+<path d="M84.4945 3.41083H85.6735C86.4945 3.41083 87.1682 4.06346 87.1682 4.88451V8.18977H92.0945V4.88451C92.0945 4.06346 92.7682 3.41083 93.5893 3.41083H94.7682V15.474H93.6314C92.7682 15.474 92.0945 14.7792 92.0945 13.9371V10.6319H87.1682V13.9371C87.1682 14.7792 86.4735 15.474 85.6314 15.474H84.4945V3.41083Z" fill="#FF4A00"></path>
+<path d="M104.073 10.905V10.8629C104.073 9.49451 103.083 8.31556 101.631 8.31556C100.178 8.31556 99.2098 9.47345 99.2098 10.8419V10.884C99.2098 12.2524 100.199 13.4313 101.652 13.4313C103.105 13.4313 104.073 12.2735 104.073 10.905ZM96.6203 10.905V10.8629C96.6203 8.21029 98.7677 6.06293 101.673 6.06293C104.578 6.06293 106.683 8.18924 106.683 10.8419V10.884C106.683 13.5366 104.536 15.684 101.631 15.684C98.7256 15.684 96.6203 13.5577 96.6203 10.905Z" fill="#FF4A00"></path>
+<path d="M135.863 6.2522H137.421L133.842 15.7048C133.126 17.5785 132.368 18.2943 130.789 18.2943C129.842 18.2943 129.126 18.0627 128.452 17.6627L129.231 16.0206C129.294 15.8943 129.442 15.8311 129.589 15.8943C129.884 16.0417 130.199 16.1259 130.473 16.1259C130.915 16.1259 131.168 15.9785 131.399 15.5154L127.757 6.2522H129.294C130.052 6.2522 130.705 6.73641 130.936 7.43114L132.663 12.5469L134.326 7.36799C134.536 6.6943 135.168 6.2522 135.863 6.2522Z" fill="#FF4A00"></path>
+<path d="M108.243 6.25173H109.99C110.495 6.25173 110.895 6.65173 110.895 7.13594V7.557C111.506 6.77805 112.285 6.08331 113.611 6.08331C115.611 6.08331 116.769 7.38858 116.769 9.51489V15.4938H115.379C114.685 15.4938 114.137 14.9465 114.137 14.2517V10.3359C114.137 9.09384 113.548 8.46226 112.537 8.46226C111.527 8.46226 110.895 9.09384 110.895 10.3359V14.2517C110.895 14.9254 110.327 15.4938 109.653 15.4938H108.264V6.25173H108.243Z" fill="#FF4A00"></path>
+<path d="M124.895 10.1471C124.747 8.96819 124.053 8.18924 122.937 8.18924C121.821 8.18924 121.126 8.96819 120.916 10.1471H124.895ZM118.326 10.905V10.8629C118.326 8.23135 120.221 6.06293 122.916 6.06293C126.032 6.06293 127.442 8.46293 127.442 11.0735C127.442 11.284 127.442 11.5156 127.4 11.7682H120.916C121.168 12.9471 122.01 13.5787 123.189 13.5787C123.884 13.5787 124.432 13.4103 124.979 13.0103C125.274 12.7998 125.674 12.8419 125.926 13.0735L126.937 13.9577C126.074 15.0313 124.81 15.684 123.126 15.684C120.326 15.684 118.263 13.7471 118.263 10.905H118.326Z" fill="#FF4A00"></path>
+</svg></a><p class="sr-foot__id">Money Honey Financial Services Private Limited · AMFI Registered Mutual Fund Distributor &amp; SIF Distributor · ARN-60930, valid till 6 May 2028</p></div><nav aria-label="Footer" class="sr-foot__cols"><div><h3>Invest</h3><ul><li><a href="../../mutual-funds/index.html">Mutual Funds</a></li><li><a href="../../mutual-funds/explore/index.html">Explore Funds</a></li><li><a href="../../mutual-funds/screens/index.html">Fund Screens</a></li><li><a href="../../mutual-funds/screener/index.html">Screener</a></li><li><a href="../../sif/index.html">SIF</a></li><li><a href="../../gift-city-funds/index.html">GIFT City Funds</a></li><li><a href="../../mutual-funds/nfo/index.html">New Fund Offers</a></li></ul></div><div><h3>Save</h3><ul><li><a href="../../fixed-deposits/index.html">Fixed Deposits</a></li><li><a href="../../fixed-deposits/bank-fd-rates/index.html">Compare FD Rates</a></li><li><a href="../../bonds/ncd/index.html">NCD IPOs</a></li><li><a href="../../bonds/rbi-bonds/index.html">RBI Bonds</a></li><li><a href="../../bonds/capital-gain-bonds/index.html">Capital Gain Bonds</a></li></ul></div><div><h3>Plan</h3><ul><li><a href="../../solutions/index.html">Solutions</a></li><li><a href="../../solutions/retirement/index.html">Retirement</a></li><li><a href="../../solutions/child-education/index.html">Child Education</a></li><li><a href="../../solutions/sip/index.html">SIP</a></li><li><a href="../../solutions/tax-saving/index.html">Tax Saving</a></li><li><a href="../../calculators/index.html">Calculators</a></li></ul></div><div><h3>Learn</h3><ul><li><a href="../../blog/index.html">Blog</a></li><li><a href="../../videos/index.html">Videos and Posts</a></li><li><a href="../../mutual-funds/market-outlook/index.html">Market Outlook</a></li><li><a href="../../mutual-funds/dividends/index.html">Dividends (IDCW)</a></li><li><a href="../../methodology/index.html">Methodology</a></li></ul></div><div><h3>Company</h3><ul><li><a href="../../about/index.html">About</a></li><li><a href="../../contact/index.html">Contact</a></li><li><a href="https://ba.moneyhoney.co.in/">Business Associates</a></li><li><a href="../../mutual-funds/amc/index.html">Fund Houses We Distribute</a></li><li><a href="../../site-map/index.html">Site Map</a></li></ul></div><div><h3>Disclosures</h3><ul><li><a href="../../disclaimer/index.html">Disclaimer</a></li><li><a href="../../commission-disclosure/index.html">Commission Disclosure</a></li><li><a href="../../contact/index.html#grievance-redressal">Grievance Redressal</a></li><li><a href="https://smartodr.in/">SMART ODR</a></li></ul></div></nav></div><section aria-labelledby="sr-disc-h" class="sr-disc"><h2 class="sr-disc__h" id="sr-disc-h">Important MoneyHoney Disclosures</h2><p class="sr-disc__lead">About Risk</p><p>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p><p>Investments in Specialized Investment Fund involves relatively higher risk including potential loss of capital, liquidity risk and market volatility. Please read all investment strategy related documents carefully before making the investment decision.</p></section><p class="sr-foot__legal"><span>MoneyHoney is a mutual fund distributor, not a SEBI-registered investment adviser.</span><a href="../../disclaimer/index.html">Disclaimer</a><a href="../../commission-disclosure/index.html">Commission Disclosure</a><a href="../../site-map/index.html">Site Map</a></p></div></footer>
+<script>
+(() => {
+  /* SWP calculator: monthly withdrawals from an invested amount growing at a constant return */
+  const $ = id => document.getElementById(id);
+  const inr = n => '₹' + Math.round(n).toLocaleString('en-IN');
+  const short = n => n >= 1e7 ? '₹' + (n / 1e7).toFixed(2) + ' Cr' : n >= 1e5 ? '₹' + (n / 1e5).toFixed(2) + ' L' : inr(n);
+  const corpus = $('sp-corpus'), wd = $('sp-wd'), ret = $('sp-ret'), yrs = $('sp-yrs'), chart = $('sp-chart');
+  function calc() {
+    const P = +corpus.value, W = +wd.value, r = +ret.value / 100 / 12, n = +yrs.value;
+    $('sp-corpus-out').textContent = short(P);
+    $('sp-wd-out').textContent = inr(W);
+    $('sp-ret-out').textContent = ret.value + '%';
+    $('sp-yrs-out').textContent = n + (n === 1 ? ' year' : ' years');
+    let bal = P, paid = 0, emptyAt = 0;
+    const yearEnd = [];
+    for (let m = 1; m <= n * 12; m++) {
+      bal *= 1 + r;
+      const take = Math.min(W, bal);
+      bal -= take; paid += take;
+      if (bal <= 0 && !emptyAt) emptyAt = m;
+      if (m % 12 === 0) yearEnd.push(Math.max(bal, 0));
+    }
+    $('sp-total').textContent = short(paid);
+    $('sp-left').textContent = short(Math.max(bal, 0));
+    const lasts = $('sp-lasts');
+    if (emptyAt) {
+      const y = Math.floor(emptyAt / 12), mo = emptyAt % 12;
+      lasts.textContent = (y ? y + ' yr ' : '') + (mo ? mo + ' mo' : '');
+      lasts.className = 'is-warn';
+    } else {
+      lasts.textContent = 'Full ' + n + (n === 1 ? ' year' : ' years');
+      lasts.className = 'is-good';
+    }
+    const Wd = 520, H = 200, pad = 28, max = Math.max(P, ...yearEnd) * 1.05, bw = (Wd - pad) / n;
+    let s = '';
+    [0.5, 1].forEach(f => { const y = H - pad - (H - pad - 8) * f; s += `<line x1="${pad}" x2="${Wd}" y1="${y}" y2="${y}" stroke="#E5DCCC"/>`; });
+    const y0 = H - pad - (H - pad - 8) * P / max;
+    s += `<line x1="${pad}" x2="${Wd}" y1="${y0}" y2="${y0}" stroke="#16205B" stroke-dasharray="4 4"/><text x="${pad + 4}" y="${y0 - 5}" font-size="11" fill="#16205B">Amount invested</text>`;
+    yearEnd.forEach((v, k) => {
+      const x = pad + k * bw + bw * 0.15, w = bw * 0.7, h = (H - pad - 8) * v / max;
+      s += `<rect x="${x}" y="${H - pad - h}" width="${w}" height="${h}" rx="${Math.min(3, w / 3)}" fill="${v >= P ? '#FF4A00' : '#FF8A50'}"><title>End of year ${k + 1}: ${inr(v)}</title></rect>`;
+    });
+    const every = n > 20 ? 5 : n > 10 ? 2 : 1;
+    yearEnd.forEach((_, k) => { if ((k + 1) % every === 0 || k === 0) s += `<text x="${pad + k * bw + bw / 2}" y="${H - 8}" font-size="11" fill="#5A6084" text-anchor="middle">${k + 1}y</text>`; });
+    chart.innerHTML = s;
+  }
+  [corpus, wd, ret, yrs].forEach(el => el.addEventListener('input', calc));
+  calc();
+})();
+</script>
+</body>
+</html>
