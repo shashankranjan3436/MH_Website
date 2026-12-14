@@ -19,7 +19,8 @@
 <meta content="MoneyHoney: GIFT City Funds" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/"}, {"@type": "ListItem", "position": 2, "name": "GIFT City Funds", "item": "https://example.com/gift-city-funds/"}]}, {"@type": "WebPage", "name": "GIFT City Funds", "url": "https://example.com/gift-city-funds/", "dateModified": "2026-10-12", "isPartOf": {"@id": "https://example.com/#website"}, "publisher": {"@id": "https://example.com/#organization"}}, {"@type": "Organization", "@id": "https://example.com/#organization", "name": "MoneyHoney", "url": "https://example.com/", "description": "AMFI Registered Mutual Fund Distributor & SIF Distributor, ARN-60930"}]}</script>
-<link href="../assets/mh.css" rel="stylesheet"/><meta content="noindex, nofollow" name="robots"/><link href="../assets/sunrise/sunrise.css" rel="stylesheet"/><script defer="" src="../assets/sunrise/sunrise.js"></script>
+<link href="../assets/mh.css" rel="stylesheet"/><meta content="noindex, nofollow" name="robots"/><link href="../assets/sunrise/sunrise.css" rel="stylesheet"/>
+<link href="../assets/desk/desk.css" rel="stylesheet"/><script defer="" src="../assets/sunrise/sunrise.js"></script>
 <script defer="" src="../assets/mh.js"></script>
 <style>
 /* The GIFT City section (issues/08 and 09 prototypes, design-system tokens only) */
@@ -136,6 +137,27 @@ details.gc-numbers{margin-top:0}
   .gc-calc .calcform{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 var(--space-6);align-items:start}}
 .gc-calc .res h3{margin:0 0 var(--space-3)}
 </style>
+<link href="../assets/desk/overview.css" rel="stylesheet"/>
+<script defer="" src="../assets/desk/overview.js"></script>
+<style>
+/* GIFT City overview: chooser buttons as the shared chips, fund-house chips */
+.gc-chooser .gc-q{margin:0 0 10px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--sr-muted)}
+.gc-chooser .gc-q2 .gc-q{margin-top:20px}
+.gc-chooser .gc-seg button{min-height:40px;border-radius:9999px;border:1px solid var(--sr-rule);font-weight:500;color:var(--sr-text-2);padding:0 16px}
+.gc-chooser .gc-seg button[aria-pressed="true"]{background:var(--sr-navy);border-color:var(--sr-navy);color:#fff}
+.gc-chooser .gc-sits{margin-top:20px}
+.gc-chooser .gc-sit{background:#F6F9FC;border:1px solid var(--sr-rule);border-radius:8px;padding:20px}
+.gc-chooser .gc-sit h3{font-size:18px;margin:0 0 6px}
+.gc-chooser .gc-sit ul{color:var(--sr-text-2)}
+.gc-chooser .gc-sit .btn{min-height:40px}
+.mfo-grid--4 .mfo-tile h3{font-size:15.5px}
+a.mfo-link-a{text-decoration:none;margin-top:auto}
+.gc-talkband{margin-top:0}
+.gc-talkband p{max-width:70ch}
+.gc-btns{display:flex;flex-wrap:wrap;gap:10px}
+.gc-talkband .btn-secondary{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.gc-talkband .btn-secondary:hover{background:rgba(255,255,255,.1);color:#fff}
+</style>
 </head>
 <body>
 <header class="sr-header"><div class="sr-aud"><nav aria-label="Audience" class="sr-wrap"><a aria-current="true" href="../index.html">Investors</a><a href="../solutions/nri/index.html">NRIs</a><a href="https://ba.moneyhoney.co.in/">Business Associates</a></nav></div><div class="sr-head"><div class="sr-wrap sr-head__row"><a aria-label="MoneyHoney home" class="sr-logo" href="../index.html"><svg aria-label="MoneyHoney" fill="none" height="20" role="img" viewbox="0 0 139 20" width="139" xmlns="http://www.w3.org/2000/svg">
@@ -153,24 +175,71 @@ details.gc-numbers{margin-top:0}
 <path d="M108.243 6.25173H109.99C110.495 6.25173 110.895 6.65173 110.895 7.13594V7.557C111.506 6.77805 112.285 6.08331 113.611 6.08331C115.611 6.08331 116.769 7.38858 116.769 9.51489V15.4938H115.379C114.685 15.4938 114.137 14.9465 114.137 14.2517V10.3359C114.137 9.09384 113.548 8.46226 112.537 8.46226C111.527 8.46226 110.895 9.09384 110.895 10.3359V14.2517C110.895 14.9254 110.327 15.4938 109.653 15.4938H108.264V6.25173H108.243Z" fill="#FF4A00"></path>
 <path d="M124.895 10.1471C124.747 8.96819 124.053 8.18924 122.937 8.18924C121.821 8.18924 121.126 8.96819 120.916 10.1471H124.895ZM118.326 10.905V10.8629C118.326 8.23135 120.221 6.06293 122.916 6.06293C126.032 6.06293 127.442 8.46293 127.442 11.0735C127.442 11.284 127.442 11.5156 127.4 11.7682H120.916C121.168 12.9471 122.01 13.5787 123.189 13.5787C123.884 13.5787 124.432 13.4103 124.979 13.0103C125.274 12.7998 125.674 12.8419 125.926 13.0735L126.937 13.9577C126.074 15.0313 124.81 15.684 123.126 15.684C120.326 15.684 118.263 13.7471 118.263 10.905H118.326Z" fill="#FF4A00"></path>
 </svg></a><nav aria-label="Main" class="sr-nav"><div class="sr-nav__item"><button aria-controls="mega-invest" aria-current="page" aria-expanded="false" class="sr-nav__top" type="button">Invest <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-invest"><div class="sr-mega__col"><p class="sr-mega__h">Mutual funds</p><a class="sr-mega__link" href="../mutual-funds/index.html"><b>Mutual Funds</b><span>What they are, types and how to invest</span></a><a class="sr-mega__link" href="../mutual-funds/categories/index.html"><b>Mutual Funds by Category</b><span>All 1,774 open schemes by category</span></a><a class="sr-mega__link" href="../mutual-funds/systematic-plans/index.html"><b>Systematic Plans</b><span>SIP, SWP, STP and Switch</span></a><a class="sr-mega__link" href="../mutual-funds/explore/index.html"><b>Explore Funds</b><span>Filter by category, cost and risk</span></a><a class="sr-mega__link" href="../mutual-funds/screens/index.html"><b>Fund Screens</b><span>Ready-made lists, each with its rule</span></a><a class="sr-mega__link" href="../mutual-funds/screener/index.html"><b>Screener</b><span>Every scheme on one table</span></a><a class="sr-mega__link" href="../mutual-funds/amc/index.html"><b>Fund Houses</b><span>The 49 fund houses we distribute</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Beyond mutual funds</p><a class="sr-mega__link" href="../sif/index.html"><b>SIF</b><span>Specialised Investment Funds, from ₹10,00,000</span></a><a class="sr-mega__link" href="../gift-city-funds/index.html"><b>GIFT City Funds</b><span>Dollar funds for NRIs and residents</span></a><a class="sr-mega__link" href="../mutual-funds/nfo/index.html"><b>New Fund Offers</b><span>Open, upcoming and recently closed</span></a><a class="sr-mega__link" href="../mutual-funds/dividends/index.html"><b>Dividends (IDCW)</b><span>Record dates and history</span></a></div><div class="sr-mega__promo"><b>Not sure where to start?</b><p>Six questions on your goals, your debts and your nerve.</p><a class="sr-more" href="../solutions/know-yourself/index.html">Know Yourself <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><button aria-controls="mega-save" aria-expanded="false" class="sr-nav__top" type="button">Save <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-save"><div class="sr-mega__col"><p class="sr-mega__h">Fixed deposits</p><a class="sr-mega__link" href="../fixed-deposits/index.html"><b>Fixed Deposits</b><span>FDs from banks, housing finance companies and NBFCs</span></a><a class="sr-mega__link" href="../fixed-deposits/bank-fd-rates/index.html"><b>Compare FD Rates</b><span>Bank FD rates side by side</span></a><a class="sr-mega__link" href="../fixed-deposits/explore/index.html"><b>FD Explorer</b><span>Filter by tenure, payout and rating</span></a><a class="sr-mega__link" href="../fixed-deposits/guide/index.html"><b>FD Guide</b><span>Payouts, tax, early withdrawal</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Bonds</p><a class="sr-mega__link" href="../bonds/index.html"><b>Bonds &amp; NCDs</b><span>Every bond we offer</span></a><a class="sr-mega__link" href="../bonds/ncd/index.html"><b>NCD IPOs</b><span>Open public issues, series and ratings</span></a><a class="sr-mega__link" href="../bonds/rbi-bonds/index.html"><b>RBI Floating Rate Bonds</b><span>Government of India, reset every six months</span></a><a class="sr-mega__link" href="../bonds/capital-gain-bonds/index.html"><b>Capital Gain Bonds</b><span>REC, PFC and IRFC series</span></a></div><div class="sr-mega__promo"><b>Most of your savings in FDs?</b><p>See what else could sit beside them, and what it would change.</p><a class="sr-more" href="../solutions/beyond-fixed-deposits/index.html">Beyond Fixed Deposits <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><button aria-controls="mega-plan" aria-expanded="false" class="sr-nav__top" type="button">Plan <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-plan"><div class="sr-mega__col"><p class="sr-mega__h">Goals</p><a class="sr-mega__link" href="../solutions/retirement/index.html"><b>Retirement</b><span>How much you need, and how to draw it</span></a><a class="sr-mega__link" href="../solutions/child-education/index.html"><b>Child Education</b><span>What school and college will cost</span></a><a class="sr-mega__link" href="../solutions/sip/index.html"><b>SIP</b><span>How much to invest each month</span></a><a class="sr-mega__link" href="../solutions/wealth/index.html"><b>Building Wealth</b><span>A plan for money you will not touch</span></a><a class="sr-mega__link" href="../solutions/women/index.html"><b>Women and Money</b><span>Plans that fit career breaks</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Money checks</p><a class="sr-mega__link" href="../solutions/emergency-fund/index.html"><b>Emergency Fund</b><span>Could you pay your bills for 6 months?</span></a><a class="sr-mega__link" href="../solutions/tax-saving/index.html"><b>Tax Saving (ELSS)</b><span>Does ELSS still save you tax?</span></a><a class="sr-mega__link" href="../solutions/portfolio-health/index.html"><b>Portfolio Health</b><span>Is your money in the right places?</span></a><a class="sr-mega__link" href="../solutions/nri/index.html"><b>NRI Investing</b><span>Investing in India from abroad</span></a><a class="sr-mega__link" href="../solutions/index.html"><b>All Solutions</b><span>17 goals and checks</span></a></div><div class="sr-mega__promo"><b>Run the numbers</b><p>SIP, retirement, FD, tax regime, XIRR and 20 more calculators.</p><a class="sr-more" href="../calculators/index.html">All Calculators <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><button aria-controls="mega-learn" aria-expanded="false" class="sr-nav__top" type="button">Learn <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="sr-mega" id="mega-learn"><div class="sr-mega__col"><p class="sr-mega__h">Read and watch</p><a class="sr-mega__link" href="../blog/index.html"><b>Blog</b><span>Plain explainers and founder notes</span></a><a class="sr-mega__link" href="../videos/index.html"><b>Videos and Posts</b><span>Market updates on video</span></a><a class="sr-mega__link" href="../mutual-funds/market-outlook/index.html"><b>Market Outlook</b><span>A fund house's monthly view</span></a><a class="sr-mega__link" href="../methodology/index.html"><b>Methodology</b><span>Where our figures come from</span></a></div><div class="sr-mega__col"><p class="sr-mega__h">Guides</p><a class="sr-mega__link" href="../fixed-deposits/guide/index.html"><b>FD Guide</b><span>How fixed deposits work</span></a><a class="sr-mega__link" href="../bonds/ncd/guide/index.html"><b>NCD Guide</b><span>Ratings, risks and how to apply</span></a><a class="sr-mega__link" href="../bonds/capital-gain-bonds/guide/index.html"><b>Capital Gain Bond Guide</b><span>Who can claim, and the time limit</span></a><a class="sr-mega__link" href="../bonds/rbi-bonds/guide/index.html"><b>RBI Bond Guide</b><span>How the rate is set</span></a></div><div class="sr-mega__promo"><b>The power of compounding in SIPs</b><p>How small monthly amounts turn into long-term wealth.</p><a class="sr-more" href="../blog/power-of-compounding-in-sip-mutual-funds/index.html">Read the Post <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div></div><div class="sr-nav__item"><a class="sr-nav__top" href="../contact/index.html">Talk to Us</a></div></nav><div class="sr-head__end"><a class="sr-signin" href="https://inv.moneyhoney.co.in/#/investor-login">Sign In</a><a class="btn btn-primary" href="../get-started/index.html">Get Started</a></div><details class="sr-mnav"><summary aria-label="Menu"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><div class="sr-mnav__panel"><details><summary>Invest</summary><a href="../mutual-funds/index.html">Mutual Funds</a><a href="../mutual-funds/explore/index.html">Explore Funds</a><a href="../mutual-funds/screens/index.html">Fund Screens</a><a href="../mutual-funds/screener/index.html">Screener</a><a href="../mutual-funds/amc/index.html">Fund Houses</a><a href="../sif/index.html">SIF</a><a href="../gift-city-funds/index.html">GIFT City Funds</a><a href="../mutual-funds/nfo/index.html">New Fund Offers</a><a href="../mutual-funds/dividends/index.html">Dividends (IDCW)</a></details><details><summary>Save</summary><a href="../fixed-deposits/index.html">Fixed Deposits</a><a href="../fixed-deposits/bank-fd-rates/index.html">Compare FD Rates</a><a href="../fixed-deposits/explore/index.html">FD Explorer</a><a href="../fixed-deposits/guide/index.html">FD Guide</a><a href="../bonds/index.html">Bonds &amp; NCDs</a><a href="../bonds/ncd/index.html">NCD IPOs</a><a href="../bonds/rbi-bonds/index.html">RBI Floating Rate Bonds</a><a href="../bonds/capital-gain-bonds/index.html">Capital Gain Bonds</a></details><details><summary>Plan</summary><a href="../solutions/retirement/index.html">Retirement</a><a href="../solutions/child-education/index.html">Child Education</a><a href="../solutions/sip/index.html">SIP</a><a href="../solutions/wealth/index.html">Building Wealth</a><a href="../solutions/women/index.html">Women and Money</a><a href="../solutions/emergency-fund/index.html">Emergency Fund</a><a href="../solutions/tax-saving/index.html">Tax Saving (ELSS)</a><a href="../solutions/portfolio-health/index.html">Portfolio Health</a><a href="../solutions/nri/index.html">NRI Investing</a><a href="../solutions/index.html">All Solutions</a></details><details><summary>Learn</summary><a href="../blog/index.html">Blog</a><a href="../videos/index.html">Videos and Posts</a><a href="../mutual-funds/market-outlook/index.html">Market Outlook</a><a href="../methodology/index.html">Methodology</a><a href="../fixed-deposits/guide/index.html">FD Guide</a><a href="../bonds/ncd/guide/index.html">NCD Guide</a><a href="../bonds/capital-gain-bonds/guide/index.html">Capital Gain Bond Guide</a><a href="../bonds/rbi-bonds/guide/index.html">RBI Bond Guide</a></details><details><summary>Talk to Us</summary><a href="../contact/index.html">Contact</a><a href="tel:+917400060800">Call +91 74000 60800</a><a href="https://wa.me/917400060800">WhatsApp Us</a></details><div class="sr-mnav__cta"><a class="btn btn-secondary" href="https://inv.moneyhoney.co.in/#/investor-login">Sign In</a></div></div></details></div></div></header>
-<main class="sr-main" id="main"><section class="sr-hero sr-world-navy sr-on-dark"><div class="sr-wrap sr-hero__grid"><div class="sr-hero__copy"><div class="page-head stack-sm">
-<nav aria-label="Breadcrumb" class="breadcrumb">
-<a href="../index.html">Home</a>
-<svg aria-hidden="true" fill="none" height="12" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="12"><path d="m9 18 6-6-6-6"></path></svg>
-<span aria-current="page">GIFT City Funds</span>
-</nav>
+<main class="sr-main" id="main">
+<section class="sr-hero sr-world-navy sr-on-dark">
+<div class="sr-wrap sr-hero__grid">
+<div class="sr-hero__copy">
+<div class="page-head stack-sm">
+<nav aria-label="Breadcrumb" class="breadcrumb"><a href="../index.html">Home</a><svg aria-hidden="true" fill="none" height="12" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="12"><path d="m9 18 6-6-6-6"></path></svg><span aria-current="page">GIFT City Funds</span></nav>
 <h1>GIFT City Funds</h1>
-</div><div class="sr-hero__cta"><a class="btn btn-primary" href="../contact/index.html">Talk to Us</a><a class="sr-more" href="#sr-content">See what is here <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div><div class="sr-hero__art sr-hero__illus"><svg aria-hidden="true" focusable="false" viewbox="0 0 420 320"><circle cx="210" cy="168" fill="#FFFFFF" fill-opacity="0.08" r="146"></circle><circle cx="210" cy="160" fill="#8C95C9" r="96"></circle><path d="M122 140c30 14 58 6 80-8s44-20 92-2M118 186c40-10 66 6 96 12s50-2 84-18" fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="4"></path><ellipse cx="210" cy="160" fill="none" rx="96" ry="34" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="3"></ellipse><ellipse cx="210" cy="160" fill="none" rx="40" ry="96" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="3"></ellipse><path d="M80 236c40-70 220-70 260 0" fill="none" stroke="#FF4A00" stroke-linecap="round" stroke-width="10"></path><path d="M120 236v-22M170 236v-38M250 236v-38M300 236v-22" stroke="#FF4A00" stroke-linecap="round" stroke-width="6"></path><rect fill="#FFFFFF" fill-opacity=".45" height="10" rx="5" width="300" x="60" y="236"></rect></svg></div></div></section><div class="sr-body"><div class="container sr-content" id="sr-content">
+</div>
+<p class="lede">Funds run from GIFT IFSC in Gandhinagar, India's international financial centre, by fund managers registered with IFSCA. Most take US dollars. Residents use them to invest abroad; NRIs and OCIs to invest in India.</p>
+<div class="mfo-stats">
+<div><strong>129</strong><span>Funds listed</span></div>
+<div><strong>26</strong><span>Indian fund houses</span></div>
+<div><strong>29</strong><span>Fund managers</span></div>
+<div><strong>USD 500</strong><span>Lowest minimum in our list</span></div>
+</div>
+<p class="updated">Fund list as on 10 Oct 2026 · Regulated by IFSCA, not SEBI</p>
+<div class="sr-hero__cta">
+<a class="btn btn-primary" href="#talk">Talk to Us</a>
+<a class="sr-more" href="#gc-situation">Find your situation <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+<div class="sr-hero__art sr-hero__illus"><svg aria-hidden="true" focusable="false" viewbox="0 0 420 320"><circle cx="210" cy="160" fill="#FFFFFF" fill-opacity="0.08" r="146"></circle><circle cx="200" cy="168" fill="#FF4A00" r="92"></circle><ellipse cx="200" cy="168" fill="none" rx="40" ry="92" stroke="#FFE3D6" stroke-width="3"></ellipse><path d="M108 168h184M120 122h160M120 214h160" fill="none" stroke="#FFE3D6" stroke-width="3"></path><path d="M200 76v184" fill="none" stroke="#FFE3D6" stroke-width="3"></path><path d="M96 92c70-50 170-48 236 6" fill="none" stroke="#FFFFFF" stroke-dasharray="4 8" stroke-linecap="round" stroke-width="3"></path><circle cx="96" cy="92" fill="#FFFFFF" r="7"></circle><circle cx="332" cy="98" fill="#FFFFFF" r="7"></circle><rect fill="#FFFFFF" fill-opacity="0.35" height="6" rx="3" width="260" x="70" y="282"></rect></svg>
+</div>
+</div>
+</section>
+
+<nav class="mfo-nav" aria-label="On this page">
+<div class="sr-wrap">
+<ul>
+<li><a href="#gc-what">What they are</a></li>
+<li><a href="#gc-situation">Your situation</a></li>
+<li><a href="#gc-types">Types</a></li>
+<li><a href="#gc-compare">vs Indian mutual funds</a></li>
+<li><a href="#gc-fit">May not fit</a></li>
+<li><a href="#gc-faq">FAQs</a></li>
+<li><a href="#talk">Talk to us</a></li>
+</ul>
+</div>
+</nav>
 
 <div class="gc-page">
-<div class="gc-two">
-<div><p class="lede">GIFT City funds are run from GIFT IFSC in Gandhinagar, India's international financial centre, by fund managers registered with the International Financial Services Centres Authority (IFSCA). Most take US dollars. Our list covers the 129 funds of the GIFT City arms of 26 Indian fund houses, as on 10 Oct 2026. Indian fund houses use them in two ways:</p>
-<ul class="gc-points"><li><strong>Funds that invest outside India.</strong> Resident Indians buy them with money sent under the Liberalised Remittance Scheme, up to USD 250,000 a financial year across everything they send abroad.</li><li><strong>Funds that invest in India.</strong> Most are open only to NRIs and OCIs. For a non-resident, gains on a fund that only non-residents may hold are exempt from Indian income tax (Income-tax Act, 2025, Schedule VI).</li></ul>
-<p>The risks: markets rise and fall, the dollar moves against the rupee, and you have fewer protections than in an Indian mutual fund, with no riskometer and no SEBI SCORES. Private funds offer fewer still.</p>
-<p class="gc-links"><a data-explore="" href="explore/index.html">See All 129 GIFT City Funds</a></p></div>
-<div class="card gc-card gc-chooser" data-chooser="">
-<h2 id="find-your-situation">Find Your Situation</h2>
-<p>Answer one or two questions to see the funds open to you and the routes to compare.</p>
+<!-- What they are -->
+<section class="mfo-sec" id="gc-what">
+<div class="sr-wrap">
+<p class="mfo-eyebrow">The basics</p>
+<h2>What are GIFT City funds?</h2>
+<p class="mfo-lead">Our list covers the 129 funds of the GIFT City arms of 26 Indian fund houses, as on 10 Oct 2026. Indian fund houses use them in two ways.</p>
+<div class="mfo-grid mfo-grid--2">
+<article class="mfo-tile"><div class="mfo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z"/></svg></div><span class="mfo-tag">Mostly for residents</span><h3>Funds that invest outside India.</h3><p>Resident Indians buy them with money sent under the Liberalised Remittance Scheme, up to USD 250,000 a financial year across everything they send abroad.</p><a class="mfo-link" href="resident-investing-abroad/index.html">Resident investing abroad <span aria-hidden="true">→</span></a></article>
+<article class="mfo-tile"><div class="mfo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-6 7 6v11"/><path d="M10 21v-6h4v6"/></svg></div><span class="mfo-tag">Mostly for NRIs and OCIs</span><h3>Funds that invest in India.</h3><p>Most are open only to NRIs and OCIs. For a non-resident, gains on a fund that only non-residents may hold are exempt from Indian income tax (Income-tax Act, 2025, Schedule VI).</p><a class="mfo-link" href="nri-investing-in-india/index.html">NRI investing in India <span aria-hidden="true">→</span></a></article>
+</div>
+<div class="mfo-notebox"><b>The risks.</b> Markets rise and fall, the dollar moves against the rupee, and you have fewer protections than in an Indian mutual fund, with no riskometer and no SEBI SCORES. Private funds offer fewer still.</div>
+</div>
+</section>
+
+<!-- Situation chooser -->
+<section class="mfo-sec mfo-sec--white" id="gc-situation">
+<div class="sr-wrap mfo-split">
+<div>
+<p class="mfo-eyebrow">Find your situation</p>
+<h2>Which GIFT City funds are open to you?</h2>
+<p class="mfo-lead">It depends on where you live and where you want to invest. Answer one or two questions to see the funds open to you and the routes we compare.</p>
+<p style="margin-top:18px"><a class="btn btn-secondary" href="explore/index.html">See all 129 funds</a></p>
+</div>
+<div class="mfo-chooser gc-chooser" data-chooser="">
 <div class="gc-qs" hidden="">
 <p class="gc-q" id="gcWho">Who is investing?</p>
 <div aria-labelledby="gcWho" class="gc-seg" role="group"><button aria-pressed="false" data-who="resident" type="button">Resident Indian</button><button aria-pressed="false" data-who="nri" type="button">NRI or OCI</button><button aria-pressed="false" data-who="moving" type="button">Moving Back to India</button></div>
@@ -213,77 +282,90 @@ details.gc-numbers{margin-top:0}
 </div>
 </div>
 </div>
-<section aria-labelledby="types-of-gift-city-funds" class="gc-sec">
-<h2 id="types-of-gift-city-funds">Types of GIFT City Funds</h2>
-<div class="gc-grid"><div class="card gc-card">
-<h3>GIFT City Mutual Fund</h3>
-<p class="gc-n">IFSCA: Retail scheme, open-ended</p>
-<p>Open to every investor its document admits. NAV every day. Each fund sets its own minimum, from USD 500 in our list.</p>
-<p class="gc-n">18 in our list</p>
-</div><div class="card gc-card">
-<h3>Fixed-Term GIFT City Fund</h3>
-<p class="gc-n">IFSCA: Retail scheme, close-ended</p>
-<p>Money stays in for the term, at least 3 years. NAV at least weekly.</p>
-<p class="gc-n">None in our list</p>
-</div><div class="card gc-card">
-<h3>Feeder Fund</h3>
-<p class="gc-n">IFSCA: Fund of funds</p>
-<p>Puts its money into another fund, often the fund house's Indian or overseas fund. Costs apply at both levels.</p>
-</div><div class="card gc-card">
-<h3>GIFT City ETF</h3>
-<p class="gc-n">IFSCA: Exchange traded fund</p>
-<p>Trades on a GIFT City exchange like a share. Its name must include “IFSC ETF”.</p>
-<p class="gc-n">None in our list</p>
-</div><div class="card gc-card">
-<h3>GIFT City Private Fund (AIF)</h3>
-<p class="gc-n">IFSCA: Restricted scheme, Category I, II or III</p>
-<p>Private placement only: accredited investors, or USD 150,000 and above.</p>
-<p class="gc-n">111 in our list</p>
-</div><div class="card gc-card">
-<h3>Venture Capital Fund</h3>
-<p class="gc-n">IFSCA: Venture capital scheme</p>
-<p>Start-ups. Accredited investors, or USD 250,000 and above.</p>
-<p class="gc-n">None in our list</p>
-</div></div>
-<p class="gc-links"><a href="types/index.html">All Types Explained</a></p>
 </section>
-<section aria-labelledby="how-they-differ-from-indian-mutual-funds" class="gc-sec">
-<h2 id="how-they-differ-from-indian-mutual-funds">How They Differ From Indian Mutual Funds</h2>
-<div class="table-wrap"><table class="table table-stack gc-rows">
+
+<!-- Types -->
+<section class="mfo-sec" id="gc-types">
+<div class="sr-wrap">
+<p class="mfo-eyebrow">Types</p>
+<h2>Types of GIFT City funds</h2>
+<p class="mfo-lead">IFSCA sorts funds by who may invest and how the money can be taken out. <a href="types/index.html">All types explained</a>.</p>
+<div class="mfo-grid mfo-grid--3">
+<article class="mfo-tile"><div class="mfo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><span class="mfo-tag">IFSCA: Retail scheme, open-ended</span><h3>GIFT City Mutual Fund</h3><p>Open to every investor its document admits. NAV every day. Each fund sets its own minimum, from USD 500 in our list.</p><span class="mfo-count">18 in our list</span></article>
+<article class="mfo-tile"><div class="mfo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg></div><span class="mfo-tag">IFSCA: Retail scheme, close-ended</span><h3>Fixed-Term GIFT City Fund</h3><p>Money stays in for the term, at least 3 years. NAV at least weekly.</p><span class="mfo-count is-none">None in our list</span></article>
+<article class="mfo-tile"><div class="mfo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h10M10 6l6 6-6 6"/><path d="M20 4v16"/></svg></div><span class="mfo-tag">IFSCA: Fund of funds</span><h3>Feeder Fund</h3><p>Puts its money into another fund, often the fund house's Indian or overseas fund. Costs apply at both levels.</p></article>
+<article class="mfo-tile"><div class="mfo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 14l3-3 3 2 4-4"/></svg></div><span class="mfo-tag">IFSCA: Exchange traded fund</span><h3>GIFT City ETF</h3><p>Trades on a GIFT City exchange like a share. Its name must include “IFSC ETF”.</p><span class="mfo-count is-none">None in our list</span></article>
+<article class="mfo-tile"><div class="mfo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><span class="mfo-tag">IFSCA: Restricted scheme, Category I, II or III</span><h3>GIFT City Private Fund (AIF)</h3><p>Private placement only: accredited investors, or USD 150,000 and above.</p><span class="mfo-count">111 in our list</span></article>
+<article class="mfo-tile"><div class="mfo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 3 4 6 4 10l-4 4-4-4c0-4 1-7 4-10z"/><circle cx="12" cy="10" r="1.5"/></svg></div><span class="mfo-tag">IFSCA: Venture capital scheme</span><h3>Venture Capital Fund</h3><p>Start-ups. Accredited investors, or USD 250,000 and above.</p><span class="mfo-count is-none">None in our list</span></article>
+</div>
+</div>
+</section>
+
+<!-- Compared -->
+<section class="mfo-sec mfo-sec--white" id="gc-compare">
+<div class="sr-wrap">
+<p class="mfo-eyebrow">Compared</p>
+<h2>How they differ from Indian mutual funds</h2>
+<div class="mfo-compare" style="margin-top:28px"><div class="table-wrap"><table class="table table-stack gc-rows">
 <thead><tr><th scope="col">Point</th><th scope="col">GIFT City Fund</th><th scope="col">Indian Mutual Fund</th></tr></thead>
 <tbody><tr><th scope="row">Regulator</th><td data-label="GIFT City Fund">IFSCA</td><td data-label="Indian Mutual Fund">SEBI</td></tr><tr><th scope="row">Riskometer</th><td data-label="GIFT City Fund">None</td><td data-label="Indian Mutual Fund">SEBI's six-level riskometer</td></tr><tr><th scope="row">Currency</th><td data-label="GIFT City Fund">Usually US dollars</td><td data-label="Indian Mutual Fund">Rupees</td></tr><tr><th scope="row">Fees</th><td data-label="GIFT City Fund">No cap; the offer document lists the maximum fees</td><td data-label="Indian Mutual Fund">Capped by SEBI</td></tr><tr><th scope="row">Tax</th><td data-label="GIFT City Fund">Depends on who may hold the fund; never the equity-fund rates</td><td data-label="Indian Mutual Fund">By the scheme's tax class</td></tr><tr><th scope="row">Complaints</th><td data-label="GIFT City Fund">Fund manager, then IFSCA by email</td><td data-label="Indian Mutual Fund">Fund house, then SEBI SCORES, then SMART ODR</td></tr><tr><th scope="row">Who may invest</th><td data-label="GIFT City Fund">Set by each fund: many take only NRIs, some only residents</td><td data-label="Indian Mutual Fund">Residents and NRIs, with each fund house's country rules</td></tr></tbody>
-</table></div>
+</table></div></div>
+</div>
 </section>
-<section aria-labelledby="may-not-fit" class="gc-sec"><h2 id="may-not-fit">When GIFT City May Not Fit</h2>
-<div class="gc-grid"><div class="card gc-card"><h3>You live in India and want Indian shares.</h3><p>The GIFT City funds in our list that invest in India are for NRIs; none says it takes residents. Residents invest in India through Indian mutual funds.</p><p class="gc-links"><a href="../mutual-funds/explore/index.html">Explore Indian Mutual Funds</a></p></div><div class="card gc-card"><h3>You are investing for an HUF, trust or company.</h3><p>This section covers individuals. HUFs and trusts cannot use the Liberalised Remittance Scheme, and companies invest under their own overseas investment rules.</p><p class="gc-links"><a href="#talk">Talk to Us</a></p></div><div class="card gc-card"><h3>You live in the US or Canada.</h3><p>Many of these funds do not accept US or Canada residents, and your own country's tax on them is not covered here. Ask a tax adviser where you live.</p><p class="gc-links"><a href="nri-investing-in-india/index.html">NRI Investing in India</a></p></div><div class="card gc-card"><h3>Your amount is below a fund's minimum.</h3><p>GIFT City mutual funds in our list start at USD 500; private funds at USD 150,000, unless you are an accredited investor.</p><p class="gc-links"><a href="types/index.html">Types of GIFT City Funds</a></p></div></div></section>
-<section aria-labelledby="fund-managers" class="gc-sec"><h2 id="fund-managers">Fund Managers We Work With</h2><p>Money Honey Financial Services Pvt Ltd is an AMFI-registered Mutual Fund Distributor (ARN-60930). We are not registered with IFSCA. We introduce GIFT City funds of the fund managers listed on this page, who pay us a commission when you invest through us. Ask us and we will tell you how much.</p>
-<details class="fold gc-fold"><summary>All 29 fund managers, from 26 fund houses</summary><ul class="gc-mgr"><li><strong>360 ONE</strong>: 360 ONE Portfolio Managers Limited (IFSC Branch)</li><li><strong>Aditya Birla Sun Life</strong>: Aditya Birla Sun Life AMC International (IFSC) Limited</li><li><strong>Angel One</strong>: Angel One Investment Managers &amp; Advisors Private Limited (IFSC Branch)</li><li><strong>Axis</strong>: Axis Asset Management Company Limited (IFSC Branch)</li><li><strong>Bandhan</strong>: Bandhan AMC Limited (IFSC Branch)</li><li><strong>Baroda BNP Paribas</strong>: Baroda BNP Paribas Asset Management India Private Limited</li><li><strong>DSP</strong>: DSP Fund Managers IFSC Private Limited</li><li><strong>Edelweiss</strong>: EAAA India Alternatives Limited (IFSC Branch); Edelweiss Asset Management Limited (IFSC Branch)</li><li><strong>Franklin Templeton</strong>: Franklin Templeton Asset Management (IFSC) Private Limited</li><li><strong>HDFC</strong>: HDFC AMC International (IFSC) Limited; HDFC Capital Advisors Limited (IFSC Branch)</li><li><strong>ICICI Prudential</strong>: ICICI Prudential Asset Management Company Limited (IFSC Branch)</li><li><strong>ITI</strong>: The Investment Trust of India Limited (IFSC Branch)</li><li><strong>Jio BlackRock</strong>: Jio BlackRock International AMC (IFSC) Private Limited</li><li><strong>Kotak Mahindra</strong>: Kotak Alternate Asset Managers Limited (IFSC Branch); Kotak Mahindra Asset Management Company Limited (IFSC Branch)</li><li><strong>Mirae Asset</strong>: Mirae Asset Investment Managers (India) Private Limited (IFSC Branch)</li><li><strong>Motilal Oswal</strong>: MO Alternative IFSC Private Limited</li><li><strong>Nippon India</strong>: Nippon Life India Asset Management Limited (IFSC Branch)</li><li><strong>NJ</strong>: NJ Asset Management Private Limited (IFSC Branch)</li><li><strong>PPFAS</strong>: PPFAS Alternate Asset Managers IFSC Private Limited</li><li><strong>SBI</strong>: SBI Funds International (IFSC) Limited</li><li><strong>Sundaram</strong>: Sundaram Asset Management Company Limited (IFSC Branch)</li><li><strong>Tata</strong>: Tata Asset Management Private Limited (IFSC Branch)</li><li><strong>The Wealth Company</strong>: Wealth Company Asset Management Private Limited (IFSC Branch)</li><li><strong>Unifi</strong>: Unifi Investment Management LLP</li><li><strong>UTI</strong>: UTI Alternatives Private Limited (IFSC Branch)</li><li><strong>WhiteOak Capital</strong>: Ashoka Whiteoak Capital Management (GIFT) LLP</li></ul></details></section>
-<section class="sr-faq"><h2>Frequently Asked Questions</h2><div class="faq">
+
+<!-- May not fit -->
+<section class="mfo-sec" id="gc-fit">
+<div class="sr-wrap">
+<p class="mfo-eyebrow">Before you look further</p>
+<h2>When GIFT City may not fit</h2>
+<div class="mfo-grid mfo-grid--4">
+<article class="mfo-tile"><h3>You live in India and want Indian shares.</h3><p>The GIFT City funds in our list that invest in India are for NRIs; none says it takes residents. Residents invest in India through Indian mutual funds.</p><a href="../mutual-funds/explore/index.html" class="mfo-link-a"><span class="mfo-link">Explore Indian Mutual Funds <span aria-hidden="true">→</span></span></a></article>
+<article class="mfo-tile"><h3>You are investing for an HUF, trust or company.</h3><p>This section covers individuals. HUFs and trusts cannot use the Liberalised Remittance Scheme, and companies invest under their own overseas investment rules.</p><a href="#talk" class="mfo-link-a"><span class="mfo-link">Talk to Us <span aria-hidden="true">→</span></span></a></article>
+<article class="mfo-tile"><h3>You live in the US or Canada.</h3><p>Many of these funds do not accept US or Canada residents, and your own country's tax on them is not covered here. Ask a tax adviser where you live.</p><a href="nri-investing-in-india/index.html" class="mfo-link-a"><span class="mfo-link">NRI Investing in India <span aria-hidden="true">→</span></span></a></article>
+<article class="mfo-tile"><h3>Your amount is below a fund's minimum.</h3><p>GIFT City mutual funds in our list start at USD 500; private funds at USD 150,000, unless you are an accredited investor.</p><a href="types/index.html" class="mfo-link-a"><span class="mfo-link">Types of GIFT City Funds <span aria-hidden="true">→</span></span></a></article>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="mfo-sec mfo-sec--white" id="gc-faq">
+<div class="sr-wrap">
+<section class="sr-faq">
+<h2>Frequently Asked Questions</h2>
+<div class="faq">
 <details><summary>Are GIFT City funds mutual funds?</summary><p>Only some. IFSCA calls its retail schemes mutual funds, and so do we: GIFT City mutual funds. Most GIFT City funds from Indian fund houses are private funds (AIFs) for investors with USD 150,000 or more. None of them is a SEBI mutual fund scheme: IFSCA regulates them.</p></details>
 <details><summary>Can a resident Indian invest in a GIFT City fund?</summary><p>Yes, in a fund whose documents admit residents, with money sent under the Liberalised Remittance Scheme. The limit is USD 250,000 a financial year across everything you send abroad, and banks collect TCS of 20% on the part above ₹10,00,000, which is credited against your tax. HUFs and trusts cannot use the scheme.</p></details>
 <details><summary>How are GIFT City funds taxed?</summary><p>It depends on who may hold the fund. In a fund that only non-residents may hold, a non-resident's gains are exempt from Indian income tax (Schedule VI). A fund that takes residents pays tax on its own gains, and its NAV is after that tax; the offer documents warn that your redemption may be taxed again, and the law is not settled. Each fund's page quotes its fund house.</p></details>
 <details><summary>What does registration with IFSCA mean?</summary><p>The fund manager is registered with IFSCA, and a GIFT City mutual fund files its offer document with IFSCA before it launches. Registration does not mean IFSCA approves or endorses a fund, and SEBI's protections for mutual fund investors, such as the riskometer and SEBI SCORES, do not apply.</p></details>
 <details><summary>Can I invest through MoneyHoney?</summary><p>We introduce the GIFT City funds of the fund managers we work with, who pay us a commission when you invest through us. You apply through the fund house's own process, and we help you with it. You cannot invest on this site: talk to us.</p></details>
-</div></section>
-<section aria-labelledby="talk-h" class="gc-sec" id="talk"><div class="card gc-card gc-talk">
-<h2 id="talk-h">Talk to Us</h2>
-<p>Talk to us about GIFT City funds. We explain how a fund works and the routes open to you, check that it is open to you and suitable for you, as IFSCA's distributor code requires, and help with the fund house's application.</p>
+</div>
+</section>
+</div>
+</section>
+
+<!-- Talk -->
+<section class="mfo-sec" id="talk">
+<div class="sr-wrap">
+<div class="mfo-callout gc-talkband">
+<div><strong>Talk to us about GIFT City funds</strong><p>Talk to us about GIFT City funds. We explain how a fund works and the routes open to you, check that it is open to you and suitable for you, as IFSCA's distributor code requires, and help with the fund house's application.</p></div>
 <div class="gc-btns">
-<a class="btn btn-primary" href="tel:+917400060800"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 16 16" width="16"><path d="M5.5 2.25H3.75a1.5 1.5 0 0 0-1.5 1.6c.5 5.4 4.5 9.4 9.9 9.9a1.5 1.5 0 0 0 1.6-1.5V10.5l-2.75-1.25-1.5 1.5a8 8 0 0 1-3.25-3.25l1.5-1.5z"></path></svg>Call +91 74000 60800</a>
-<a class="btn btn-secondary" href="https://wa.me/917400060800" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 16 16" width="16"><path d="M8 2.25a5.75 5.75 0 0 0-5 8.6L2.25 13.75l2.9-.75A5.75 5.75 0 1 0 8 2.25z"></path></svg>WhatsApp Us<span class="sr-only"> (opens in a new tab)</span></a>
-<a class="btn btn-secondary" href="mailto:cs@moneyhoney.co.in"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 16 16" width="16"><rect height="9.5" rx="1.5" width="12.5" x="1.75" y="3.25"></rect><path d="M2.25 4.25 8 8.75l5.75-4.5"></path></svg>Email cs@moneyhoney.co.in</a>
+<a class="btn btn-primary" href="tel:+917400060800">Call +91 74000 60800</a>
+<a class="btn btn-secondary" href="https://wa.me/917400060800" rel="noopener" target="_blank">WhatsApp Us<span class="sr-only"> (opens in a new tab)</span></a>
+<a class="btn btn-secondary" href="mailto:cs@moneyhoney.co.in">Email Us</a>
 </div>
-</div></section>
-<section aria-labelledby="important-information" class="gc-sec gc-fine" data-block="gift-fine">
-<h2 id="important-information">Important Information</h2>
+</div>
+
+<aside class="mf-disc" aria-label="Important information" id="important-information" style="margin-top:40px">
+<p><b>Important information.</b></p>
+<p>Money Honey Financial Services Pvt Ltd is an AMFI-registered Mutual Fund Distributor (ARN-60930). We are not registered with IFSCA. We introduce the GIFT City funds of the fund managers we work with, who pay us a commission when you invest through us. Ask us and we will tell you how much.</p>
 <p>GIFT City funds are run from GIFT IFSC, Gandhinagar, by fund managers registered with the International Financial Services Centres Authority (IFSCA). They are not mutual fund schemes regulated by SEBI. SEBI's mutual fund rules, the riskometer and SEBI SCORES do not apply to them.</p><p>This page is general information about GIFT City funds, not a recommendation or investment advice. It does not consider your goals, risk profile or tax position. Read a fund's offer document or placement memorandum before you invest.</p><p>Most GIFT City funds are in US dollars. Their value in rupees rises and falls with the exchange rate, as well as with the market.</p><p>Private funds are restricted schemes, offered by private placement only to accredited investors or to investors who invest at least USD 150,000. They are not available to everyone.</p><p>Residents invest through the Liberalised Remittance Scheme: up to USD 250,000 a financial year across all purposes, including travel and gifts. Your bank collects TCS of 20% on remittances above ₹10,00,000 in the year. TCS is credited against your tax.</p><p>For a complaint about a fund, write first to its fund manager's complaints officer. If you are not satisfied, appeal within the fund house, then email IFSCA at grievance-redressal@ifsca.gov.in. For a complaint about our service, contact us.</p><p>Tax figures follow the Income-tax Act, 2025 as on 29 Sep 2026. Your tax depends on your residential status for the year and on any tax treaty. This is general information, not tax advice.</p>
-<p class="gc-n">Rules and tax facts checked on 10 Oct 2026. Fund list as on 10 Oct 2026.</p>
-</section>
-<section data-block="related">
-<h2>More on GIFT City Funds</h2>
-<div class="linkgrid"><a class="card" href="explore/index.html">GIFT City Fund Explorer<span class="card__meta">All 129 funds A to Z, with filters for who is investing, type and minimum</span></a><a class="card" href="resident-investing-abroad/index.html">Resident Investing Abroad<span class="card__meta">You live in India and want to invest outside India.</span></a><a class="card" href="nri-investing-in-india/index.html">NRI Investing in India<span class="card__meta">You live outside India (NRI or OCI) and want to invest in India.</span></a><a class="card" href="nri-investing-abroad/index.html">NRI Investing Abroad<span class="card__meta">You live outside India (NRI or OCI) and want to invest outside India.</span></a><a class="card" href="moving-back-to-india/index.html">Moving Back to India<span class="card__meta">You're returning to live in India.</span></a><a class="card" href="../calculators/gift-city-funds/index.html">GIFT City Funds Calculator<span class="card__meta">A GIFT City fund beside your other routes, after tax</span></a></div>
-</section>
+<p>Rules and tax facts checked on 10 Oct 2026. Fund list as on 10 Oct 2026.</p>
+</aside>
+
+<h2 style="margin-top:56px">More on GIFT City funds</h2>
+<div class="linkgrid" style="margin-top:20px"><a class="card" href="explore/index.html">GIFT City Fund Explorer<span class="card__meta">All 129 funds A to Z, with filters for who is investing, type and minimum</span></a><a class="card" href="resident-investing-abroad/index.html">Resident Investing Abroad<span class="card__meta">You live in India and want to invest outside India.</span></a><a class="card" href="nri-investing-in-india/index.html">NRI Investing in India<span class="card__meta">You live outside India (NRI or OCI) and want to invest in India.</span></a><a class="card" href="nri-investing-abroad/index.html">NRI Investing Abroad<span class="card__meta">You live outside India (NRI or OCI) and want to invest outside India.</span></a><a class="card" href="moving-back-to-india/index.html">Moving Back to India<span class="card__meta">You're returning to live in India.</span></a><a class="card" href="../calculators/gift-city-funds/index.html">GIFT City Funds Calculator<span class="card__meta">A GIFT City fund beside your other routes, after tax</span></a></div>
 </div>
+</section>
 <script>
 (function () {
   /* The embedded calculator's fields: open beside the result on wider screens; on phones the result comes first and the
@@ -344,7 +426,9 @@ details.gc-numbers{margin-top:0}
   });
 })();
 </script>
-</div></div></main>
+</div>
+</main>
+
 <section aria-labelledby="sr-sun-h" class="sr-sun"><div class="sr-wrap"><h2 id="sr-sun-h">Investing through GIFT City?</h2><p>The route depends on where you live and where you will retire. We will walk you through it.</p><div class="sr-sun__cta"><a class="btn btn-primary" href="../contact/index.html">Talk to Us</a><a class="sr-more" href="tel:+917400060800">Or call +91 74000 60800 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div><svg aria-hidden="true" class="sr-sun__art" focusable="false" preserveaspectratio="xMidYMax slice" viewbox="0 0 1440 240"><circle cx="720" cy="250" fill="#FF8A50" fill-opacity=".30" r="230"></circle><circle cx="720" cy="250" fill="#FF4A00" r="168"></circle><path d="M0 170c160-34 300-34 460-6s300 30 460 4 340-36 520-4v76H0z" fill="#2E3D99"></path><path d="M0 196c200-26 380-24 560 0s360 22 540 0 240-18 340-8v52H0z" fill="#16205B"></path><path d="M0 220c240-14 480-14 720 0s480 14 720 0v20H0z" fill="#0C1240"></path></svg></section><footer class="sr-foot" data-nosnippet=""><div class="sr-wrap"><div class="sr-foot__top"><div><a aria-label="MoneyHoney home" class="sr-logo" href="../index.html" tabindex="-1"><svg aria-label="MoneyHoney" fill="none" height="20" role="img" viewbox="0 0 139 20" width="139" xmlns="http://www.w3.org/2000/svg">
 <path d="M1 10C1 15.2842 5.12632 19.6211 10.3474 20C10.3474 18.4632 9.46316 17.0316 8.07368 16.3579C5.67368 15.2211 4.01053 12.8 4.01053 9.97895C4.01053 7.51579 5.27368 5.36842 7.18947 4.08421V7.64211C7.18947 9.36842 8.6 10.7789 10.3474 10.7789V0C5.12632 0.4 1 4.73684 1 10Z" fill="#FF4A00"></path>
 <path d="M21.2318 10C21.2318 15.2842 17.1054 19.6211 11.8844 20C11.8844 18.4632 12.7686 17.0316 14.1581 16.3579C16.5581 15.2211 18.2212 12.8 18.2212 9.97895C18.2212 7.51579 16.9581 5.36842 15.0212 4.08421V7.64211C15.0212 9.36842 13.6107 10.7789 11.8633 10.7789V0C17.0844 0.4 21.2107 4.73684 21.2107 10H21.2318Z" fill="#FF4A00"></path>

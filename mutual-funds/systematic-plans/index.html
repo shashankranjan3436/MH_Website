@@ -19,7 +19,8 @@
 <meta content="MoneyHoney: Systematic Plans" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/"}, {"@type": "ListItem", "position": 2, "name": "Mutual Funds", "item": "https://example.com/mutual-funds/"}, {"@type": "ListItem", "position": 3, "name": "Systematic Plans", "item": "https://example.com/mutual-funds/systematic-plans/"}]}, {"@type": "WebPage", "name": "Systematic Plans", "url": "https://example.com/mutual-funds/systematic-plans/", "dateModified": "2026-10-09", "isPartOf": {"@id": "https://example.com/#website"}, "publisher": {"@id": "https://example.com/#organization"}}, {"@type": "Article", "headline": "Systematic Plans", "dateModified": "2026-10-09", "author": {"@id": "https://example.com/#organization"}, "publisher": {"@id": "https://example.com/#organization"}}, {"@type": "Organization", "@id": "https://example.com/#organization", "name": "MoneyHoney", "url": "https://example.com/", "description": "AMFI Registered Mutual Fund Distributor & SIF Distributor, ARN-60930"}]}</script>
-<link href="../../assets/mh.css" rel="stylesheet"/><meta content="noindex, nofollow" name="robots"/><link href="../../assets/sunrise/sunrise.css" rel="stylesheet"/><script defer="" src="../../assets/sunrise/sunrise.js"></script>
+<link href="../../assets/mh.css" rel="stylesheet"/><meta content="noindex, nofollow" name="robots"/><link href="../../assets/sunrise/sunrise.css" rel="stylesheet"/>
+<link href="../../assets/desk/desk.css" rel="stylesheet"/><script defer="" src="../../assets/sunrise/sunrise.js"></script>
 <script defer="" src="../../assets/mh.js"></script>
 <style>
 /* Systematic Plans page. Built on the Sunrise tokens in assets/sunrise/sunrise.css */
@@ -122,6 +123,28 @@
   .sp-life li{flex-direction:column;align-items:flex-start;text-align:left;padding:0}
   .sp-example,.sp-facts{padding:20px}
 }
+/* Desk theme: grey and white bands, flat bordered cards, Inter figures */
+.sp-sec:not(.sp-sec--white){background:var(--sr-paper)}
+.sp-sec h2{letter-spacing:-.02em}
+.sp-eyebrow{font-size:12px;font-weight:600;color:var(--sr-muted)}
+.sp-tile,.sp-pick{border:1px solid var(--sr-rule);box-shadow:none;border-radius:8px}
+.sp-sec--white .sp-tile{background:#fff}
+.sp-tile h3{font-size:16px;font-weight:600}
+.sp-pick{color:var(--sr-head);transition:border-color .16s,background-color .16s}
+.sp-pick:hover{transform:none;box-shadow:none;border-color:#D5D7DA;background:#FAFBFF}
+.sp-pick strong{font-family:var(--font-family-body);font-weight:600;font-size:32px;letter-spacing:-.02em;color:var(--sr-navy)}
+.sp-want{color:var(--sr-muted);font-weight:600}
+.sp-flow i{background:#F0F1FF;border-radius:6px}
+.sp-sec:not(.sp-sec--white) .sp-example{background:#fff;border:1px solid var(--sr-rule);box-shadow:none}
+.sp-example{border-radius:8px}
+.sp-facts{background:var(--sr-grad-navy);border:1px solid rgba(255,255,255,.1);border-radius:12px}
+.sp-facts dt{color:#FFB38F}
+.sp-out div{background:#F6F9FC;border:1px solid var(--sr-rule);border-radius:8px}
+.sp-tag{background:var(--sr-navy);color:#fff;border-radius:6px;font-weight:600}
+.sp-steps li::before{border-radius:8px}
+.sp-grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sp-herochips a{border-radius:6px}
+@media (max-width:720px){.sp-grid--2{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.sp-pick{transition:none}}
 </style>
 </head>
@@ -149,7 +172,7 @@
 <nav aria-label="Breadcrumb" class="breadcrumb"><a href="../../index.html">Home</a><svg aria-hidden="true" fill="none" height="12" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="12"><path d="m9 18 6-6-6-6"></path></svg><a href="../index.html">Mutual Funds</a><svg aria-hidden="true" fill="none" height="12" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="12"><path d="m9 18 6-6-6-6"></path></svg><span aria-current="page">Systematic Plans</span></nav>
 <h1>Systematic Plans</h1>
 </div>
-<p class="lede">Put your mutual funds on autopilot. Invest, withdraw or move money between funds automatically, on a schedule you choose. Set up any of them once you have created your UCC.</p>
+<p class="lede">Invest, withdraw or move money between mutual fund schemes automatically, on a schedule you choose.</p>
 <div class="sp-herochips"><a href="#sp-sip">SIP</a><a href="#sp-swp">SWP</a><a href="#sp-stp">STP</a><a href="#sp-switch">Switch</a></div>
 <div class="sr-hero__cta">
 <a class="btn btn-primary" href="../../get-started/index.html?intent=sip">Get Started</a>
@@ -200,7 +223,7 @@
 <div>
 <p class="sp-eyebrow">SIP · Systematic Investment Plan</p>
 <h2>Invest a fixed amount, regularly</h2>
-<p class="sp-lead">You choose an amount, a frequency and a date. On each date the amount is debited from your bank and buys units at that day's NAV. You don't have to time the market or remember to invest.</p>
+<p class="sp-lead">You choose an amount, a frequency and a date. On each date the amount is debited from your bank and buys units at that day's NAV. Each instalment buys units at the NAV that applies on its date.</p>
 <div class="sp-example">
 <p class="sp-ex-h">Example: ₹5,000 a month, while the NAV moves</p>
 <div class="table-wrap"><table class="table sp-mini">
@@ -212,7 +235,7 @@
 <tr><td>4</td><td class="num">₹62.50</td><td class="num">80</td></tr>
 <tr class="sp-total"><td>Total</td><td>₹20,000 invested</td><td class="num">405</td></tr>
 </tbody></table></div>
-<p class="sp-ex-note">When the NAV fell, the same ₹5,000 bought more units. Your average cost is ₹49.38 a unit, below the average NAV of ₹50.63. This is called rupee cost averaging.</p>
+<p class="sp-ex-note">When the NAV fell, the same ₹5,000 bought more units. Your average cost is ₹49.38 a unit, below the average NAV of ₹50.63. This is called rupee cost averaging. It does not assure a profit or protect against a loss in a falling market. The figures are illustrative.</p>
 </div>
 </div>
 <aside class="sp-facts">
@@ -229,7 +252,7 @@
 <li><b>Step-up SIP</b>Raise the amount automatically every year, by a fixed sum or percentage, as your income grows.</li>
 <li><b>Perpetual SIP</b>No end date. It runs until you stop it.</li>
 </ul>
-<p class="sp-best"><b>Best for</b>Salaried investors building wealth for long-term goals.</p>
+<p class="sp-best"><b>Commonly used for</b>Investing regularly from a monthly income.</p>
 </aside>
 </div>
 </section>
@@ -240,7 +263,7 @@
 <div>
 <p class="sp-eyebrow">SWP · Systematic Withdrawal Plan</p>
 <h2>Withdraw a fixed amount, regularly</h2>
-<p class="sp-lead">You choose an amount and a frequency. On each date, enough units are sold to pay that amount into your bank. The rest of your money stays invested and keeps earning.</p>
+<p class="sp-lead">You choose an amount and a frequency. On each date, enough units are sold to pay that amount into your bank. The rest of your money stays invested and its value continues to move with the market.</p>
 <div class="sp-calc sp-tile" id="sp-calc">
 <p class="sp-ex-h">How long would your money last?</p>
 <div class="sp-fields">
@@ -255,7 +278,7 @@
 <div><span>Money lasts</span><strong id="sp-lasts">–</strong></div>
 </div>
 <svg id="sp-chart" viewBox="0 0 520 200" width="100%" role="img" aria-label="Value of your investment at the end of each year"></svg>
-<p class="sp-ex-note">Illustration only. It assumes a constant return every year and ignores tax and exit loads. Real returns go up and down.</p>
+<p class="sp-ex-note">Illustration only, at an assumed constant return. It is not a forecast and does not show the returns of any scheme. It ignores tax and exit loads. Actual returns vary and can be negative.</p>
 </div>
 </div>
 <aside class="sp-facts">
@@ -263,16 +286,16 @@
 <dl>
 <div><dt>How often</dt><dd>Monthly, quarterly, half-yearly or yearly, depending on the scheme.</dd></div>
 <div><dt>Payment</dt><dd>Paid to the bank account registered with your investment. No mandate needed.</dd></div>
-<div><dt>Tax</dt><dd>Each withdrawal is a redemption, so only the gain in it is taxed, not the whole amount. This often makes SWP more tax-efficient than IDCW (dividend) payouts, which are fully taxed at your slab rate.</dd></div>
+<div><dt>Tax</dt><dd>Each withdrawal is a redemption, so only the gain in it is taxed, not the whole amount. IDCW (dividend) payouts, by contrast, are taxed in full as income at your slab rate. Tax depends on your situation, so check with a tax adviser.</dd></div>
 <div><dt>Exit load</dt><dd>May apply to units sold within the scheme's exit-load period, often the first year.</dd></div>
-<div><dt>Watch out</dt><dd>If you withdraw more than the fund earns, your capital shrinks. Keep the yearly withdrawal below the return you expect.</dd></div>
+<div><dt>Capital can reduce</dt><dd>If withdrawals are higher than the scheme's returns, the value of your investment falls and the money can run out before the plan ends.</dd></div>
 </dl>
 <h3>Variations</h3>
 <ul class="sp-vars">
 <li><b>Fixed SWP</b>The same amount every time.</li>
 <li><b>Appreciation SWP</b>Withdraw only the gains, so your original capital stays invested. Offered by some fund houses.</li>
 </ul>
-<p class="sp-best"><b>Best for</b>Retirees, and anyone who needs a regular income from savings.</p>
+<p class="sp-best"><b>Commonly used for</b>Receiving a regular amount from existing investments.</p>
 </aside>
 </div>
 </section>
@@ -287,9 +310,9 @@
 <div class="sp-example">
 <p class="sp-ex-h">Example: a ₹6 lakh bonus</p>
 <ol class="sp-steps">
-<li><b>Park it</b>Invest ₹6,00,000 in a liquid fund, where it earns steady returns while it waits.</li>
+<li><b>Invest the lump sum</b>Invest ₹6,00,000 in a liquid fund of the fund house.</li>
 <li><b>Transfer in parts</b>Move ₹50,000 every month into a flexi cap fund for 12 months.</li>
-<li><b>Result</b>You enter equity at 12 different prices instead of one, so a market fall right after you invest hurts much less.</li>
+<li><b>Result</b>The money enters the equity fund at 12 different NAVs instead of one. This spreads out the timing of your purchases; it does not protect against losses.</li>
 </ol>
 </div>
 </div>
@@ -300,15 +323,15 @@
 <div><dt>Same fund house</dt><dd>Yes. You can't run an STP between two fund houses.</dd></div>
 <div><dt>Minimum</dt><dd>Schemes set a minimum amount and number of instalments.</dd></div>
 <div><dt>Tax</dt><dd>Each transfer is a redemption from the first fund, so capital gains tax applies to the gain in it.</dd></div>
-<div><dt>Exit load</dt><dd>May apply on the first fund. Liquid funds charge a small load only on units held under 7 days.</dd></div>
+<div><dt>Exit load</dt><dd>May apply on the first fund. In liquid funds, a graded exit load applies to units redeemed within 7 days.</dd></div>
 </dl>
 <h3>Variations</h3>
 <ul class="sp-vars">
 <li><b>Fixed STP</b>The same amount every time.</li>
 <li><b>Appreciation STP</b>Transfer only the gains of the first fund.</li>
-<li><b>Flex STP</b>Transfer more when markets are low and less when they are high, by a set formula. Offered by some fund houses.</li>
+<li><b>Flex STP</b>The amount transferred changes by a formula set by the fund house. Offered by some fund houses.</li>
 </ul>
-<p class="sp-best"><b>Best for</b>Putting a lump sum into equity without worrying about timing.</p>
+<p class="sp-best"><b>Commonly used for</b>Moving a lump sum into another scheme in instalments.</p>
 </aside>
 </div>
 </section>
@@ -325,7 +348,7 @@
 <ol class="sp-steps">
 <li><b>Today</b>₹8 lakh in an equity fund for your child's college fees, due in a year.</li>
 <li><b>Switch</b>Move ₹5,00,000 to a short duration debt fund of the same fund house.</li>
-<li><b>Result</b>Most of the money you need soon is protected from a sudden market fall.</li>
+<li><b>Result</b>Less of the money you need soon is exposed to equity market movements. Debt funds carry their own risks, such as interest-rate and credit risk.</li>
 </ol>
 </div>
 </div>
@@ -337,7 +360,7 @@
 <div><dt>Tax</dt><dd>A switch counts as a sale and a fresh purchase, so capital gains tax applies, and the holding period starts again in the new fund.</dd></div>
 <div><dt>Exit load</dt><dd>May apply if the units you switch out are within the exit-load period.</dd></div>
 </dl>
-<p class="sp-best"><b>Best for</b>Rebalancing your portfolio, or reducing risk as a goal gets close.</p>
+<p class="sp-best"><b>Commonly used for</b>Changing the scheme your money is in, in one transaction.</p>
 </aside>
 </div>
 </section>
@@ -359,7 +382,7 @@
 <tr><th scope="row">Is it a redemption?</th><td>No, it's a purchase</td><td>Yes, each withdrawal</td><td>Yes, each transfer</td><td>Yes</td></tr>
 <tr><th scope="row">Capital gains tax</th><td>Only when you redeem later</td><td>On the gain in each withdrawal</td><td>On the gain in each transfer</td><td>On the gain switched</td></tr>
 <tr><th scope="row">Exit load</th><td>Only when you redeem later</td><td>May apply</td><td>May apply on the first fund</td><td>May apply</td></tr>
-<tr><th scope="row">Best for</th><td>Building wealth from income</td><td>Regular income in retirement</td><td>Investing a lump sum into equity</td><td>Rebalancing, nearing a goal</td></tr>
+<tr><th scope="row">Commonly used for</th><td>Investing regularly from income</td><td>A regular payout from investments</td><td>Moving a lump sum in instalments</td><td>Moving money in one transaction</td></tr>
 </tbody>
 </table>
 </div>
@@ -371,12 +394,12 @@
 <div class="sr-wrap">
 <p class="sp-eyebrow">Using them together</p>
 <h2>One investor, all four plans</h2>
-<p class="sp-lead">Each plan fits a different stage of life. Here's how they often work together.</p>
+<p class="sp-lead">An illustration of how the four plans can be used at different stages. It is not a recommendation; what suits you depends on your goals, time frame and risk profile.</p>
 <ol class="sp-life">
-<li><span class="sp-tag">SIP</span><b>While you earn</b>Invest part of your salary every month in equity funds.</li>
-<li><span class="sp-tag">STP</span><b>When a lump sum arrives</b>Park a bonus in a liquid fund and move it into equity over 6 to 12 months.</li>
-<li><span class="sp-tag">Switch</span><b>As a goal gets close</b>Move money that you'll need within a few years from equity to debt.</li>
-<li><span class="sp-tag">SWP</span><b>When you retire</b>Withdraw a monthly income while the rest of your money stays invested.</li>
+<li><span class="sp-tag">SIP</span><b>While earning</b>A SIP invests part of a monthly income.</li>
+<li><span class="sp-tag">STP</span><b>When a lump sum arrives</b>An STP moves it from one scheme to another in instalments.</li>
+<li><span class="sp-tag">Switch</span><b>When a goal gets close</b>A switch moves money between schemes in one transaction.</li>
+<li><span class="sp-tag">SWP</span><b>When a regular payout is needed</b>An SWP pays a fixed amount while the rest stays invested.</li>
 </ol>
 </div>
 </section>
@@ -385,14 +408,12 @@
 <section class="sp-sec sp-sec--white" id="sp-pro">
 <div class="sr-wrap">
 <p class="sp-eyebrow">Good to know</p>
-<h2>Details experienced investors check</h2>
-<div class="sp-grid sp-grid--3">
+<h2>Rules worth knowing</h2>
+<div class="sp-grid sp-grid--2">
 <div class="sp-tile"><h3>First in, first out</h3><p>When you redeem, withdraw or transfer, the oldest units are sold first. Each SIP instalment has its own purchase date, so some units may be long-term and others short-term.</p></div>
 <div class="sp-tile"><h3>ELSS lock-in per instalment</h3><p>In an ELSS SIP, each instalment is locked in for 3 years from its own date, not from the first instalment.</p></div>
 <div class="sp-tile"><h3>Holding period resets</h3><p>A switch or STP is a sale and a fresh purchase. The units bought in the new fund start a new holding period for tax and exit load.</p></div>
 <div class="sp-tile"><h3>Stamp duty</h3><p>A stamp duty of 0.005% applies on every purchase, including SIP instalments and the money that comes into a fund through an STP or switch.</p></div>
-<div class="sp-tile"><h3>Don't run SIP and SWP together</h3><p>Buying and selling the same fund at the same time adds tax and exit-load costs without any benefit.</p></div>
-<div class="sp-tile"><h3>Withdrawal rate</h3><p>For an SWP meant to last, many investors keep the yearly withdrawal below the return they expect, often 4% to 6% a year from a balanced portfolio.</p></div>
 </div>
 </div>
 </section>
@@ -406,11 +427,19 @@
 <details><summary>Can I change my SIP amount or date?</summary><p>Yes. You can change the amount, pause the SIP for a few months, or stop it. To change the date, most fund houses ask you to stop the SIP and start a new one with the new date.</p></details>
 <details><summary>What happens if a SIP instalment fails?</summary><p>The fund house doesn't charge a penalty, but your bank may charge a fee for the failed debit. If several instalments fail in a row, the SIP may be cancelled automatically.</p></details>
 <details><summary>Can I run an STP or switch between two fund houses?</summary><p>No. Both work only between schemes of the same fund house. To move money to another fund house, you redeem from one and invest in the other.</p></details>
-<details><summary>Is SWP better than IDCW for a regular income?</summary><p>Often, yes. With SWP you choose the amount and timing, and only the gain in each withdrawal is taxed. IDCW payouts depend on the fund house and are fully taxed at your slab rate.</p></details>
-<details><summary>Is an STP better than investing a lump sum at once?</summary><p>An STP lowers the risk of investing everything just before a fall, and the money waiting in a liquid fund keeps earning. If markets rise steadily during the STP, a lump sum would have done slightly better. Most investors prefer the smoother entry.</p></details>
+<details><summary>How is an SWP different from IDCW?</summary><p>With an SWP you choose the amount and the dates, and each withdrawal is a redemption, so only the gain in it is taxed as capital gains. IDCW payouts are declared by the fund house at its discretion, are not assured, and are taxed as income at your slab rate. Which suits you depends on your needs and tax position.</p></details>
+<details><summary>How is an STP different from investing a lump sum at once?</summary><p>A lump sum is invested at a single NAV. An STP invests the same money at several NAVs over time, while the balance stays in the first scheme and is subject to its risks. Neither approach is better in all markets: the outcome depends on how prices move during the transfer period.</p></details>
 <details><summary>How do I set up a systematic plan?</summary><p>Create your UCC with us, choose the scheme and the plan type, then set the amount, frequency and dates. For a SIP, you also set up an auto-debit mandate once. You can call us on +91 74000 60800 for help at any step.</p></details>
 </div>
 </section>
+</div>
+</section>
+<section class="sp-sec sp-sec--white">
+<div class="sr-wrap">
+<aside class="mf-disc" aria-label="Important information">
+<p><b>Important information.</b> This page explains how systematic plans work, for general information only. It is not investment, tax or legal advice, or a recommendation to buy, sell or hold any scheme. Examples and calculator results are illustrative and are not a forecast of returns. Plan features, minimums, frequencies and exit loads vary by scheme; read the Scheme Information Document and Key Information Memorandum before investing. Tax rules are as per current law and can change. MoneyHoney Financial Services Pvt. Ltd. is an AMFI-registered mutual fund distributor (ARN-60930), not a SEBI-registered investment adviser.</p>
+<p><b>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</b></p>
+</aside>
 </div>
 </section>
 </main>
@@ -465,15 +494,15 @@
     }
     const Wd = 520, H = 200, pad = 28, max = Math.max(P, ...yearEnd) * 1.05, bw = (Wd - pad) / n;
     let s = '';
-    [0.5, 1].forEach(f => { const y = H - pad - (H - pad - 8) * f; s += `<line x1="${pad}" x2="${Wd}" y1="${y}" y2="${y}" stroke="#E5DCCC"/>`; });
+    [0.5, 1].forEach(f => { const y = H - pad - (H - pad - 8) * f; s += `<line x1="${pad}" x2="${Wd}" y1="${y}" y2="${y}" stroke="#EDF2F7"/>`; });
     const y0 = H - pad - (H - pad - 8) * P / max;
     s += `<line x1="${pad}" x2="${Wd}" y1="${y0}" y2="${y0}" stroke="#16205B" stroke-dasharray="4 4"/><text x="${pad + 4}" y="${y0 - 5}" font-size="11" fill="#16205B">Amount invested</text>`;
     yearEnd.forEach((v, k) => {
       const x = pad + k * bw + bw * 0.15, w = bw * 0.7, h = (H - pad - 8) * v / max;
-      s += `<rect x="${x}" y="${H - pad - h}" width="${w}" height="${h}" rx="${Math.min(3, w / 3)}" fill="${v >= P ? '#FF4A00' : '#FF8A50'}"><title>End of year ${k + 1}: ${inr(v)}</title></rect>`;
+      s += `<rect x="${x}" y="${H - pad - h}" width="${w}" height="${h}" rx="${Math.min(3, w / 3)}" fill="${v >= P ? '#16205B' : '#7C88D2'}"><title>End of year ${k + 1}: ${inr(v)}</title></rect>`;
     });
     const every = n > 20 ? 5 : n > 10 ? 2 : 1;
-    yearEnd.forEach((_, k) => { if ((k + 1) % every === 0 || k === 0) s += `<text x="${pad + k * bw + bw / 2}" y="${H - 8}" font-size="11" fill="#5A6084" text-anchor="middle">${k + 1}y</text>`; });
+    yearEnd.forEach((_, k) => { if ((k + 1) % every === 0 || k === 0) s += `<text x="${pad + k * bw + bw / 2}" y="${H - 8}" font-size="11" fill="#697386" text-anchor="middle">${k + 1}y</text>`; });
     chart.innerHTML = s;
   }
   [corpus, wd, ret, yrs].forEach(el => el.addEventListener('input', calc));
